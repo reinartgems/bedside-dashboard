@@ -135,6 +135,10 @@ body.morning .cols{display:grid}
         <button id="play">Play</button>
       </div>
       <div class="row">
+        <input id="ytAdd" placeholder="Paste a YouTube video or playlist link" style="flex:1;min-width:160px">
+        <button id="ytPaste">Paste</button><button id="ytAddBtn">Add</button>
+      </div>
+      <div class="row">
         <span class="small">Sleep timer</span>
         <button data-t="0" class="tm on">Off</button><button data-t="30" class="tm">30m</button><button data-t="60" class="tm">1h</button><button data-t="120" class="tm">2h</button>
       </div>
@@ -361,6 +365,17 @@ function playSel() {
   if (current !== it.id) loadInto(it.id); else player.playVideo();
 }
 $('play').onclick = () => { if (player?.getPlayerState?.() === 1) player.pauseVideo(); else playSel(); };
+function ytName(id) { return id.list && !id.v ? 'Playlist' : 'Video'; }
+async function addYt(url) {
+  const id = parseYt(url || '');
+  if (!id) { $('ytAdd').value = ''; $('ytAdd').placeholder = 'That isn\'t a YouTube link. Try again.'; return; }
+  const n = ytItems().length + 1;
+  S.ytList = (S.ytList.trim() ? S.ytList.trim() + '\n' : '') + `${ytName(id)} ${n} ${url.trim()}`;
+  save(); fillPick(); $('pick').value = String(ytItems().length - 1); $('ytAdd').value = ''; current = null; playSel();
+}
+$('ytAddBtn').onclick = () => addYt($('ytAdd').value);
+$('ytAdd').onkeydown = e => { if (e.key === 'Enter') addYt($('ytAdd').value); };
+$('ytPaste').onclick = async () => { try { const t = await navigator.clipboard.readText(); $('ytAdd').value = t; addYt(t); } catch (e) { $('ytAdd').focus(); $('ytAdd').placeholder = 'Long-press here and choose Paste'; } };
 $('pick').onchange = () => { current = null; if (player?.getPlayerState?.() === 1) playSel(); };
 $('hideVid').onclick = () => { const s = $('shade'); const h = s.style.opacity === '0'; s.style.opacity = h ? '.97' : '0'; $('hideVid').textContent = h ? 'Show video' : 'Hide video'; };
 let sleepEnd = 0;
@@ -378,7 +393,8 @@ function stopSleep() {
 }
 
 /* ---------- feeds ---------- */
-async function getText(url) {
+async function getText(url, direct) {
+  if (direct) { try { const r = await fetch(url, {cache: 'no-store'}); if (r.ok) { const t = await r.text(); if (t.length > 50) return t; } } catch (e) {} }
   const order = [S.proxy, ...PROXIES.keys()].filter((v, i, a) => a.indexOf(v) === i);
   for (const p of order) {
     try {
@@ -402,9 +418,19 @@ async function rss(url, n) {
 const ago = d => { const m = Math.round((Date.now() - d) / 60000); return isNaN(m) ? '' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
 const listHtml = items => items.length ? items.map(it => `<a class="item" href="${/^https:\/\//.test(it.link) ? esc(it.link) : '#'}" target="_blank" rel="noopener">${esc(it.title)}<span class="src">${esc(it.src)}${it.src ? ' · ' : ''}${ago(it.date)}</span></a>`).join('') : '<p class="empty">Nothing new.</p>';
 const stamp = id => $(id).textContent = 'updated ' + new Date().toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'});
+let feedJ = null, feedJT = 0;
+async function feedsJson() {
+  if (feedJ && Date.now() - feedJT < 10 * 60000) return feedJ;
+  const r = await fetch('data/feeds.json?t=' + Date.now(), {cache: 'no-store'});
+  if (!r.ok) throw new Error('no feeds file');
+  feedJ = await r.json(); feedJT = Date.now(); return feedJ;
+}
+const fromJ = list => (list || []).map(i => ({title: i.title, src: i.source || '', link: i.link || '', date: new Date(i.date || '')}));
+const feedStamp = (id, j) => $(id).textContent = j.updated ? 'updated ' + new Date(j.updated).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}) : '';
 async function loadNews() {
+  try { const j = await feedsJson(); if (j.region !== S.region || !j.news?.length) throw 0; $('news').innerHTML = listHtml(fromJ(j.news).slice(0, 8)); feedStamp('newsStamp', j); return; } catch (e) {}
   try { $('news').innerHTML = listHtml(await rss(gnews(''), 8)); stamp('newsStamp'); }
-  catch (e) { $('news').innerHTML = '<p class="empty">Couldn\'t reach the news. Try another feed relay in Settings.</p>'; }
+  catch (e) { $('news').innerHTML = '<p class="empty">Couldn\'t reach the news just now. It will try again shortly.</p>'; }
 }
 let sportTab = 0;
 function sportList() { return ['All', ...S.sports.split(',').map(s => s.trim()).filter(Boolean)]; }
@@ -413,8 +439,9 @@ $('stabs').onclick = e => { const b = e.target.closest('button'); if (!b) return
 async function loadSport() {
   const s = sportList()[sportTab] || 'All';
   const q = s === 'All' ? '/headlines/section/topic/SPORTS' : '/search?q=' + encodeURIComponent(s + ' when:2d');
+  try { const j = await feedsJson(); const key = Object.keys(j.sport || {}).find(k => k.toLowerCase() === s.toLowerCase()); if (j.region !== S.region || !key || !j.sport[key].length) throw 0; $('sport').innerHTML = listHtml(fromJ(j.sport[key]).slice(0, 8)); feedStamp('sportStamp', j); return; } catch (e) {}
   try { $('sport').innerHTML = listHtml(await rss(gnews(q), 8)); stamp('sportStamp'); }
-  catch (e) { $('sport').innerHTML = '<p class="empty">Couldn\'t reach sport headlines. Try another feed relay in Settings.</p>'; }
+  catch (e) { $('sport').innerHTML = '<p class="empty">Couldn\'t reach sport headlines just now. It will try again shortly.</p>'; }
 }
 
 /* ---------- calendar ---------- */
@@ -422,7 +449,7 @@ async function loadCal() {
   if (!S.ics.trim()) { $('cal').innerHTML = '<p class="empty">Add your Outlook calendar link in Settings.</p>'; return; }
   if (!window.ICAL) { $('cal').innerHTML = '<p class="empty">Calendar reader didn\'t load. Check the internet connection.</p>'; return; }
   try {
-    const comp = new ICAL.Component(ICAL.parse(await getText(S.ics.trim().replace(/^webcal:/, 'https:'))));
+    const comp = new ICAL.Component(ICAL.parse(await getText(S.ics.trim().replace(/^webcal:/, 'https:'), true)));
     comp.getAllSubcomponents('vtimezone').forEach(tz => { try { ICAL.TimezoneService.register(tz); } catch (e) {} });
     const now = new Date(), from = new Date(now.getFullYear(), now.getMonth(), now.getDate()), to = new Date(from.getFullYear(), from.getMonth(), from.getDate() + 2);
     const out = [];
