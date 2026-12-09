@@ -135,7 +135,7 @@ body.morning .cols{display:grid}
         <button id="play">Play</button>
       </div>
       <div class="row">
-        <input id="ytAdd" placeholder="Paste a YouTube video or playlist link" style="flex:1;min-width:160px">
+        <input id="ytAdd" placeholder="YouTube link" style="flex:1;min-width:160px">
         <button id="ytPaste">Paste</button><button id="ytAddBtn">Add</button>
       </div>
       <div class="row">
@@ -180,12 +180,15 @@ body.morning .cols{display:grid}
   <textarea id="ytList" rows="5" placeholder="Rain sounds https://www.youtube.com/watch?v=…&#10;My sleep playlist https://www.youtube.com/playlist?list=…" style="width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;font:15px/1.5 Outfit,sans-serif;color:inherit"></textarea>
 
   <h3>Outlook calendar</h3>
+  <div class="row"><button id="msBtn" style="flex:1">Sign in with Microsoft</button></div>
+  <p class="small" id="msState"></p>
+  <details><summary>Or use a published calendar link instead</summary>
   <label for="ics">Published calendar link (ends in .ics)</label><input id="ics" placeholder="https://outlook.office365.com/owa/calendar/…/calendar.ics">
   <details><summary>How to get this link</summary><ol>
     <li>Open Outlook on the web and go to Settings, Calendar, Shared calendars.</li>
     <li>Under Publish a calendar, choose your calendar and "Can view all details".</li>
     <li>Press Publish and copy the ICS link.</li></ol>
-    Anyone with that link can see your calendar, so keep it to yourself. Some work accounts have publishing switched off by IT.</details>
+    Anyone with that link can see your calendar, so keep it to yourself. Some work accounts have publishing switched off by IT.</details></details>
 
   <h3>News and sport</h3>
   <label for="region">Region</label>
@@ -204,6 +207,7 @@ body.morning .cols{display:grid}
 </aside>
 
 <script src="https://cdn.jsdelivr.net/npm/ical.js@1.5.0/build/ical.min.js"></script>
+<script src="vendor/msal-browser-2.39.0.min.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -445,8 +449,61 @@ async function loadSport() {
 }
 
 /* ---------- calendar ---------- */
+/* Microsoft sign-in (Microsoft Graph). The client ID is not a secret. */
+const MS_CLIENT_ID = '';
+const MS_SCOPES = ['Calendars.Read'];
+let msApp = null, msAcct = null;
+const msRedirect = () => location.origin + location.pathname.replace(/index\.html$/, '');
+async function msInit() {
+  if (!MS_CLIENT_ID || !window.msal) { $('msBtn').disabled = true; $('msState').textContent = 'Microsoft sign-in isn\'t set up yet.'; return; }
+  msApp = new msal.PublicClientApplication({auth: {clientId: MS_CLIENT_ID, authority: 'https://login.microsoftonline.com/common', redirectUri: msRedirect()}, cache: {cacheLocation: 'localStorage', storeAuthStateInCookie: true}});
+  try { const r = await msApp.handleRedirectPromise(); if (r?.account) { msApp.setActiveAccount(r.account); S.force = 'morning'; save(); } } catch (e) { $('msState').textContent = 'Sign-in didn\'t finish: ' + (e.errorCode || 'try again'); }
+  msAcct = msApp.getActiveAccount() || msApp.getAllAccounts()[0] || null;
+  if (msAcct) msApp.setActiveAccount(msAcct);
+  msDraw();
+}
+function msDraw() {
+  $('msBtn').disabled = !msApp;
+  $('msBtn').textContent = msAcct ? 'Sign out of Microsoft' : 'Sign in with Microsoft';
+  $('msState').textContent = msAcct ? 'Signed in as ' + (msAcct.username || msAcct.name || 'your account') : (msApp ? 'Shows your Outlook calendar each morning.' : $('msState').textContent);
+}
+function msSignIn() { if (msApp) msApp.loginRedirect({scopes: MS_SCOPES, prompt: 'select_account'}); }
+$('msBtn').onclick = () => {
+  if (!msApp) return;
+  if (msAcct) { msApp.logoutRedirect({account: msAcct, postLogoutRedirectUri: msRedirect()}); return; }
+  msSignIn();
+};
+async function msToken() {
+  try { return (await msApp.acquireTokenSilent({scopes: MS_SCOPES, account: msAcct})).accessToken; } catch (e) { return null; }
+}
+async function graphEvents(from, to) {
+  const token = await msToken();
+  if (!token) throw {signin: true};
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Africa/Johannesburg';
+  const iso = d => ymdOf(d) + 'T00:00:00';
+  const url = `https://graph.microsoft.com/v1.0/me/calendarView?startDateTime=${iso(from)}&endDateTime=${iso(to)}&$select=subject,start,end,location,isAllDay,isCancelled,showAs&$orderby=start/dateTime&$top=50`;
+  const r = await fetch(url, {headers: {Authorization: 'Bearer ' + token, Prefer: `outlook.timezone="${tz}"`}});
+  if (r.status === 401) throw {signin: true};
+  if (!r.ok) throw new Error('graph ' + r.status);
+  const j = await r.json();
+  const loc = s => { const [d, t = '00:00:00'] = s.split('T'); const [y, m, dd] = d.split('-').map(Number); const [h, mi] = t.split(':').map(Number); return new Date(y, m - 1, dd, h, mi); };
+  return (j.value || []).filter(e => !e.isCancelled).map(e => ({s: loc(e.start.dateTime), e: loc(e.end.dateTime), title: e.subject, loc: e.location?.displayName || '', allDay: e.isAllDay}));
+}
+const ymdOf = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
 async function loadCal() {
-  if (!S.ics.trim()) { $('cal').innerHTML = '<p class="empty">Add your Outlook calendar link in Settings.</p>'; return; }
+  const now0 = new Date(), from0 = new Date(now0.getFullYear(), now0.getMonth(), now0.getDate()), to0 = new Date(from0.getFullYear(), from0.getMonth(), from0.getDate() + 2);
+  if (msAcct) {
+    try { renderCal(await graphEvents(from0, to0)); return; }
+    catch (e) {
+      if (e && e.signin) { $('cal').innerHTML = '<p class="empty">Microsoft needs you to sign in again.</p><button id="calSignin">Sign in with Microsoft</button>'; $('calSignin').onclick = msSignIn; return; }
+      if (!S.ics.trim()) { $('cal').innerHTML = '<p class="empty">Couldn\'t reach your calendar just now. It will try again shortly.</p>'; return; }
+    }
+  }
+  if (!S.ics.trim()) {
+    $('cal').innerHTML = msApp ? '<p class="empty">See your Outlook calendar here.</p><button id="calSignin">Sign in with Microsoft</button>' : '<p class="empty">Connect your Outlook calendar in Settings.</p>';
+    if ($('calSignin')) $('calSignin').onclick = msSignIn;
+    return;
+  }
   if (!window.ICAL) { $('cal').innerHTML = '<p class="empty">Calendar reader didn\'t load. Check the internet connection.</p>'; return; }
   try {
     const comp = new ICAL.Component(ICAL.parse(await getText(S.ics.trim().replace(/^webcal:/, 'https:'), true)));
@@ -467,6 +524,11 @@ async function loadCal() {
         }
       } else push(ev.startDate.toJSDate(), ev.endDate.toJSDate(), ev.summary, ev.location, ev.startDate.isDate);
     });
+    renderCal(out);
+  } catch (e) { $('cal').innerHTML = '<p class="empty">Couldn\'t read the calendar. Check the link in Settings, or try another feed relay.</p>'; }
+}
+function renderCal(out) {
+    const now = new Date(), from = new Date(now.getFullYear(), now.getMonth(), now.getDate());
     out.sort((a, b) => a.s - b.s);
     const fmt = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
     let html = '';
@@ -478,7 +540,6 @@ async function loadCal() {
         : `<p class="empty">${k ? 'Nothing booked.' : 'Nothing on today.'}</p>`;
     });
     $('cal').innerHTML = html; stamp('calStamp');
-  } catch (e) { $('cal').innerHTML = '<p class="empty">Couldn\'t read the calendar. Check the link in Settings, or try another feed relay.</p>'; }
 }
 
 /* ---------- weather (Open-Meteo, no key) ---------- */
@@ -541,6 +602,7 @@ $('go').onclick = () => {
 };
 const tag = document.createElement('script'); tag.src = 'https://www.youtube.com/iframe_api'; document.body.appendChild(tag);
 fillPick(); showWall(); applyMode(); tick();
+msInit().then(() => { if (document.body.classList.contains('morning')) loadCal(); });
 setInterval(tick, 1000);
 }
 </script>
