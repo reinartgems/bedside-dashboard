@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#061a1f">
+<title>Bedside</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: cartoon sci-fi, deadpan and calm; a portal humming quietly by the bed.
+IDEA: the reference wallpaper: two travellers on a sun-baked concrete wall under a flat teal sky.
+PICTURE: the clock in front of a slowly turning green portal; optional wallpaper of the person's own picture.
+COLOUR and TYPE: night = deep teal-black with dimmed portal green; morning = flat teal sky, sandy concrete cards, rust and shirt-yellow accents. Fredoka for the clock and titles, Outfit for text.
+LAYOUT: landscape tablet first. Night: clock + player. Morning: clock strip, then agenda | news | sport columns.
+*/
+:root{--bg:#061a1f;--ink:#7fb444;--dim:#3f6a3c;--line:#0f2e35;--card:#0a2229;--cink:#7fb444;--cdim:#3f6a3c;--acc:#b6dc5a;--btn:#0d2a31;--portal:#6fae3a;--glow:.22}
+body.morning{--bg:#2a6f86;--ink:#f3efe0;--dim:#cfe6ea;--line:#cbbd92;--card:#e8ddbb;--cink:#202a2b;--cdim:#6e6650;--acc:#a8402a;--btn:#d6c899;--portal:#97ce4c;--glow:.7}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg) center bottom/cover no-repeat;color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip;transition:background .8s,color .8s;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button{background:var(--btn);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:0 16px;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button.on{border-color:var(--acc);color:var(--acc)}
+input,select{background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 12px;font-size:16px;width:100%}
+a{color:inherit;text-decoration:none}
+.app{min-height:100%;display:flex;flex-direction:column;padding:clamp(14px,2.5vw,32px);gap:clamp(14px,2vw,24px)}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top .sp{flex:1}
+.ghost{background:transparent;border-color:transparent;color:var(--dim)}
+/* clock */
+.clock{position:relative;display:flex;align-items:baseline;gap:.2em;font:500 1em/0.9 Fredoka,Outfit,sans-serif;letter-spacing:-.01em;font-variant-numeric:tabular-nums;isolation:isolate}
+.clock svg{position:absolute;z-index:-1;width:min(95%,620px);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;opacity:var(--glow);animation:spin 60s linear infinite;pointer-events:none}
+body.morning .clock svg{width:200px;left:clamp(110px,13vw,190px);top:50%}
+body.morning .sub,body.morning .top{text-shadow:0 1px 3px #0b3440}
+body:not(.morning){overflow:hidden}
+@keyframes spin{to{rotate:360deg}}
+.bgwall{position:fixed;inset:0;z-index:-2;background:center bottom/cover no-repeat;pointer-events:none;transition:filter .8s}
+body:not(.morning) .bgwall{filter:brightness(.12) saturate(.6)}
+#time{font-size:clamp(96px,22vw,300px)}
+body.morning #time{font-size:clamp(72px,11vw,150px);text-shadow:0 3px 0 #1d4d5c}
+.sub{position:relative;color:var(--dim);font-size:clamp(17px,2vw,24px);display:flex;gap:18px;flex-wrap:wrap}
+.night-wrap{flex:1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center}
+body.morning .night-wrap{flex:none;grid-template-columns:minmax(0,1fr) minmax(0,360px);align-items:start}
+/* player */
+.player{background:var(--card);color:var(--cink);--dim:var(--cdim);border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;gap:12px}
+.vid{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%}
+.vid .shade{background:#000;pointer-events:none;transition:opacity .4s}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row>select{flex:1}
+.small{font-size:14px;color:var(--dim)}
+/* morning grid */
+.cols{display:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+body.morning .cols{display:grid}
+.col{background:var(--card);color:var(--cink);--dim:var(--cdim);box-shadow:0 6px 0 #00000022;border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.col h2{font:600 22px/1.2 Fredoka,Outfit,sans-serif;margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.col h2 small{font-weight:400;font-size:13px;color:var(--dim)}
+.ev{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.ev:first-of-type{border-top:0}
+.ev b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ev .loc{color:var(--dim);font-size:14px}
+.ev.past{opacity:.45}
+.day{font-size:13px;color:var(--dim);margin-top:10px}
+.item{display:block;padding:9px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0}
+.item .src{display:block;font-size:13px;color:var(--dim)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.tabs button{min-height:36px;padding:0 12px;font-size:14px}
+.empty{color:var(--dim);font-size:15px}
+.wx{font-size:clamp(17px,2vw,24px)}
+/* overlays */
+.ring{position:fixed;inset:0;background:radial-gradient(circle,#2c5a1dee,#05181ef5 70%);display:none;place-items:center;z-index:20;text-align:center}
+.ring.show{display:grid}
+.ring .big{font:500 clamp(64px,14vw,160px)/1 Fredoka,sans-serif;color:#c8ec6c}
+.ring button{min-height:72px;font-size:22px;padding:0 36px;margin:10px;border-radius:20px}
+#dismiss{background:#f4d548;color:#1f2a2b;border:0}
+#snooze{background:transparent;color:#c8ec6c;border:1px solid #c8ec6c}
+.start{position:fixed;inset:0;background:radial-gradient(circle at 50% 45%,#1d4a22,var(--bg) 60%);display:grid;place-items:center;z-index:15;text-align:center;padding:24px}
+.start.hide{display:none}
+.start button{min-height:64px;font-size:20px;padding:0 30px;border-color:var(--acc);color:var(--acc)}
+.sheet{position:fixed;inset:0 0 0 auto;width:min(480px,100%);background:var(--card);color:var(--cink);--dim:var(--cdim);border-left:1px solid var(--line);z-index:30;overflow-y:auto;padding:22px;transform:translateX(100%);transition:transform .3s}
+.sheet.open{transform:none}
+.sheet h3{margin:22px 0 8px;font-size:17px;font-weight:600}
+.sheet label{display:block;font-size:14px;color:var(--dim);margin:10px 0 4px}
+.sheet details{font-size:14px;color:var(--dim);margin-top:6px}
+.sheet ol{padding-left:20px;margin:6px 0}
+.chk{display:flex;gap:6px;flex-wrap:wrap}
+.chk label{display:flex;align-items:center;gap:4px;margin:0;color:var(--ink);font-size:15px}
+.chk input{width:auto;min-height:0}
+.dimmer{position:fixed;inset:0;background:#000;pointer-events:none;z-index:10;opacity:0;transition:opacity .6s}
+@media(max-width:900px){body.morning .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.night-wrap,body.morning .night-wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.clock svg{animation:none}}
+</style>
+</head>
+<body>
+<div class="bgwall" id="bgwall"></div>
+<div class="dimmer" id="dimmer"></div>
+
+<div class="start" id="start">
+  <div>
+    <p class="small" style="max-width:34ch;margin:0 auto 18px">Tap once so the tablet lets the dashboard keep the screen on, play YouTube and sound the alarm.</p>
+    <button id="go">Start dashboard</button>
+  </div>
+</div>
+
+<div class="app">
+  <div class="top">
+    <span class="small" id="modeLabel">Night</span>
+    <span class="sp"></span>
+    <button class="ghost" id="modeBtn" aria-label="Switch between night and morning view">☾ / ☀</button>
+    <button class="ghost" id="dimBtn" aria-label="Make the screen darker">Darker</button>
+    <button class="ghost" id="fsBtn">Full screen</button>
+    <button class="ghost" id="setBtn">Settings</button>
+  </div>
+
+  <div class="night-wrap">
+    <div>
+      <div class="clock"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><radialGradient id="pg"><stop offset="0" stop-color="#e9f9b0"/><stop offset=".45" stop-color="var(--portal)"/><stop offset=".8" stop-color="#2f6b1c"/><stop offset="1" stop-color="#2f6b1c" stop-opacity="0"/></radialGradient></defs>
+<circle cx="100" cy="100" r="96" fill="url(#pg)"/><g fill="none" stroke="#dff59a" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M100 30a70 70 0 0 1 62 94"/><path d="M100 170a70 70 0 0 1-62-94"/><path d="M60 52a55 55 0 0 1 78 10"/><path d="M140 148a55 55 0 0 1-78-10"/><path d="M100 62a38 38 0 0 1 36 46"/><path d="M100 138a38 38 0 0 1-36-46"/></g></svg><span id="time">--:--</span></div>
+      <div class="sub"><span id="date"></span><span id="alarmInfo"></span><span class="wx" id="wx"></span></div>
+    </div>
+    <div class="player">
+      <div class="vid"><div id="yt"></div><div class="shade" id="shade" style="opacity:0"></div></div>
+      <div class="row">
+        <select id="pick" aria-label="What to play"></select>
+        <button id="play">Play</button>
+      </div>
+      <div class="row">
+        <span class="small">Sleep timer</span>
+        <button data-t="0" class="tm on">Off</button><button data-t="30" class="tm">30m</button><button data-t="60" class="tm">1h</button><button data-t="120" class="tm">2h</button>
+      </div>
+      <div class="row">
+        <span class="small" id="tmLeft">Plays until you stop it</span><span style="flex:1"></span>
+        <button id="hideVid">Hide video</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <section class="col"><h2>Today <small id="calStamp"></small></h2><div id="cal"><p class="empty">Add your Outlook calendar link in Settings.</p></div></section>
+    <section class="col"><h2>News <small id="newsStamp"></small></h2><div id="news"><p class="empty">Loading…</p></div></section>
+    <section class="col"><h2>Sport <small id="sportStamp"></small></h2>
+      <div class="tabs" id="stabs"></div><div id="sport"><p class="empty">Loading…</p></div></section>
+  </div>
+</div>
+
+<div class="ring" id="ring"><div><div class="big" id="ringTime"></div><p style="color:#f4d548;font:500 22px Fredoka,sans-serif">Rise and shine</p>
+  <button id="snooze">Snooze 9 min</button><button id="dismiss">I'm up</button></div></div>
+
+<aside class="sheet" id="sheet" aria-label="Settings">
+  <div class="row"><h2 style="margin:0;flex:1;font-weight:600">Settings</h2><button id="closeSet">Done</button></div>
+
+  <h3>Alarm</h3>
+  <div class="row"><input type="time" id="aTime" style="flex:1"><label class="row" style="margin:0;color:var(--ink)"><input type="checkbox" id="aOn" style="width:auto;min-height:0"> On</label></div>
+  <label>Days</label><div class="chk" id="aDays"></div>
+  <label>Wake-up sound</label>
+  <select id="aSound"><option value="chime">Gentle chime, getting louder</option><option value="yt">A YouTube link (below)</option></select>
+  <label for="aYt">YouTube link for waking up</label><input id="aYt" placeholder="https://www.youtube.com/watch?v=…">
+  <button id="testAlarm" style="margin-top:10px">Test alarm</button>
+
+  <h3>Night and morning</h3>
+  <div class="row"><div style="flex:1"><label>Night view from</label><input type="time" id="nStart"></div><div style="flex:1"><label>Morning view from</label><input type="time" id="mStart"></div></div>
+  <p class="small">The alarm also switches to the morning view.</p>
+
+  <h3>YouTube to fall asleep to</h3>
+  <p class="small">One per line: a name, then a link to a video or playlist.</p>
+  <textarea id="ytList" rows="5" placeholder="Rain sounds https://www.youtube.com/watch?v=…&#10;My sleep playlist https://www.youtube.com/playlist?list=…" style="width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;font:15px/1.5 Outfit,sans-serif;color:inherit"></textarea>
+
+  <h3>Outlook calendar</h3>
+  <label for="ics">Published calendar link (ends in .ics)</label><input id="ics" placeholder="https://outlook.office365.com/owa/calendar/…/calendar.ics">
+  <details><summary>How to get this link</summary><ol>
+    <li>Open Outlook on the web and go to Settings, Calendar, Shared calendars.</li>
+    <li>Under Publish a calendar, choose your calendar and "Can view all details".</li>
+    <li>Press Publish and copy the ICS link.</li></ol>
+    Anyone with that link can see your calendar, so keep it to yourself. Some work accounts have publishing switched off by IT.</details>
+
+  <h3>News and sport</h3>
+  <label for="region">Region</label>
+  <select id="region"><option value="ZA">South Africa</option><option value="GB">United Kingdom</option><option value="AU">Australia</option><option value="US">United States</option></select>
+  <label for="sports">Sports to follow (comma separated)</label><input id="sports">
+  <label for="proxy">Feed relay</label>
+  <select id="proxy"></select>
+  <p class="small">Browsers can't read news and calendar feeds directly, so a free public relay fetches them. If headlines stop loading, try another one.</p>
+
+  <h3>Wallpaper</h3>
+  <p class="small">Pick a picture from this tablet. It shows full strength in the morning and very dim at night.</p>
+  <div class="row"><input type="file" id="wall" accept="image/*" style="flex:1"><button id="wallOff">Remove</button></div>
+
+  <h3>Weather</h3>
+  <label for="city">Town</label><input id="city" placeholder="Johannesburg">
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/ical.js@1.5.0/build/ical.min.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+const PROXIES = [
+  ['corsproxy.io', 'https://corsproxy.io/?url={u}'],
+  ['allorigins', 'https://api.allorigins.win/raw?url={u}'],
+  ['codetabs', 'https://api.codetabs.com/v1/proxy/?quest={u}']
+];
+const DEF = {
+  aTime: '06:00', aOn: true, aDays: [1,2,3,4,5], aSound: 'chime', aYt: '',
+  nStart: '21:30', mStart: '06:00',
+  ytList: '',
+  ics: '', region: 'ZA', sports: 'Rugby, Cricket, Football', proxy: 0, city: 'Johannesburg',
+  dim: 0, force: '', wall: ''
+};
+let S = {...DEF};
+try { Object.assign(S, JSON.parse(localStorage.getItem('bedside') || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem('bedside', JSON.stringify(S)); } catch (e) {} };
+
+/* ---------- mode ---------- */
+const mins = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+function autoMode() {
+  const d = new Date(), n = d.getHours() * 60 + d.getMinutes(), a = mins(S.nStart), b = mins(S.mStart);
+  return (a > b ? (n >= a || n < b) : (n >= a && n < b)) ? 'night' : 'morning';
+}
+let lastAuto = autoMode();
+function applyMode() {
+  const m = S.force || autoMode();
+  const morning = m === 'morning';
+  document.body.classList.toggle('morning', morning);
+  $('modeLabel').textContent = (morning ? 'Morning' : 'Night') + (S.force ? ' (manual)' : '');
+  document.querySelector('meta[name=theme-color]').content = morning ? '#2a6f86' : '#061a1f';
+  $('dimmer').style.opacity = morning ? 0 : [0, .35, .6][S.dim];
+  $('dimBtn').textContent = ['Darker', 'Darker still', 'Brighter'][S.dim];
+  if (morning) refreshMorning(false);
+}
+$('modeBtn').onclick = () => {
+  const cur = S.force || autoMode();
+  const next = cur === 'night' ? 'morning' : 'night';
+  S.force = next === autoMode() ? '' : next; save(); applyMode();
+};
+$('dimBtn').onclick = () => { S.dim = (S.dim + 1) % 3; save(); applyMode(); };
+$('fsBtn').onclick = () => {
+  const el = document.documentElement;
+  if (document.fullscreenElement) document.exitFullscreen?.();
+  else (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el)?.catch?.(() => {});
+};
+
+/* ---------- clock + alarm ---------- */
+let snoozeUntil = 0, firedKey = '';
+function nextAlarm() {
+  if (!S.aOn) return null;
+  const now = new Date();
+  for (let i = 0; i < 8; i++) {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i, ...S.aTime.split(':').map(Number));
+    if (d > now && S.aDays.includes(d.getDay())) return d;
+  }
+  return null;
+}
+function tick() {
+  const d = new Date();
+  $('time').textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
+  $('date').textContent = d.toLocaleDateString(undefined, {weekday: 'long', day: 'numeric', month: 'long'});
+  const na = nextAlarm();
+  $('alarmInfo').textContent = na ? '⏰ ' + (na.getDate() === d.getDate() ? '' : na.toLocaleDateString(undefined, {weekday: 'short'}) + ' ') + S.aTime : 'Alarm off';
+  const key = d.toDateString() + ' ' + S.aTime;
+  const hm = pad(d.getHours()) + ':' + pad(d.getMinutes());
+  if (S.aOn && S.aDays.includes(d.getDay()) && hm === S.aTime && firedKey !== key) { firedKey = key; ring(); }
+  if (snoozeUntil && Date.now() >= snoozeUntil) { snoozeUntil = 0; ring(); }
+  const am = autoMode();
+  if (am !== lastAuto) { lastAuto = am; S.force = ''; save(); applyMode(); }
+  if (sleepEnd && Date.now() >= sleepEnd) stopSleep();
+  if (sleepEnd) {
+    const left = sleepEnd - Date.now();
+    $('tmLeft').textContent = 'Stops in ' + Math.ceil(left / 60000) + ' min';
+    if (left < 120000 && player?.setVolume) player.setVolume(Math.max(0, Math.round(baseVol * left / 120000)));
+  }
+}
+let actx, chimeTimer, ringing = false;
+function chime() {
+  actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+  let step = 0;
+  const play = () => {
+    const vol = Math.min(.6, .05 + step * .03), t = actx.currentTime;
+    [523.25, 659.25, 783.99].forEach((f, i) => {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0, t + i * .35); g.gain.linearRampToValueAtTime(vol, t + i * .35 + .03);
+      g.gain.exponentialRampToValueAtTime(.0001, t + i * .35 + 1.6);
+      o.connect(g).connect(actx.destination); o.start(t + i * .35); o.stop(t + i * .35 + 1.7);
+    });
+    step++;
+  };
+  play(); chimeTimer = setInterval(play, 2600);
+}
+function ring() {
+  ringing = true; stopSleep();
+  S.force = 'morning'; save(); applyMode();
+  $('ringTime').textContent = $('time').textContent;
+  $('ring').classList.add('show');
+  const id = parseYt(S.aYt);
+  if (S.aSound === 'yt' && id && player?.loadVideoById) {
+    loadInto(id); player.setVolume(10); baseVol = 10;
+    let v = 10; const up = setInterval(() => { if (!ringing || v >= 90) return clearInterval(up); v += 5; player.setVolume(v); }, 6000);
+  } else chime();
+}
+function stopRing() { ringing = false; clearInterval(chimeTimer); $('ring').classList.remove('show'); if (S.aSound === 'yt') player?.pauseVideo?.(); }
+$('dismiss').onclick = () => { stopRing(); snoozeUntil = 0; };
+$('snooze').onclick = () => { stopRing(); snoozeUntil = Date.now() + 9 * 60000; };
+$('testAlarm').onclick = () => { closeSheet(); ring(); };
+
+/* ---------- wake lock ---------- */
+let lock = null;
+async function keepAwake() {
+  try { if ('wakeLock' in navigator && !lock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => lock = null); } } catch (e) {}
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') keepAwake(); });
+
+/* ---------- YouTube ---------- */
+function parseYt(url) {
+  if (!url) return null;
+  try {
+    const u = new URL(url.trim());
+    const list = u.searchParams.get('list');
+    let v = u.searchParams.get('v');
+    if (!v && /youtu\.be$/.test(u.hostname)) v = u.pathname.slice(1);
+    if (!v) { const m = u.pathname.match(/\/(?:live|shorts|embed)\/([\w-]{6,})/); if (m) v = m[1]; }
+    return (v || list) ? {v, list} : null;
+  } catch (e) { return null; }
+}
+const ytItems = () => S.ytList.split('\n').map(l => { const m = l.match(/^(.*?)\s*(https?:\/\/\S+)\s*$/); return m && parseYt(m[2]) ? {name: m[1] || 'Video', id: parseYt(m[2])} : null; }).filter(Boolean);
+function fillPick() {
+  const items = ytItems();
+  $('pick').innerHTML = items.length ? items.map((it, i) => `<option value="${i}">${esc(it.name)}</option>`).join('') : '<option value="">Add videos in Settings</option>';
+}
+let player = null, baseVol = 60, current = null, wantPlay = false;
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player('yt', {
+    playerVars: {playsinline: 1, rel: 0, modestbranding: 1},
+    events: {
+      onReady: () => { if (wantPlay) playSel(); },
+      onStateChange: e => { if (e.data === 0 && current && !current.list) { player.seekTo(0); player.playVideo(); } $('play').textContent = e.data === 1 ? 'Pause' : 'Play'; }
+    }
+  });
+};
+function loadInto(id) {
+  current = id;
+  if (id.list) player.loadPlaylist({list: id.list, listType: 'playlist', index: 0});
+  else player.loadVideoById(id.v);
+  if (id.list) setTimeout(() => player.setLoop?.(true), 1500);
+}
+function playSel() {
+  const it = ytItems()[+$('pick').value];
+  if (!it) return openSheet();
+  if (!player?.loadVideoById) { wantPlay = true; return; }
+  player.setVolume(baseVol);
+  if (current !== it.id) loadInto(it.id); else player.playVideo();
+}
+$('play').onclick = () => { if (player?.getPlayerState?.() === 1) player.pauseVideo(); else playSel(); };
+$('pick').onchange = () => { current = null; if (player?.getPlayerState?.() === 1) playSel(); };
+$('hideVid').onclick = () => { const s = $('shade'); const h = s.style.opacity === '0'; s.style.opacity = h ? '.97' : '0'; $('hideVid').textContent = h ? 'Show video' : 'Hide video'; };
+let sleepEnd = 0;
+document.querySelectorAll('.tm').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tm').forEach(x => x.classList.toggle('on', x === b));
+  const t = +b.dataset.t;
+  if (player?.getVolume) baseVol = player.getVolume() || baseVol;
+  sleepEnd = t ? Date.now() + t * 60000 : 0;
+  if (!t) $('tmLeft').textContent = 'Plays until you stop it';
+});
+function stopSleep() {
+  if (sleepEnd) { player?.pauseVideo?.(); player?.setVolume?.(baseVol); }
+  sleepEnd = 0; $('tmLeft').textContent = 'Plays until you stop it';
+  document.querySelectorAll('.tm').forEach(x => x.classList.toggle('on', x.dataset.t === '0'));
+}
+
+/* ---------- feeds ---------- */
+async function getText(url) {
+  const order = [S.proxy, ...PROXIES.keys()].filter((v, i, a) => a.indexOf(v) === i);
+  for (const p of order) {
+    try {
+      const r = await fetch(PROXIES[p][1].replace('{u}', encodeURIComponent(url)), {cache: 'no-store'});
+      if (r.ok) { const t = await r.text(); if (t.length > 50) return t; }
+    } catch (e) {}
+  }
+  throw new Error('All relays failed');
+}
+const lang = () => ({ZA: 'en-ZA', GB: 'en-GB', AU: 'en-AU', US: 'en-US'})[S.region] || 'en-ZA';
+const gnews = q => `https://news.google.com/rss${q}${q.includes('?') ? '&' : '?'}hl=${lang()}&gl=${S.region}&ceid=${S.region}:en`;
+async function rss(url, n) {
+  const doc = new DOMParser().parseFromString(await getText(url), 'text/xml');
+  return [...doc.querySelectorAll('item')].slice(0, n).map(i => {
+    const src = i.querySelector('source')?.textContent || '';
+    let title = i.querySelector('title')?.textContent || '';
+    if (src && title.endsWith(' - ' + src)) title = title.slice(0, -(src.length + 3));
+    return {title, src, link: i.querySelector('link')?.textContent || '', date: new Date(i.querySelector('pubDate')?.textContent || '')};
+  });
+}
+const ago = d => { const m = Math.round((Date.now() - d) / 60000); return isNaN(m) ? '' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' d ago'; };
+const listHtml = items => items.length ? items.map(it => `<a class="item" href="${/^https:\/\//.test(it.link) ? esc(it.link) : '#'}" target="_blank" rel="noopener">${esc(it.title)}<span class="src">${esc(it.src)}${it.src ? ' · ' : ''}${ago(it.date)}</span></a>`).join('') : '<p class="empty">Nothing new.</p>';
+const stamp = id => $(id).textContent = 'updated ' + new Date().toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'});
+async function loadNews() {
+  try { $('news').innerHTML = listHtml(await rss(gnews(''), 8)); stamp('newsStamp'); }
+  catch (e) { $('news').innerHTML = '<p class="empty">Couldn\'t reach the news. Try another feed relay in Settings.</p>'; }
+}
+let sportTab = 0;
+function sportList() { return ['All', ...S.sports.split(',').map(s => s.trim()).filter(Boolean)]; }
+function drawTabs() { $('stabs').innerHTML = sportList().map((s, i) => `<button class="${i === sportTab ? 'on' : ''}" data-i="${i}">${esc(s)}</button>`).join(''); }
+$('stabs').onclick = e => { const b = e.target.closest('button'); if (!b) return; sportTab = +b.dataset.i; drawTabs(); loadSport(); };
+async function loadSport() {
+  const s = sportList()[sportTab] || 'All';
+  const q = s === 'All' ? '/headlines/section/topic/SPORTS' : '/search?q=' + encodeURIComponent(s + ' when:2d');
+  try { $('sport').innerHTML = listHtml(await rss(gnews(q), 8)); stamp('sportStamp'); }
+  catch (e) { $('sport').innerHTML = '<p class="empty">Couldn\'t reach sport headlines. Try another feed relay in Settings.</p>'; }
+}
+
+/* ---------- calendar ---------- */
+async function loadCal() {
+  if (!S.ics.trim()) { $('cal').innerHTML = '<p class="empty">Add your Outlook calendar link in Settings.</p>'; return; }
+  if (!window.ICAL) { $('cal').innerHTML = '<p class="empty">Calendar reader didn\'t load. Check the internet connection.</p>'; return; }
+  try {
+    const comp = new ICAL.Component(ICAL.parse(await getText(S.ics.trim().replace(/^webcal:/, 'https:'))));
+    comp.getAllSubcomponents('vtimezone').forEach(tz => { try { ICAL.TimezoneService.register(tz); } catch (e) {} });
+    const now = new Date(), from = new Date(now.getFullYear(), now.getMonth(), now.getDate()), to = new Date(from.getFullYear(), from.getMonth(), from.getDate() + 2);
+    const out = [];
+    const vevents = comp.getAllSubcomponents('vevent');
+    const exceptions = vevents.filter(v => v.hasProperty('recurrence-id'));
+    vevents.filter(v => !v.hasProperty('recurrence-id')).forEach(ve => {
+      const ev = new ICAL.Event(ve, {exceptions: exceptions.filter(x => x.getFirstPropertyValue('uid') === ve.getFirstPropertyValue('uid'))});
+      const push = (s, e, title, loc, allDay) => { if (e > from && s < to) out.push({s, e, title, loc, allDay}); };
+      if (ev.isRecurring()) {
+        const it = ev.iterator(); let t, guard = 0;
+        while ((t = it.next()) && guard++ < 2000) {
+          const js = t.toJSDate(); if (js >= to) break;
+          const o = ev.getOccurrenceDetails(t);
+          push(o.startDate.toJSDate(), o.endDate.toJSDate(), o.item.summary, o.item.location, o.startDate.isDate);
+        }
+      } else push(ev.startDate.toJSDate(), ev.endDate.toJSDate(), ev.summary, ev.location, ev.startDate.isDate);
+    });
+    out.sort((a, b) => a.s - b.s);
+    const fmt = d => pad(d.getHours()) + ':' + pad(d.getMinutes());
+    let html = '';
+    [0, 1].forEach(k => {
+      const d0 = new Date(from.getFullYear(), from.getMonth(), from.getDate() + k), d1 = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate() + 1);
+      const evs = out.filter(e => e.s < d1 && e.e > d0);
+      if (k === 1) html += `<div class="day">Tomorrow</div>`;
+      html += evs.length ? evs.map(e => `<div class="ev${e.e < now ? ' past' : ''}"><b>${e.allDay ? 'All day' : fmt(e.s)}</b><span>${esc(e.title || 'Busy')}${e.loc ? `<span class="loc"><br>${esc(e.loc)}</span>` : ''}</span></div>`).join('')
+        : `<p class="empty">${k ? 'Nothing booked.' : 'Nothing on today.'}</p>`;
+    });
+    $('cal').innerHTML = html; stamp('calStamp');
+  } catch (e) { $('cal').innerHTML = '<p class="empty">Couldn\'t read the calendar. Check the link in Settings, or try another feed relay.</p>'; }
+}
+
+/* ---------- weather (Open-Meteo, no key) ---------- */
+const WX = {0: 'Clear', 1: 'Mostly clear', 2: 'Partly cloudy', 3: 'Cloudy', 45: 'Fog', 48: 'Fog', 51: 'Drizzle', 53: 'Drizzle', 55: 'Drizzle', 61: 'Light rain', 63: 'Rain', 65: 'Heavy rain', 80: 'Showers', 81: 'Showers', 82: 'Heavy showers', 95: 'Thunderstorms', 96: 'Thunderstorms', 99: 'Thunderstorms'};
+async function loadWx() {
+  try {
+    const g = await (await fetch('https://geocoding-api.open-meteo.com/v1/search?count=1&name=' + encodeURIComponent(S.city || 'Johannesburg'))).json();
+    const p = g.results?.[0]; if (!p) return;
+    const w = await (await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${p.latitude}&longitude=${p.longitude}&current=temperature_2m&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&timezone=auto&forecast_days=1`)).json();
+    $('wx').textContent = `${Math.round(w.current.temperature_2m)}° now · ${WX[w.daily.weather_code[0]] || ''}, ${Math.round(w.daily.temperature_2m_min[0])}–${Math.round(w.daily.temperature_2m_max[0])}°` + (w.daily.precipitation_probability_max[0] >= 30 ? ` · ${w.daily.precipitation_probability_max[0]}% rain` : '');
+  } catch (e) {}
+}
+
+let lastMorning = 0;
+function refreshMorning(force) {
+  if (!force && Date.now() - lastMorning < 25 * 60000) return;
+  lastMorning = Date.now();
+  loadCal(); loadNews(); drawTabs(); loadSport(); loadWx();
+}
+setInterval(() => { if (document.body.classList.contains('morning')) refreshMorning(false); }, 5 * 60000);
+
+/* ---------- settings ---------- */
+const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+$('aDays').innerHTML = [1, 2, 3, 4, 5, 6, 0].map(i => `<label><input type="checkbox" value="${i}">${DAYS[i]}</label>`).join('');
+$('proxy').innerHTML = PROXIES.map((p, i) => `<option value="${i}">${p[0]}</option>`).join('');
+const fields = ['aTime', 'aSound', 'aYt', 'nStart', 'mStart', 'ytList', 'ics', 'region', 'sports', 'city'];
+function loadForm() {
+  fields.forEach(f => $(f).value = S[f]);
+  $('aOn').checked = S.aOn; $('proxy').value = S.proxy;
+  $('aDays').querySelectorAll('input').forEach(c => c.checked = S.aDays.includes(+c.value));
+}
+function readForm() {
+  fields.forEach(f => S[f] = $(f).value);
+  S.aOn = $('aOn').checked; S.proxy = +$('proxy').value;
+  S.aDays = [...$('aDays').querySelectorAll('input:checked')].map(c => +c.value);
+  save();
+}
+function showWall() { $('bgwall').style.backgroundImage = S.wall ? `url("${S.wall}")` : ''; }
+$('wall').onchange = () => {
+  const f = $('wall').files[0]; if (!f) return;
+  const img = new Image();
+  img.onload = () => {
+    const k = Math.min(1, 1600 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+    c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    S.wall = c.toDataURL('image/jpeg', .82); URL.revokeObjectURL(img.src); save(); showWall();
+  };
+  img.src = URL.createObjectURL(f);
+};
+$('wallOff').onclick = () => { S.wall = ''; $('wall').value = ''; save(); showWall(); };
+const openSheet = () => { loadForm(); $('sheet').classList.add('open'); };
+const closeSheet = () => { readForm(); $('sheet').classList.remove('open'); fillPick(); applyMode(); tick(); lastMorning = 0; if (document.body.classList.contains('morning')) refreshMorning(true); };
+$('setBtn').onclick = openSheet; $('closeSet').onclick = closeSheet;
+
+/* ---------- start ---------- */
+$('go').onclick = () => {
+  $('start').classList.add('hide');
+  keepAwake();
+  try { actx = new (window.AudioContext || window.webkitAudioContext)(); actx.resume(); } catch (e) {}
+};
+const tag = document.createElement('script'); tag.src = 'https://www.youtube.com/iframe_api'; document.body.appendChild(tag);
+fillPick(); showWall(); applyMode(); tick();
+setInterval(tick, 1000);
+}
+</script>
+</body>
+</html>
