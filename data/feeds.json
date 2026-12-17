@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-17T01:13:13.294317+00:00",
+ "updated": "2026-12-17T02:00:12.839868+00:00",
  "region": "ZA",
  "news": [
-  {
-   "title": "Minister’s son, 11, dies after falling in pool at official residence in Cape Town",
-   "source": "News24",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHJ2RHJWR0Y0aGk0SXRhczNaUGh2R19aYUxGdXRnbndsNTktM0ZvOW9qLUQxYTB5STNRYWZRQlNudjQyMUVNNFB1V3FCdkhKd0hUM0ZaZ0x1N1I2RXJHdVAwaEhrT0xNOTdvUU81bUJQWGJYOE0wUkN3ZDMzdVlsei1nWTZ3QXNPRGd2blA4RFZ3bWQ5a1hBNjZKZnl2VkFab2RjWDBMMmpFMnZMUWVjeU9lRlhTWHlxcS0ycW5hR3pDNVJBUFd3?oc=5",
-   "date": "2026-12-16T19:11:25+00:00"
-  },
   {
    "title": "Infiltration ‘beyond remedy’ and criminalised politics — protect SA now, warns Cachalia",
    "source": "Daily Maverick",
@@ -21,16 +15,22 @@
    "date": "2026-12-16T18:28:42+00:00"
   },
   {
-   "title": "‘Reset agenda’: Cachalia calls for Hawks – now led by Mkhwanazi – to become SA’s FBI",
+   "title": "Body of Rondebosch teen recovered after Struisbaai spearfishing disappearance",
    "source": "News24",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU0FpcFZYRXJzbUdURVp2ZXQ1Vk1qNklybTRZdk81SHAtaWpST0VmZy14V0VUM21TQzVrMjdPdmtQZTB3N1FEX0ExaWxiZGJ0RUdJQ3ZZUENNNXVXLU1xTnk3a3dfUC1GSzBWbW4yYmdCcTYyUFRTclV3cFdKRS1nemdaTzBUZlBhUnhZcVMxOWlyYTZKOFRGZ0F3Z2RwWHRoY011N2JFU25sR0c2OExoTlFueWRvZld1NjMtWHc4LWszTGVmeFNLc1FXb1JRQm5ka0lLNQ?oc=5",
-   "date": "2026-12-16T02:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaGUyRUxUbUJQeVdjdWN0QlV6Wk1ZLVdRVkdMMXhZcS0wYndGdmdTbDVwNlctV3l1VjI3ZVMtMUVMMWVxcHRjd1hFTUI5MFVXdURucnpsOEFMeTdUdGstUFlYQzEwSG5PazFRMVBjZnVqbGxSQklKcEpVSmQxd3V2SC1Jei1WMVpBWTgydGZEalM2YU93UFZuc2EtRUJneEFPZW5lSGFSc2JtX1h6eXFSTDFiM2pyREFUOERkWFIxTWNFWExUTXc?oc=5",
+   "date": "2026-12-16T11:41:25+00:00"
   },
   {
    "title": "Health department urges calm after new COVID-19 variant detected in South Africa",
    "source": "Mail & Guardian",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0NXOEg3aHRhTklibkRiMkczLUp0RUpkV0oxVXlFZjJjM053R1dvNzBybVN6WGxhT1FZa2FqcGNteEoxdUtzeGZkYXRNazdQX0wtVXVIWER5eUJnRUV3dTRoOTZTZkZZcE5scGxvOG9KSkZfQjBmLWtNbXVsN0VIMnlmZUYtVktNTlNiMTZMUGZnbGx5dGtxazIzNkVMMk1EQ0xDbUplRnJrc3FRSVRJ?oc=5",
    "date": "2026-12-16T10:46:04+00:00"
+  },
+  {
+   "title": "Minister’s son, 11, dies after falling in pool at official residence in Cape Town",
+   "source": "News24",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOHJ2RHJWR0Y0aGk0SXRhczNaUGh2R19aYUxGdXRnbndsNTktM0ZvOW9qLUQxYTB5STNRYWZRQlNudjQyMUVNNFB1V3FCdkhKd0hUM0ZaZ0x1N1I2RXJHdVAwaEhrT0xNOTdvUU81bUJQWGJYOE0wUkN3ZDMzdVlsei1nWTZ3QXNPRGd2blA4RFZ3bWQ5a1hBNjZKZnl2VkFab2RjWDBMMmpFMnZMUWVjeU9lRlhTWHlxcS0ycW5hR3pDNVJBUFd3?oc=5",
+   "date": "2026-12-16T19:11:25+00:00"
   },
   {
    "title": "South Africa's poet laureate Wally Serote dies aged 82",
@@ -90,22 +90,22 @@
     "date": "2026-12-15T19:40:21+00:00"
    },
    {
-    "title": "Sharks’ Van Zyl still harbours Bok hopes as he faces his old team",
-    "source": "SuperSport",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTZnc2ZXZktUcE4wMWtwMTUyY2RBcGxBeFBCRUw3RHVNTVJzQjh3MUY4Yk1EQjZUdGo5c0ZKTGppVVhia2t5LWNTZW1oZnV0RDJtdnZQZ0V5Z3FfbklSYkIyQUFuZm1qRlhFNmJNTGUyS2k1QUVnSFRfOHI0U0Y3X3ZXT2tPWUZESDI1SUV3SEtFanJHUFBHWGswcExMMXRLSGtpM19VZV93TENYMjloeEg5ZHBibzg5SW1Wb0NTUTEyME9hWmM0enZLRTV5LS11?oc=5",
-    "date": "2026-12-15T15:18:59+00:00"
-   },
-   {
-    "title": "South Africa star Eben Etzebeth to take 'extended sabbatical' from all rugby",
-    "source": "ESPN",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmlwRTVnYWxOQXdEWWpmb19lQVZiYzFDUUJVS1VNU25KSWN1ektndVJtYTkyaXBaRVVRWWVFdThBTWVwQ0tHOWV3VGpTWHFxTVd2VGwyN0hBbDdjRXdJOVdNYkV6WkpETXd4bVM1bE9EdmNRWGJBREdrel9sSWVndHJMb1F5ODJ5ZjRBbDd6bTNaaE94blh2Q0djZUJPUjBUZVJDbWMtbVU5Ry1WeFFDUUUwanl1QQ?oc=5",
-    "date": "2026-12-16T10:56:46+00:00"
+    "title": "The extra motivation fuelling Sharks for Bulls derby",
+    "source": "Rugby365",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUndrM051Z2tOTUtSZ2w2R1JNNmVfZm11Y3RVOUl2bXlWeloxaGhSdGJ2T0xnRVFwS2t5M2YwT1lEekJKNWVTS1F5NnJHZW55WS1uZi02VEJSbk9ZbzJDN1M3ckU2T2VtWnJ3MU5uUDB2SG1XWHhsTEZTenZyNVhzVEJacjRfOGR6ejZzbktuRUI0UEV1Tm9mUXJIWEg1Z1IyeXZQWHVVMFR1djhFYWpCekxn?oc=5",
+    "date": "2026-12-16T08:31:04+00:00"
    },
    {
     "title": "Proteas women crumble to 80-run loss against India in opening ODI",
     "source": "SuperSport",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbHNRWFJfcGxTaFZ0ZmpVQWJQdUN3WVZtUF9McTFScGFaa2hQUUxTLURmcHNzeTBZbWk4TThKSmtMRy1YZTFIR3RTa2ttYkVQTk9acTExTUpTbG5kdnNCc3E1YzB6dkh1X2xYczJ5QU50V0M3a0RKZVdEUzRRdU5qRThhck1HNG05ZVhDWWliZjlZU3Q5TXhPRDFRNG9Rd3phRmp1NDJ6OHNXUEhHaUVBTzhhTF9oYzZXUFBqZU9DaDF1TktNa0VNNGxMbUQ4NHp6cnBGXw?oc=5",
     "date": "2026-12-16T17:00:13+00:00"
+   },
+   {
+    "title": "South Africa star Eben Etzebeth to take 'extended sabbatical' from all rugby",
+    "source": "ESPN",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmlwRTVnYWxOQXdEWWpmb19lQVZiYzFDUUJVS1VNU25KSWN1ektndVJtYTkyaXBaRVVRWWVFdThBTWVwQ0tHOWV3VGpTWHFxTVd2VGwyN0hBbDdjRXdJOVdNYkV6WkpETXd4bVM1bE9EdmNRWGJBREdrel9sSWVndHJMb1F5ODJ5ZjRBbDd6bTNaaE94blh2Q0djZUJPUjBUZVJDbWMtbVU5Ry1WeFFDUUUwanl1QQ?oc=5",
+    "date": "2026-12-16T10:56:46+00:00"
    },
    {
     "title": "No icon series, no problem: SA playing for more than just silverware",
@@ -146,12 +146,6 @@
     "date": "2026-12-16T10:10:53+00:00"
    },
    {
-    "title": "Springboks rule world rugby’s Top 100",
-    "source": "KEO.co.za",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfVTZYcjZNWHZPdXJoSGsxMXJsRHZ1bEFOMGNwR0RuM1lnTHR0OHlVV284cFZMNHNabHBJRFZhcGVnQTdhb1p4UGFBTFNoaVVjUVFuamNCZzN4SnpaMG4xV1I4VlRKS3BJcHpBRDZPbw?oc=5",
-    "date": "2026-12-15T12:56:30+00:00"
-   },
-   {
     "title": "Stormers ready to entertain over Christmas as Fouché calls for response against Lions",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX3hkekZ2SmlSNzZSMVNHamRWUWdBcTVzTG52QndoSjBVSk5YaW1wV3N4MU5qRFlHb0VmYTJwcTNkWVppOWVRUFdKRnhEZS1ySjloUGpTVWtNU1RjMWFYOTd0MGhxVUlXSWRUN056WFRNWHAzcnhHckVVa0lVZWNZeTlWS2JIZkw2aE9Yc0pxUFcybTVhcE5SMjgzMFJyaFJKUU5hazNnZjNXWFNRRlZHXzBjblVtX1BZRmZMRVgxNm9QeHRRU0RtemNn?oc=5",
@@ -162,6 +156,12 @@
     "source": "KickOff",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjdaYXMyNjh3ZFAxSm1mODlvbVc4cFFnT0RBczQ4aHA5UVpJVkFMLTFULXdMR0oyT3pqbzNQTFU2VkdsZ0ctLTlYb2ZFdWRqdVA1THFZVGJjcm0zejktMm5WZ25PTFN1cFpuSS1iamJPZ0E2al9kT3JGdWJncFdkNDBncHVjMlhUMWdRdg?oc=5",
     "date": "2026-12-16T18:24:38+00:00"
+   },
+   {
+    "title": "Springboks rule world rugby’s Top 100",
+    "source": "KEO.co.za",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfVTZYcjZNWHZPdXJoSGsxMXJsRHZ1bEFOMGNwR0RuM1lnTHR0OHlVV284cFZMNHNabHBJRFZhcGVnQTdhb1p4UGFBTFNoaVVjUVFuamNCZzN4SnpaMG4xV1I4VlRKS3BJcHpBRDZPbw?oc=5",
+    "date": "2026-12-15T12:56:30+00:00"
    },
    {
     "title": "Springboks lock Eben Etzebeth to take ‘extended sabbatical’ from rugby",
@@ -182,10 +182,10 @@
     "date": "2026-12-15T14:00:00+00:00"
    },
    {
-    "title": "Springboks’ Rugby World Cup opponents confirm head coach departure just months before tournament",
-    "source": "Ruck.co.uk",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWUdrSFl2LVBPTlYwNWpETmpwS0ltaVltVVc3b3JmazNOWTlvUVh6bU52RmtxR1o1LTBrMV9UU0E5ZXQxaEE2bDV3TlNkcTFvMVRmYV9qV2NHT05WZ0xyNk54dFd6NjhQVmN3b3otenlQTnBPR0NoXzJlcHNwVTB3Y1NWS0xmdXVSVkVXY3QwWkJ0RkR5LWIzcmNlamotX1dZNFE1cDNIQ1JHOUV6OWxiaU90cWdWT2RXTFlzcUwtRjMyaC1lam4wRg?oc=5",
-    "date": "2026-12-16T09:46:00+00:00"
+    "title": "Rugby’s packed calendar highlights why players need a life and identity beyond the game",
+    "source": "Daily Maverick",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSXgzTkpYeEFLMGY4dHgzSEdVZG5BZFFsWkhLOTkyOWx1eUFvWkFqemdVZTlET1pMMnQ4bnQzc3kybjdfSzJ5Q1AtSXM3bFRSSjVQLWFZQkFxcEY5M0t4TzB2ZHVUcXc0cnBkYjdpZG5qeDBaTjBzZUtOYk1hYnJ3cHF0NWZ3X2VrZUpHVHFCd3BsUWNKMTJJVVpyUElTWDhETm9ZZEMwRzV0d09fSkFKVkxXeTBCdlpJTlZIeDVGN3pJdUdnaTZ5X2NyX3NVcWxaS2t6Rg?oc=5",
+    "date": "2026-12-15T10:08:52+00:00"
    }
   ],
   "Cricket": [
@@ -205,7 +205,7 @@
     "title": "The Spin | Why Temba Bavuma’s Proteas can end England’s dominance in South Africa",
     "source": "The Guardian",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXNpVXBBQUk2b2tDSkpXMTZLZjF3TnQ1NlRENW9fYS1BbG16Wno3STAtNlpMN3djeUZ4LVhtR0M3bEo2cTFkOW5lUHdNbFBBaEdxWWlLZklZZ1RwTm5NbE1sVktMTHl5V2JBZE5WQkJ5WGRxTEFHbzkweTJhajMzTVkwVkR5c3FIQ1h0bzVoVjgwaUZsMW9PeE0yVUVQZ09qZzI3TDdYbTYyUEpTb3QxYVVR?oc=5",
-    "date": "2026-12-17T00:01:11+00:00"
+    "date": "2026-12-17T01:31:11+00:00"
    },
    {
     "title": "'He's not Marco 2.0' — Dale Steyn backs new Proteas star Duan Jansen for breakout season",
@@ -214,16 +214,16 @@
     "date": "2026-12-16T07:41:43+00:00"
    },
    {
-    "title": "Proteas needed time to recharge before next assignment, says Rabada",
-    "source": "HeraldLIVE",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRXNKZVJEOXFBM0R2c2pNVFNOR1hrVVhvQUg3bHFLTG1qWXVqX2NDTWtlNDVNUFR0SHh5WG9OVXl2bU9FdklkZHZFeVNrZWxOWjNIRkhpei02NXpQekZwVV9FZWxMc1MwYmtNSkRsZEMtQ25aWTVTUjctZm1PTi1nem42UkQ5WWpTaHZLNjVjZEcxdkhETTctcGlpMnM5ZTVaQzYxYjlrczZObXo4LTdJb2ZHaFRHdkU?oc=5",
-    "date": "2026-12-16T18:13:22+00:00"
-   },
-   {
     "title": "Debutants give Proteas fresh hope, says captain Laura Wolvaardt",
     "source": "Daily Dispatch",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa0FSdG0wQkxESndRRFpLanZjdS0wZ0k5U1A2UENraWNCeDJXN00yNkt5NUhTdlJMeHo4T19DZnk0Z29aaVpGVEhxeG5EU1pTLTRQNGplcEUwdG0xLXgwcVZ2bzRIMTJSNWtTd0dzQnN4dENWM3Y0QkEweVBMWmUzVHI4aXhmekNZZ2VfQWlmWWx2M3pncnpCUWtvd3VOTzdaeG9Gdk4tVG5FQQ?oc=5",
     "date": "2026-12-16T18:12:49+00:00"
+   },
+   {
+    "title": "Bavuma and Pretorius named in Proteas XI for first England Test",
+    "source": "HeraldLIVE",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVFE2ZExXTXBoN3dhMDB3Q29jZFFjRFYwdEFMeDY4bzIyY2NTOHNtWWlCTTlpekZwSHZPZmc0UVNUMVhxcUpCMTdzRDVCREh1X3JVaVlLNEd2NXdiYVlzUlk3WGZUbTJnX210ejR3bW9aREF0LW1aQ2VqU2dReFdrcTQ4Qlh1Z3hpblpjUQ?oc=5",
+    "date": "2026-12-16T18:12:18+00:00"
    },
    {
     "title": "‘We have fed off the hurt’: Proteas aim to end drought in Test series against England",
@@ -244,10 +244,10 @@
     "date": "2026-12-16T18:49:27+00:00"
    },
    {
-    "title": "Conrad hails Marco Jansen turning down IPL for Proteas: ‘I respect his decision’",
-    "source": "News24",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMjdwUXJwWkRheUwtRjZhNzlDNzRqaTkxaGhnbkE1blh0akpFM0dSSFhBQmJjbERLLTJUZHM5RlVyR2Fmc21RNlR5YWxNTnpKR1V0bzR4ckJaR0tpaEI0QXZzUmlrYVNsanota1lkY056Y1dLVGlWOHdRSXRvbmpGYzJZa1JlQ3l5Z1hUaGFOdzdJb0NxYVVGWko5Nm5uWWR3SktpaUxUV1NuR3lFbVZFcU1ueXBmTjF4YmhZN0RoTmludTVLV2szQjZxY1A?oc=5",
-    "date": "2026-12-16T12:05:35+00:00"
+    "title": "Proteas set sights on conquering their final frontier",
+    "source": "TimesLIVE",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcGhJWHkwMFRJSHdBYXFtT01PUkRTWTZEVmNyN25IdU5seGVQelFmR0llYndVZ1R4dXY3VHAyNTh2WVlmS0lpYTVzdFdZaGRSaHZPMkFsZlRMNjdDZGtUNnQxRHJXLVhCekl4V01heHIwZ2VXSVRyYlRpUzIxNTR1RGJ6bGxvSTVrLU0xYWNZbHZES1lFckVUY2JOMm5tbXowOFA5QzVHRFh1dEk?oc=5",
+    "date": "2026-12-16T14:31:40+00:00"
    }
   ],
   "Football": [
@@ -296,7 +296,7 @@
    {
     "title": "Minister McKenzie urges Chiefs and Pirates fans to support Mamelodi Sundowns",
     "source": "FARPost ZA",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX2tIT3p2ZS1kQk42dGhsMnNSalZ0SUl2WXlnTzNxX3FKQjhyUGZBUUJ4ZWkwZk5YM2xha2hMVlNoMlBQOTA0M2tfX2tuejBIbERRVWxzUElTcmN4ZFBJUFVMNmF5ckpLUmFSVDF4cXRBSmJQMUtqYVpQMkhmaWduRzc3azhxRlVXZXlya1p5czhpTzNmODZv?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVliZGFqWWJGUG9GSEE5NzhoU19PbWxYdUtSU0tDSGlwOVR1NkxKMGtLTWhUOS1jakR5Y082Q0lWV05tUElLd2hVdXJqVFlVZHRJeDhUeE5Cdm9xaGdJYmVXZFp5d3kwOGlnaHBYZ1hOcFRCWFVzOTBodlNtZVVuZDFTVnF0REZuMW9xTnY2VEhjdWxIek1zcVJJR2Y0bS1QZjNPOHZuTEVITG9Jc21z?oc=5",
     "date": "2026-12-16T12:18:59+00:00"
    },
    {
@@ -306,10 +306,10 @@
     "date": "2026-12-16T18:34:22+00:00"
    },
    {
-    "title": "PSG end Sundowns’ dream of Intercontinental Cup triumph",
-    "source": "Inside Politic",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR1BPZUlIUjRWa1hoVHBtRnlEMC1SQmhpRF9JaXUtMFhXNVNrUHlia3g0MlQyd1ZlN1d1YlJRMlRBRlJfWDVQLVlUSmtvSDM0NkxCQjdtQjh5NmZ1RDZYQ1dLdTNlY1JfNFZZTzljRTdfOVBrX1pLb0pjaDh3eGM2YzJoRktQb2cxUUxtbUFzbGJlXzk4ZXU4?oc=5",
-    "date": "2026-12-16T18:44:36+00:00"
+    "title": "Pirates pay for cup hangover as they miss chance to close in on Sundowns",
+    "source": "Afrik-Foot",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91RGZ3LXNESURCenRuVXQzYWpQRndGM0VMWTZoOG00dDNhaTY5dVlOWTk2YjE0alVQZWduZzBUa1VuSUtabkdWZ2ZaYkJDcDR1aW8teEwyZ20zXzB4dk5tUGd6UzRwVWMycVFORUxrdC04ZDAyakFuZ2J4T0pWdw?oc=5",
+    "date": "2026-12-16T15:36:50+00:00"
    }
   ]
  }
