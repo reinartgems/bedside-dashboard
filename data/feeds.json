@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:00:56.009403+00:00",
+ "updated": "2026-12-19T02:53:53.444027+00:00",
  "region": "ZA",
  "news": [
   {
@@ -7,6 +7,12 @@
    "source": "News24",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZkw5TURFYngzU1FuZzNCeTB4cVJqaEx3THlGNnhFdGJsbzQyVE01MGJOVUpsa0s4NndrSl9kMHpUbHpWbHNOSkN0NUR6TXU4NTljTXJlSHhPQzRXUUpNdnI5a0VWQ1JhWTBGTVRNVjZzY0dKUDdhQ0NJZzNCQ3ZZOE9tQ1JJTmFfTTgwZS1talc1cFN0Ni05Wm1acExNTEdkQjdWM25TQ2pXalNsYVN5R2ZFNW1GZUdhQnp2MlE1RTd3bVVkTUVFTXctUXduaVpsUW1IcWpqUl8?oc=5",
    "date": "2026-12-18T13:45:03+00:00"
+  },
+  {
+   "title": "Severe thunderstorms, flooding and scorching heat expected across parts of SA",
+   "source": "IOL",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHJpM0VnZUF1bUM4Yi1rck9TNk5aVmFXcmhwYXJvaGdoclJaQVBLcWdROEtkYnEydW5hVEtiQ05HeEprRHFWNlRCWm43SXI2d2p0SHhfUmw5WEJrTVdXNGNKWUFZU3Q0akg5SXdlUTBNSE81d0pLRjdpTUhvSG5aMGUwQXc1OHlEcVNmUHdiZVp2UEQtVHE3Wl9jYjFlRENHRThrODdpM0ZXS2VuZzNYSWhZUlJNdVAzb09N?oc=5",
+   "date": "2026-12-18T04:47:41+00:00"
   },
   {
    "title": "UPDATE: Fannie Nkosi to spend Christmas behind bars",
@@ -19,12 +25,6 @@
    "source": "IOL",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQnFuOWx2b3RhcERhb2VsaVBqSHFTNXQzcmMwSWlDcERXYlJoU2FJZnlNQ1NrUTJxeGdxSWlNcFM5c0R5ZWFyWjBQcERhZVRzbFhqTDBYLUVkVDloNlJ4OExqaVBBZHNRUEgtdmIyZGpCWFdHZE8tOU45V3RULW96aUNuLXJKMGRNZ1J4VW0xUDZTU0tvTnlLclB6YTdGM0dYOWpIZEl2RDhHNFN4Zmc0?oc=5",
    "date": "2026-12-18T12:54:00+00:00"
-  },
-  {
-   "title": "Severe thunderstorms, flooding and scorching heat expected across parts of SA",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHJpM0VnZUF1bUM4Yi1rck9TNk5aVmFXcmhwYXJvaGdoclJaQVBLcWdROEtkYnEydW5hVEtiQ05HeEprRHFWNlRCWm43SXI2d2p0SHhfUmw5WEJrTVdXNGNKWUFZU3Q0akg5SXdlUTBNSE81d0pLRjdpTUhvSG5aMGUwQXc1OHlEcVNmUHdiZVp2UEQtVHE3Wl9jYjFlRENHRThrODdpM0ZXS2VuZzNYSWhZUlJNdVAzb09N?oc=5",
-   "date": "2026-12-18T04:35:35+00:00"
   },
   {
    "title": "Cabinet report cards 2026: Buti Manamela",
@@ -72,16 +72,16 @@
     "date": "2026-12-18T16:12:20+00:00"
    },
    {
-    "title": "Paris Saint-Germain star Achraf Hakimi heaps praise on Mamelodi Sundowns after the FIFA Intercontinental Cup final",
-    "source": "Goal.com",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRUYtZHZ0N1J1dUEyeXVFLU1DUkZUNEw2N1lGc3ZHTmljQkdpTFpzNmlkNGk2aC1sM2FtdXl6RUtUU3dDWmNWUGg4RWtMYlhGVzJ5ekVPdkVmRWxLUXBwcEFpb2xfOW5MWEduZFdMbldIaXhxcnhzc29HTm5MMktjaGFDbWk3cFUxMjFNRDVHTkRTRVlVaEdZNWtoTERXZjNxX3FpRjZjMmYxUHBnM2E1Z0stT2ZQRjVCb05HVWJNS0RFakI1S1NpdWxFMWF4NGdZdERscUozY2RWT01PYW05VURoZ3BNQzQ4aWpIMW9rWnQxNThGYVlXVzZR?oc=5",
-    "date": "2026-12-17T10:09:58+00:00"
+    "title": "Mamelodi Sundowns close in on R1 billion in prize money over a decade",
+    "source": "BeSoccer Livescore",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM19nUnRIQTJMNmFmNDItS0I3WU5QcDcwMGZJVmJuazVkREM5QjZTNkxIYlg0U0xFWTQzXzZxZDJla3V4c1hsU3JlWUZtZ0R2T0YyZndQX01UM0R3T3VQLWNXaFpOQ2wxcXhrNk9ZQlBCc1ZyR0gzakxTV1NiS2diaVcwanhiX0V0Z3NabUlrS2R2NUV0WGVMVndFSm1rNlpwQklHSlNLUUF4QQ?oc=5",
+    "date": "2026-12-17T17:00:03+00:00"
    },
    {
-    "title": "URC PREVIEW: Sharks and Stormers favoured in derby double-header",
-    "source": "SuperSport",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaEd5dVR1V0xyZXVNUFlYTXpCckRlQkdhNzdwYjVTdk5RQXdRZ0VBamtpV2E5MnZZekhmZ3NyTGgtUkJGeV82VTdPSHVqYWZ5V1R1UHZxMWl1TTRXbzBwVWZQVEc0ZDV6aThzYkNSNFFmWi13UW9manFISHlSLVZLQkR0aDRYU2o5MXhDOEJsbXBzWUkyckdfZ1JaMGdEcGtZN3h6WFFkblB2ZjlhSnhEWk9iaEUzWUZZQmgzLVJKdkdPa0Q3b21vTnNpZXVTWHc?oc=5",
-    "date": "2026-12-18T07:14:11+00:00"
+    "title": "Sharks v Bulls: Five key battles that could steal the show",
+    "source": "Rugby365",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaTV4d3huME1MZVdqRXRpS1hFOUZVaEtSNkpkZWNMUmhPdEJaV3RMV1gyWm1GdlE4d3NYTFRGU0RBbUNjQXhZaEZOT0FrT0tDSC1GNFJBc1lUcUx6M2ZiM3hpa3U1QjRwZGpLRHJlZFJYaHBVUDJqYUNLMVBJR3dQakFZVU85SlpJUXhjX1R6Ykhkcm9oV2p5TW5tTDM3aEdFRzdHTS03SFJJR1EwUnBqbzVOOHVKNVMy?oc=5",
+    "date": "2026-12-18T10:02:33+00:00"
    },
    {
     "title": "Rulani Mokwena out to protect unbeaten run against Al-Hilal",
@@ -90,10 +90,10 @@
     "date": "2026-12-18T10:28:07+00:00"
    },
    {
-    "title": "Sharks v Bulls: Five key battles that could steal the show",
-    "source": "Rugby365",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaTV4d3huME1MZVdqRXRpS1hFOUZVaEtSNkpkZWNMUmhPdEJaV3RMV1gyWm1GdlE4d3NYTFRGU0RBbUNjQXhZaEZOT0FrT0tDSC1GNFJBc1lUcUx6M2ZiM3hpa3U1QjRwZGpLRHJlZFJYaHBVUDJqYUNLMVBJR3dQakFZVU85SlpJUXhjX1R6Ykhkcm9oV2p5TW5tTDM3aEdFRzdHTS03SFJJR1EwUnBqbzVOOHVKNVMy?oc=5",
-    "date": "2026-12-18T10:02:33+00:00"
+    "title": "URC PREVIEW: Sharks and Stormers favoured in derby double-header",
+    "source": "SuperSport",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaEd5dVR1V0xyZXVNUFlYTXpCckRlQkdhNzdwYjVTdk5RQXdRZ0VBamtpV2E5MnZZekhmZ3NyTGgtUkJGeV82VTdPSHVqYWZ5V1R1UHZxMWl1TTRXbzBwVWZQVEc0ZDV6aThzYkNSNFFmWi13UW9manFISHlSLVZLQkR0aDRYU2o5MXhDOEJsbXBzWUkyckdfZ1JaMGdEcGtZN3h6WFFkblB2ZjlhSnhEWk9iaEUzWUZZQmgzLVJKdkdPa0Q3b21vTnNpZXVTWHc?oc=5",
+    "date": "2026-12-18T07:14:11+00:00"
    },
    {
     "title": "Cecilia Molokwane handed seven-year ban by World Netball",
@@ -140,22 +140,28 @@
     "date": "2026-12-18T06:07:31+00:00"
    },
    {
-    "title": "France ‘peaking at right time’ but ‘not all doom and gloom’ for Springboks and All Blacks",
-    "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00Wnd4N01XUk02V2FsdDJsb3ZVdVZZVkJGX0xLeFNUQlZPS2d4OTlfaXI0MF9mLUZaMVRHOHMzaWx1Y0hEay1UWmNYbmh6LVB6VlFUd1lkbEhGOFU0bzVhVmgwTTRxUEVIZjVtczFrZXVBZjVud3c?oc=5",
-    "date": "2026-12-18T13:22:37+00:00"
+    "title": "Bulls must redeem themselves against Montpeillier, says Rudolph",
+    "source": "IOL",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXIybTZLdHhKSWRDRVUyWjNueXVXZ0NEVHRxT1Y1eFF3R1JCMzJ1TkJ3Q3c3Ukd6bVozbWJMdEczcDRIUmpENXlXcGxKMm04d1FVTTFsNV9LRk5MX3lLSm1rTi1EX1A4anc2TWJxTmh0NDhCakJVQTlYRkUxWU56Unk0M21VYmh0TVJrWjJXMUVnN1h5YXA5M3dnUnkzV2x1SXQ4UFhGSG5YU2Vz?oc=5",
+    "date": "2026-12-19T00:16:57+00:00"
    },
    {
-    "title": "URC state of play: Springbok firepower to light up festive derbies in Cape Town and Durban",
-    "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUFpbXN1ckdvR3d4T1BTU0NRVHcwZzRndU5TN1dMZXM1ZlNJZllXRGpjRUhtUW5tRnNYdW03QXVqWnhNbGlZanAyazZldTYxRGJzNWhtS2NNY1pub0kxQTk5Zm1WMFdPR05jc0tNSWFqaWJZSkdqeUJyZm4yMnlhQ3BCSV9hU3JELUc3c0szdVl3ekhDZ29tQUszRy1FbDRaMTh5LTN3SGd6WjdoV2NQdXIzQlFDbklLM0xVaHFkTlhtSEltNS15OFJ0X0NsUUhu?oc=5",
-    "date": "2026-12-18T05:00:00+00:00"
+    "title": "Ulster v Ospreys: Ireland cohort's' quality 'separates' sides while prop stars get 'early Christmas feast'",
+    "source": "Planet Rugby",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0ZuWXVTXzRndjJvMW1wQjMtUmxWTE9YaWNBRDBycmY4aHYtQkRRektleFRSeXhDa1hReHJtVko4OVpqWlJXQ2c4Z0NJX3JJc1FsNzZxN1pUQVZEWWhSWHBpcklPWlktTzA0NmpDUkNzVDFROWZfSEhQX0w1YXFRcHFGaGNlTnVMZFBZZHNXMVJJUmhpLW1rOEZZQ1RuNDJsWXF4ZQ?oc=5",
+    "date": "2026-12-18T22:02:34+00:00"
    },
    {
     "title": "Sharks' back-row Phepsi Buthelezi is quietly maintaining an insane URC stat",
     "source": "Rugbypass.com",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNVZVSTlSSFZTOTlqLUhWRHZIVlExck9FbVNkdE14dUtpc2s2blJpczhBUHd4MHk1TWZXU3VQVWVkd040ZUdBdlMtS1J5WkZucmxuS2dfT2QxQ1hEdWZRWTgwMlhzLTRuSzRra3pzYkRETVZGZFF2cUdOSExaTEdLNTcxRWVNY1pyazZURWJPZ0p3b3E0U3Q4ZlloUFplamFSWkpkZ2dzZ01Pdw?oc=5",
     "date": "2026-12-18T13:36:07+00:00"
+   },
+   {
+    "title": "WATCH | IOL Podcast: Unpacking the Springboks’ dramatic rugby year and the global rugby landscape",
+    "source": "dailynews.co.za",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdE1BYlNDZzg3VDhHWkZ4ODBXdzUxTnpzQl9wdkpnYWhLRW1peDhwSVRIaVlURTZMdXhkei1teG1aRzl6LVlzd3lXa3k2SlJ5elZabjd5VFRNdTJvRFp0QTB5d2wtd3JhZ1RPMzNPbHAxcW1MUlVWRUlxZGZLVExtSkNTWDl5Nkl3NTNKc1hhQzU4WlFUcGtfdEowaWtJUFRBQzg4LVRIejFaZkxobzd3NC1YRERzWkM5MUpMRktvS21PWEVzdGJKSGpWX1FWX0wwYnJybGFtWEk?oc=5",
+    "date": "2026-12-18T07:47:34+00:00"
    },
    {
     "title": "Bok duo set for Japanese club debuts",
@@ -170,22 +176,16 @@
     "date": "2026-12-18T21:59:15+00:00"
    },
    {
-    "title": "Simnikiwe Xabanisa | GP plates and rugby rivalry: Bulls and Lions invade the coast",
-    "source": "KickOff",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX1BWVkNsZ3hzaWpCV3NpYUpzaWJwRjhlTkRrOHQ5UHNWTlpKd3Jkc3VlTTc4QndlMzIxVU5kY3NEeWZvVmxWd0RGcDVxLW9INFhNUEpmYVdkdERwbWpFSy0zLVM3VU12Z2RyU2pNbnN2bFFjWWo4eDJfQTVuczNydVpiTV9NaG0wSnU5czc0UFVKWVZta19sakZOa0h6THJYOWY0Sk8zSDZMUQ?oc=5",
-    "date": "2026-12-18T14:37:59+00:00"
-   },
-   {
     "title": "2026/27 URC: Stormers Vs Lions – Predictions, Tactical Overview, Preview & More!",
     "source": "Hollywoodbets Sports Blog",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGlrWkppUnhJcTdHVW5wOTJOWHEyWDN5WENjWEtldFd1RGk3VjZKSzJZVlo0WjdqSWtVTUtReXJSQW9kbG1wOWRpLVVHdTFoSXVsdDMtTnJaclo2TEJxVEpPQ3I3YlVRMG1UY3RiNVhVOU82UWRXU3lXNWV5LWpkMzFfZms4SlRIX0Z6aWZhcUJtQUVSbXJVSDd0eF92SDNkdmxCRkV5N1FaT2VfUkN4MGQxVWs3TjhGVkxtdDY2Tmg5eVFNM3hJUWExeHRZblljcVE?oc=5",
     "date": "2026-12-18T14:00:00+00:00"
    },
    {
-    "title": "URC, Round Seven: Predictions, teams, kick-off times, how to watch and referee appointments",
-    "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaGZxX0JsdDYtWDBSeF9hWlpHeWdjd0J1SUdGbS1Pb1QzdVZDcWpLYWhQb1d0ekl4eFo5d2R6ODBhMWczaVY1ZHFTWFMzdkF2M3pMZGZwVmNhUHYzcC05bXNwVVVDak04UjF5NHJzTmZTbUxCS010TWZPUmV4Ni1hSDZhUFVVZ3NZaEp2NFZvUlc2ZU51ZWFlV3hCTzNabzFKQVpEMHp0dC1iQVVoNE1TUGV4QnZ3U1BTM0hMRkZzZUFEYmtoUnc?oc=5",
-    "date": "2026-12-17T14:52:06+00:00"
+    "title": "Simnikiwe Xabanisa | GP plates and rugby rivalry: Bulls and Lions invade the coast",
+    "source": "KickOff",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX1BWVkNsZ3hzaWpCV3NpYUpzaWJwRjhlTkRrOHQ5UHNWTlpKd3Jkc3VlTTc4QndlMzIxVU5kY3NEeWZvVmxWd0RGcDVxLW9INFhNUEpmYVdkdERwbWpFSy0zLVM3VU12Z2RyU2pNbnN2bFFjWWo4eDJfQTVuczNydVpiTV9NaG0wSnU5czc0UFVKWVZta19sakZOa0h6THJYOWY0Sk8zSDZMUQ?oc=5",
+    "date": "2026-12-18T14:37:59+00:00"
    }
   ],
   "Cricket": [
@@ -202,12 +202,6 @@
     "date": "2026-12-18T17:58:12+00:00"
    },
    {
-    "title": "Proteas Pay the Price for Poor Bowling Lengths as England Take Control at the Wanderers",
-    "source": "newsnote",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNms5OHNzWmpTaWlKbWxLNkVYemFqYXREVVg2d0p0WWtRWGppN1gyaFY2bkpMZmswQkRnYjJHb3pGQjgtSDByUEZNWDBDUGhEeHVPN192TjA3alpLaUZQNW9val82QlZBWVBNODhhN0NiVWFVcFdxQ3BUY2FKc2RVZGlsVzYtX2E1MDE2SG0yU04tNnpwcGpkQktlQ2JGV01sTVluVlpmcmxmNFlTcm0xNg?oc=5",
-    "date": "2026-12-18T21:42:35+00:00"
-   },
-   {
     "title": "Nortje leads Proteas fightback after early England dominance at the Wanderers",
     "source": "Daily Maverick",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMUVVUlVNRzlZY1E0Y0xVY3Vpd2tnbDRhUVZhTFBfMldMdlc1NXZ5bFdFNTQwVlJDazFyUU04VUhDUnh0eFhCekYwb0x6S2JtSGdlWHJDUDlMcjBNX0NBemc1am8xME9pUWFDUGctT0JYV2M2eVI4R2NUQno1ZFNiLWN0eTYxU0N5VDB2RjM2RFlKQzFaNm9oLVkzd2ZrbnhGV1Z3YTE2RDRiQQ?oc=5",
@@ -220,16 +214,22 @@
     "date": "2026-12-18T15:45:13+00:00"
    },
    {
-    "title": "Proteas crumble as England take charge",
-    "source": "SA Cricket Mag",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05bjRSTXFTQklmSUdILU5nSDBvUjkyRnVOMVo5Q1gyVno2enZLeTBPbzVqYXZIdmp2M09raFFzT0tYdkNYMGp1VzNSblhneVhVa2pCdEZTS210X0VYZUlFdXRUSXV5cWFoa29kbEZlT1dKd3hsT3pJ?oc=5",
-    "date": "2026-12-18T16:49:24+00:00"
+    "title": "Proteas Pay the Price for Poor Bowling Lengths as England Take Control at the Wanderers",
+    "source": "newsnote",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNms5OHNzWmpTaWlKbWxLNkVYemFqYXREVVg2d0p0WWtRWGppN1gyaFY2bkpMZmswQkRnYjJHb3pGQjgtSDByUEZNWDBDUGhEeHVPN192TjA3alpLaUZQNW9val82QlZBWVBNODhhN0NiVWFVcFdxQ3BUY2FKc2RVZGlsVzYtX2E1MDE2SG0yU04tNnpwcGpkQktlQ2JGV01sTVluVlpmcmxmNFlTcm0xNg?oc=5",
+    "date": "2026-12-18T21:42:35+00:00"
    },
    {
     "title": "South Africa vs England: Proteas go from 'disrespecting' Test cricket to No 1 side in world ahead of series vs Joe Root's men",
     "source": "Sky Sports",
     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWkstSXpuRUtuYTZHU2RQS0xXblpvekZiS2lkTFlrWTJMZjltUnBhNzJzY2lVaEluaGxpYkl4ckhPMGhxUDFQUzVVakFnNWk0TUYyNUdOdmJhaWp6UEJseDVCVndXbkIzU3E2QXdibUM4cm5JVEFUUWJwMjlzYTkwOU9BM2hjdkpuNVM5VE1ldnFzS25wLVJWMWc0bmpyWjdFZ2huWTdjODlBVFhOREd6X0lVbldGMUt3c2xtaGJEZjVtUnowRmxHNzlVRjBOUEhhMGRoR1RDRk1NWThMbzE0RTg2ekx3N3dfd29jNTE1aHluS3JWX191Z3NweTB0QQ?oc=5",
     "date": "2026-12-16T13:55:46+00:00"
+   },
+   {
+    "title": "Proteas crumble as England take charge",
+    "source": "SA Cricket Mag",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05bjRSTXFTQklmSUdILU5nSDBvUjkyRnVOMVo5Q1gyVno2enZLeTBPbzVqYXZIdmp2M09raFFzT0tYdkNYMGp1VzNSblhneVhVa2pCdEZTS210X0VYZUlFdXRUSXV5cWFoa29kbEZlT1dKd3hsT3pJ?oc=5",
+    "date": "2026-12-18T16:49:24+00:00"
    },
    {
     "title": "DEFINING MOMENTS PART 2: From frosted tips to SA20’s all-time top scorer",
@@ -241,7 +241,7 @@
     "title": "England's £2m magic man Sonny Baker leaves Proteas staring down the barrel at the Bullring",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa2w3NEdCU08tTVk4OFRlSjBKZkpYQ1NDWVJCT21Qc29PS3dsZEpWYUtuaWZ2bW5yNGZSOHd5SThzWUhMeXNtMzVEaFBMX3dSZW5LMWRGNnRUN1NYVkVjNldidlVZaTZsTTlpTXBmZ3ZHbVE5VUwzUi0zclJDWklUSUE2bl8yNXd6ZDNKWlY1RkpBNVJfNGNZbm56N0dORWxJa2NLYTBTd25xVXIzVEttbTRIZ0VlYWc2a0I5V0F4TzN5TDBhX0ZjUzUxQ084a09BVmc2bDUyZw?oc=5",
-    "date": "2026-12-18T16:05:22+00:00"
+    "date": "2026-12-18T16:00:00+00:00"
    },
    {
     "title": "Kapp admits Proteas Women were careless in Paarl against India, urges Newlands response",
@@ -251,6 +251,12 @@
    }
   ],
   "Football": [
+   {
+    "title": "Marumo Gallants - Kaizer Chiefs Live - Betway Premiership: Football Scores & Highlights - 19/12/2026",
+    "source": "TNT Sports",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUR2Y3hFZlRvdldKZVNDaWZCNkV4WnBRT0Q3aXlCUTVBN3I2VjNVSU5WWkJpR0NQcVFQcXVZQ3YyOUtBYUdfcVZBd2J0NVFETzgtOG4xdE1SOU5Idjk2a3gzN2dtNUF5aFdKT21hS2RJam1JQ0s4YzNoVjc1RzVnN3BVWERVdlJTMVYxaTFHMDc4Ykl2VmlRSTZwOXlhdGJCY0czVUJtZ210OWxfRFRWOWgzSGtuTHFES1E?oc=5",
+    "date": "2026-12-18T12:23:26+00:00"
+   },
    {
     "title": "Ex-Pirates coach stops Rulani's winning run at Pyramids",
     "source": "KickOff",
@@ -270,10 +276,10 @@
     "date": "2026-12-17T22:19:52+00:00"
    },
    {
-    "title": "Stellenbosch vs Mamelodi Sundowns in numbers: one league defeat in 14 and three straight 1-0 wins",
-    "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHktaEVGQzRSMDBnVGRzd19LMU16VEt2a2dHUU1RNXZua19JNGJKTU0tT3Nkc3hkdjhQV0NzNVlWSmVvektJWGc2Mlpla2s2RDJ2RmZKRG85YUE5WTVNaXk3UF9aTUw1b1FuZkt3UlE0MndtMk1VRDNDaU8zWkQyZnJxd19XNjc2WGcyVw?oc=5",
-    "date": "2026-12-18T18:30:00+00:00"
+    "title": "Mamelodi Sundowns Ladies claim record seventh League title",
+    "source": "South African Football Association",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSEp5aWxDOWlQekl2cklEYlROZi1KSjdvZERwV3E0UWlWX1p6cVZqNmxabmNUSzNJanpYX2QtMmtvN1E0VXV6d2hMMjRadkZjcmlmTno0dEZkZ3JOMEZUNGdLWnNUdnFpMG90YUpnQ3BYUE9SM2tPb0xKcExoMHVrWjNtOU0zNWNDMG1DZmtyZjB4Yks5aUFPbg?oc=5",
+    "date": "2026-12-16T19:41:24+00:00"
    },
    {
     "title": "Tlhopie reflects on father’s vision as Sundowns take on world’s best",
@@ -282,10 +288,10 @@
     "date": "2026-12-18T14:23:02+00:00"
    },
    {
-    "title": "Mamelodi Sundowns Ladies claim record seventh League title",
-    "source": "South African Football Association",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSEp5aWxDOWlQekl2cklEYlROZi1KSjdvZERwV3E0UWlWX1p6cVZqNmxabmNUSzNJanpYX2QtMmtvN1E0VXV6d2hMMjRadkZjcmlmTno0dEZkZ3JOMEZUNGdLWnNUdnFpMG90YUpnQ3BYUE9SM2tPb0xKcExoMHVrWjNtOU0zNWNDMG1DZmtyZjB4Yks5aUFPbg?oc=5",
-    "date": "2026-12-16T19:41:24+00:00"
+    "title": "Stellenbosch vs Mamelodi Sundowns in numbers: one league defeat in 14 and three straight 1-0 wins",
+    "source": "Afrik-Foot",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHktaEVGQzRSMDBnVGRzd19LMU16VEt2a2dHUU1RNXZua19JNGJKTU0tT3Nkc3hkdjhQV0NzNVlWSmVvektJWGc2Mlpla2s2RDJ2RmZKRG85YUE5WTVNaXk3UF9aTUw1b1FuZkt3UlE0MndtMk1VRDNDaU8zWkQyZnJxd19XNjc2WGcyVw?oc=5",
+    "date": "2026-12-18T18:30:00+00:00"
    },
    {
     "title": "McKenzie’s praise gives Ouaddou a boost",
@@ -304,12 +310,6 @@
     "source": "Johannesburg Sunday World",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTm4tdGNFNEZpV3pRS2FrRWJVLUxRcWJoRHU1V2pwbnQ0YnMzVmhSXzQxSU9tUmxQdTRmV1dDX2VMX05JMVlCdGk0NWowUzZTVm5HcHNQUVdoNzJ2bC1OcF9CZXJOdHBuTzUzMWlrNWlJTTlkYnBZU1VwTnNvZmI2eTdWYmFacVViNGdHdlJhX0dsbzJzU1F3eEthRy02RFR3eXhN?oc=5",
     "date": "2026-12-18T12:46:20+00:00"
-   },
-   {
-    "title": "Sundowns put African football on world stage",
-    "source": "CAJ News Africa",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcU9TSTNRREp2d2paZGpmQkdkR0JEblJKa3RXNWFjUmVnd29VNE5FeUJ4ZG1FelZJc0VqMC1YaE5GOU13ZFUzRm92T1I0bFRMTnU2c3I2Z2s2dGlTQkVWazV0c0JUQlBJMFl3eDNOX3RCWkFNQU9Ja09HU0pCZ3N0aXY2ZmJQM3R0bkE?oc=5",
-    "date": "2026-12-17T21:36:53+00:00"
    }
   ]
  }
