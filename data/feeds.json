@@ -1,13 +1,7 @@
 {
- "updated": "2026-12-20T22:55:52.272976+00:00",
+ "updated": "2026-12-20T23:49:29.728882+00:00",
  "region": "ZA",
  "news": [
-  {
-   "title": "Two dead after KZN storms",
-   "source": "eNCA",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55ZWxIM2F5aWhmQU4xQWNVV3VJNDRyakhCekJXNzI3RGhzRmMwYVR6Q3hBVUlQV21HOThUQ3hleXZhLVdCLWpQTURNOF93cVpCdHd4TS1BOTlEV19ibnRYZk9zaC1DN0tYaENNWklkTTY?oc=5",
-   "date": "2026-12-20T14:07:06+00:00"
-  },
   {
    "title": "Cape Town man, 19, drowns after boat capsizes in Kleinmond lagoon",
    "source": "News24",
@@ -37,6 +31,12 @@
    "source": "SABC News",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTRnakhGMGFnUnZMYmxJbHV1bHJKQzhIVTliaDRiUUdLVGIwR1FtWFNWYWVTN0t4ZS1qcEJ1X3pVdVlCRG5fWU5hNUtaZG5yLTEzekVtZF9Xa2RGZDBfOWpXVjBmRlhzODVXYXJKZjRsYWpKVVNPVTFSaHc2UTFXWGVhNEwtSEhjUUpTcjl6bmk5X0cxRWQxZWh6U18?oc=5",
    "date": "2026-12-20T15:30:29+00:00"
+  },
+  {
+   "title": "Two dead after KZN storms",
+   "source": "eNCA",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55ZWxIM2F5aWhmQU4xQWNVV3VJNDRyakhCekJXNzI3RGhzRmMwYVR6Q3hBVUlQV21HOThUQ3hleXZhLVdCLWpQTURNOF93cVpCdHd4TS1BOTlEV19ibnRYZk9zaC1DN0tYaENNWklkTTY?oc=5",
+   "date": "2026-12-20T14:07:06+00:00"
   },
   {
    "title": "Court official arrested over alleged multimillion-rand trust fund misappropriation case",
@@ -170,16 +170,16 @@
     "date": "2026-12-20T11:32:26+00:00"
    },
    {
-    "title": "Coetzee Captains SA URC Round 7 Team Of The Week As Nché Claims Loosehead Spot",
-    "source": "Ruggas",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVEydW5yNzNZS1BtRlBWRnhnNFFPeUNzX1YtVjA1OTVLNXY5YllJOEZSYThWSTdzWmNzamY2azRXV3FXWEMzajh6VS1CZFJiR21jSTRPOWotU3A4eVgtZXVySW9JamdIbnk4MFpzMFBLbDNtZmJiZVJKbGtESXdCNnl5OHZXTjdsSlpEeWhkMTZXQ05VbmMwcDJ6TXhBTXdvWGc?oc=5",
-    "date": "2026-12-20T16:35:19+00:00"
-   },
-   {
     "title": "URC, Round Seven - Teams and Predictions",
     "source": "Rugby365",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlNwQ1VtdDNwbFVVRUlwa0hrUmRsU21lQXI2ZFBvWmF2eDBodncyYU9yaE4xbk92SnozNWUybFd0SnV1bkh3M09mWkVyYTBWQ1AxUWNhbWpLcERaT2Y0NUZPVmxBSXhDZVNPbmlJRVNJb2JOTGJxcXQ4WXlfZ3hfVFE5WWpQRzZEZlJNZXk2bWJoZ2JIZlFtSUwwck5pZjQz?oc=5",
     "date": "2026-12-18T06:07:31+00:00"
+   },
+   {
+    "title": "Coetzee Captains SA URC Round 7 Team Of The Week As Nché Claims Loosehead Spot",
+    "source": "Ruggas",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVEydW5yNzNZS1BtRlBWRnhnNFFPeUNzX1YtVjA1OTVLNXY5YllJOEZSYThWSTdzWmNzamY2azRXV3FXWEMzajh6VS1CZFJiR21jSTRPOWotU3A4eVgtZXVySW9JamdIbnk4MFpzMFBLbDNtZmJiZVJKbGtESXdCNnl5OHZXTjdsSlpEeWhkMTZXQ05VbmMwcDJ6TXhBTXdvWGc?oc=5",
+    "date": "2026-12-20T16:35:19+00:00"
    },
    {
     "title": "URC result: Bulls snap Sharks’ 10-match winning streak at soppy Kings Park",
@@ -270,6 +270,12 @@
     "date": "2026-12-20T08:22:54+00:00"
    },
    {
+    "title": "South African football stands at a crossroads after Bafana and Sundowns’ global exploits",
+    "source": "thenational.co.za",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHhLeGJTT0FRdUJjbWZrMUlsc295QVhZTTFfcWZXclI0eVBCdlRqODV1NS1hNGl5NEJQbjQwU0p2M1pOTG9qWkxpUE1sTkpLQnBwT3I0UjBjcnpvSVRLUmFjSWwwYW9tNmNmUy1JTmNlNW4wX0JQN2Q5dWpnSmNoTG1IaHVLUkc5b3FEVmJYM213bnFpdUt1ZHBvZ0ktZ3Z0WVNiaDhTN1piZGhKd2k5S3BtS3JzOVJyUXFxeDlOcXNvWXpnS2tLX1hrNA?oc=5",
+    "date": "2026-12-19T06:00:00+00:00"
+   },
+   {
     "title": "Mamelodi Sundowns Forward Arthur Sales Hospitalised After Serious Head Injury",
     "source": "newsnote",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMkpsbDc1VFhEWmhCV1d2NWVOeHJkcVZjbWNhcG1FMDlsYUhNNGcza25BaGlmemktUHN4VmlDb3hOOTA2ajJrNE9MdnZGaXlaUjVtTG1hYUpzTTc1bFNmV2hMbi1pS1FuemJpMElYLXhGSmQ0RjZCT1BMNFg0cVFUUVktbjZEd2VfUExoUFBqVWM3QndGX0s5LUx0Y2lmLUFUSVdR?oc=5",
@@ -280,12 +286,6 @@
     "source": "Flashscore.com",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSldGeGRTVmNMN1pZTlFlSk5felpIYU5FYUY5UFo3SHJwdmtQT3M4WmJWeERzWDFxU2NyLS1jTnotWDlYQUw3TnJoRzk2b3UwWTJNYVFaS1dpa1BBMGh0MU9fVWtISmZpR0ZDYnpXWE1oSjlDckR0b2RjLVVLTEZ2TEhBemZIRkZPRUxRcmFLcnp0eDE1clBUV3RwOE1vMm1kNHgzUnhuX1FNOWg3ZTVvS3Y2VzNYYXJGSGlLQXZrcw?oc=5",
     "date": "2026-12-20T06:00:42+00:00"
-   },
-   {
-    "title": "South African football stands at a crossroads after Bafana and Sundowns’ global exploits",
-    "source": "thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHhLeGJTT0FRdUJjbWZrMUlsc295QVhZTTFfcWZXclI0eVBCdlRqODV1NS1hNGl5NEJQbjQwU0p2M1pOTG9qWkxpUE1sTkpLQnBwT3I0UjBjcnpvSVRLUmFjSWwwYW9tNmNmUy1JTmNlNW4wX0JQN2Q5dWpnSmNoTG1IaHVLUkc5b3FEVmJYM213bnFpdUt1ZHBvZ0ktZ3Z0WVNiaDhTN1piZGhKd2k5S3BtS3JzOVJyUXFxeDlOcXNvWXpnS2tLX1hrNA?oc=5",
-    "date": "2026-12-19T06:00:00+00:00"
    },
    {
     "title": "Orlando Pirates coach Abdeslam Ouaddou explains why Buccaneers must continue challenging for PSL honours - 'It's good for the health of the competition'",
@@ -302,7 +302,7 @@
    {
     "title": "Patriots' TreVeyon Henderson out for Monday Night Football vs. Chiefs",
     "source": "DAZN",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONHpUSUR2WUxmT2JZTDNBanNubTVmM2w5c25fWk1JdlJlblYweUFJZXhKVmF2VWpRUTdrSkViaUZPSHFwUHAzS1JBakFUZUcxZ2hCMTdHR3FvTktoRnJDNnNVbFZPeVVCamdxMjZZV3JSaExNYlFWRzhxM3ExTWlINkc3YlAwR000VjNtZlE5Q2cwaU5jYlVmUDg1N0o1Ry1TNjNuWlpMbWVGLUIzVkw5SWFub2RhVHRaYTh5UWZqZ1hUWTRybHZaNUFTLWpuMkRnUUczeV9DWEx1VVRBX2o4OVdHMkg3YnZENnBVbEdn?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSFhlYUpXVjJfdGc3T3ZnRWwwNXZWNUFodEZoTkFvUmVHdFM5VHI4M09DWFAtZEZvTHJnM0dCZWZfSG5NM2RmTnJQYld1bmlVRGdCX090bXhFdWNlS28xTUM5ODdHcE1QTVk5MGNxazhLVFdlY2ZkM3Q2R0VBa3JrbE4zVWdfRlV6QXdIcUxqZW9oR0k0MVRGV3VJcDRhMlE1YzlicTJRZFpTby1IMWp4eXpuOXJWdjJzUVNKRjVWMUFTdVVLM1FKN0h1S2RUX2NtbzN6WXpNNnRESFMtT1RnSGRR?oc=5",
     "date": "2026-12-20T18:51:56+00:00"
    },
    {
