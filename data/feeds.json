@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:04:37.966555+00:00",
+ "updated": "2026-12-22T19:57:39.160831+00:00",
  "region": "ZA",
  "news": [
   {
@@ -9,16 +9,16 @@
    "date": "2026-12-22T17:24:24+00:00"
   },
   {
+   "title": "Body found in Crocodile River during search for missing Boksburg man",
+   "source": "IOL",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeEoxaUZjY3JqUE4za3FYNFpIZkFKbnlmdW0ya0ppckIyeE9GRS1wTGNuS1BmRmVIb3hnR1EtNC1nNm5xT0lhTU9MU3REYk5ZOHJ1S19YV3RNLW1iVVM1cjVFWFZhU1NPT2JtVnBqVjFfcUhvTVkxTjFDeFhFaEh3QTNhSlgxSXlsNDc4ZXdtOU9NVHIxUXRrTDdFdlFjNG5oUkV3dmgyTGpfSlg3N2ZNSTV0aXdzeHFlV0FWLQ?oc=5",
+   "date": "2026-12-22T15:13:15+00:00"
+  },
+  {
    "title": "160,000 sign petition over Nsfas 2027 funding",
    "source": "TimesLIVE",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFV5Q2xhMVh3R2c3TzBxWkYwT2g3eHpITkdHWmc3LUFPbE1NSXZnV2hmUWpPdVpja2t4Q2ROdW9yNU11Nk1wcGoxVjFwUGFSLXF1SUFscmlUUjE2SFMxVkJvSTV2WGx6TElyRERqTFdxdU5XRGtwbTVjR0dCWV9pQnFLb0lCT3VLWDhjZUdyallLM05KQVF6WHhTNlcybXRfNXI2UA?oc=5",
    "date": "2026-12-22T11:36:25+00:00"
-  },
-  {
-   "title": "Wednesday’s weather: Hail, heavy downpours possible in 5 provinces",
-   "source": "News24",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUs4dlhkQTJfVUgxODRJbE8zRWVqMk0xaGxjLUpYemU2YThTQWhhR01KVWxsLWhlMTA1eW85UE5tZzFfMlJTRWJUSGtSeUxyZGFaTGpxc1BabWNkZFhRc01fSXU2cmpHT1p1VWgzblAyWWNWdkRGU3VnM3JIVEF3dXdSc1FZdS0xZExfVUR6Wl9sV0N0YVNWMk1DeU12WGkzUVJlOHFpZEd5aF9lNjJsa3VxSWw1V3M?oc=5",
-   "date": "2026-12-22T16:31:33+00:00"
   },
   {
    "title": "ANC’s 2027: A new dawn or a political sunset?",
@@ -27,10 +27,16 @@
    "date": "2026-12-21T03:00:00+00:00"
   },
   {
-   "title": "Widow asks Ramaphosa to break his silence on top cop Mfazi’s murder",
+   "title": "Wednesday’s weather: Hail, heavy downpours possible in 5 provinces",
    "source": "News24",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSF9DS3pQUDZ0cy1Kb2tVbV9IbWRtSXdEbnc3YjRWaWd3aURmaWZ4SGVacXNYWFB6d3J0aFprQ1FwbmxvVkZrdldVRkNSUG9GbFZDQlRVY2MyVS1ZdHQtdTNCdXR3Z2g5X1BhbXhjSE5XaFhVVURzN0dTTjg2NmtpRWg0TWwzUktDSjJMazJITUlDVFVqdWlrM1dDb0NFckh0cHZNT3BVZzl2TFFCam9vOGl3bFRPeGs?oc=5",
-   "date": "2026-12-22T12:49:21+00:00"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUs4dlhkQTJfVUgxODRJbE8zRWVqMk0xaGxjLUpYemU2YThTQWhhR01KVWxsLWhlMTA1eW85UE5tZzFfMlJTRWJUSGtSeUxyZGFaTGpxc1BabWNkZFhRc01fSXU2cmpHT1p1VWgzblAyWWNWdkRGU3VnM3JIVEF3dXdSc1FZdS0xZExfVUR6Wl9sV0N0YVNWMk1DeU12WGkzUVJlOHFpZEd5aF9lNjJsa3VxSWw1V3M?oc=5",
+   "date": "2026-12-22T16:31:33+00:00"
+  },
+  {
+   "title": "Brent Andrews murder: R1 000 bail for ex-girlfriend linked to fatal Germiston assault",
+   "source": "News24",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMUhtNzJsYkQyRFV0MVFLYVREYVVCR1BiaXktUTIxNHd2eDNhaDd5YjM1d0ZCMEwtdWcxLVZLZXRPZjdGWGRKdGcwd3k0Nlk3QjNSejZUdWFQSmpUT2ZmYmN6VWhDRWtXSHZtYWdYRmZ2ci1qc0k2MHJaQndmV2VZbmlJYkM4VFI5UUlEWjQ2amdoYWMyT2tMMVE1ZV9YR2NRSHV6ZngwM2Z2eEt0YjRpeUlyYnlOS2FLZm0xQUgyejdyRnFodG9fQmtlU1FrVFZMdkJpT0wyNmZaaXNSVWdj?oc=5",
+   "date": "2026-12-22T12:55:20+00:00"
   },
   {
    "title": "Identikidz reunites 52 children with caregivers in first week",
@@ -42,7 +48,7 @@
    "title": "Drunk-driving busts put Western Cape in SA's top four",
    "source": "Daily Voice",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONktuLV9BcHVBclk2TzdLdFBDcVJTb1B1dU9MY2Y5MUhQUnhXdTdkMzB3QkxLSmltbVFkeFlLeUVCT1UzeDVrbG1ub292VUNlVEpUaVVZQ1RaZXdYSTd6UWctRkh4c1k3Nmt5WXNTaElWSXl2aVZOS2JlMHloYmRXZkd0VGlzQWEzZHI0ZGhkZjVtM1JFVDZfblE0cnVJMktfajRyVW95TnhOOEE?oc=5",
-   "date": "2026-12-22T04:42:49+00:00"
+   "date": "2026-12-21T16:42:49+00:00"
   },
   {
    "title": "Public warned as police intensify crackdown",
@@ -55,12 +61,6 @@
    "source": "Mail & Guardian",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXWGhNUUNGdXFZY1hoblZyWjlQU2hxTzhzUmVPM0dRTGpMZ2MyR3hWQjVpaGxaVkV1THgyWW14ZnJxV1BULU93Z3lvTWpiamgzcUt3b2dzaDdwX05xYUZGVFJrMnRwTkpuVXFyRnBZbGplSGc?oc=5",
    "date": "2026-12-21T09:16:12+00:00"
-  },
-  {
-   "title": "WATCH | Mogul’s private home disconnected over R400 000 debt",
-   "source": "The Witness | Your compass in the community",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHBiUkZyN2ZySnJRTTl3S0VfTGwzamtfbXdWa1k5dllqXzE0N2QyeVZWY2EwcTBLNG9RVk9pdTVCV3lQcktYbXlRak1yMTBLaUJwemZBUDA3RFNuMENsWU1UdEl5SkhMYjR0c3pyd3lZNDJvNFhBb05GRTM1MGwxRmR2M0gyMlRMSnk0azNHbWYyX3NQV0tjOUcwRmQ?oc=5",
-   "date": "2026-12-21T14:05:08+00:00"
   }
  ],
  "sport": {
@@ -78,12 +78,6 @@
     "date": "2026-12-22T09:08:05+00:00"
    },
    {
-    "title": "AmaZulu coach Arthur Zwane impressed by squad discipline as Usuthu draw level with Mamelodi Sundowns on the PSL log - 'They showed they can be responsible'",
-    "source": "Goal.com",
-    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTVFHRThiajRwYkpkSG5sbUItLVhDVWlJajUwaFZtRExMc3AzRmFVd0VlcmhuanNCbUZwd0RnYjVMZ3hjSmcxSzR5MU9IWFpEWllmSGFKNTRQaTByQXlBUmFBQ3dNUXB3UVdkYXZsWEhBUlN5ODBnUDd1djJvVDgxY2M1a2NqMlZ2QjFxT1F3cjZ5eTd4b3RMVjRuYm82TTdDU2hzb2tINHdXNDMxVUVDTGxOZFlsRmJoMnpKeG1Kd2ZsTVpuZTc0NTJaY200bzhsREhOMERMOU9BRlhOcjdFNUhhT25lMU9XUHA5Y2xwcW5jOWtKNnMxYW5mOVo5UU8wZmtNSXhCellTS1NVMnZPXzZHUEpxa3B1LWx1bDRWQTRvUnRFaktSZDhSRQ?oc=5",
-    "date": "2026-12-22T10:20:00+00:00"
-   },
-   {
     "title": "BOK YEAR-END WRAP: Winning the RGR was what 2026 was all about",
     "source": "SuperSport",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdElQRzJEY0tpaTFUclotSkVOY0pPYlFuYWw5aFp4cVBmclIwTmtCMGhCRFZhM1RnbnRMdndXU29TU0JMeGdlSDVzb3hQNzFqQUUxc0prZmVYMUNKbjZFUWVhMmlNdkZvYnFSY0tNckYxM2pUQ1k0LUR2ZlAzSXhaSTVOV25kcDN2ZFJ3VG54ZFM3a0ZLWWNUYW1RTC15cU9kUXpmMEtjSmJqV1pGRDdEYnRyZjNyUmVfWC1VYmEwZW1zZndQWWhGbXVoNjk?oc=5",
@@ -94,6 +88,12 @@
     "source": "Goal.com",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2k0SUFsdDlCSEdaSXNpVVVVMDJLMEs2S0lZNzV3NW1QMWhIOGtHWmN6QmRxSXJmUTlzMmNSX0VmSllGTlE5LVVyUGZYM0F4UDFvTHdKcDVVdWxqZWZabTM1eGdDZlJ0ZWR2cndNeUxMc293X2hGV19fS2hVOWQ0V3Y0aEMxN2RlRzVfN0UyWGRYZXRhbzhfeDJxSVY3WmMwckFCbGpOS2ItWTNwV2FGMlpMUFBZRDZ3MEExWWJRYmlNR0t6QThpMzNkbGQ5SGNHWUxFTW5ZMUJCUVZBbFE?oc=5",
     "date": "2026-12-22T05:00:00+00:00"
+   },
+   {
+    "title": "AmaZulu coach Arthur Zwane impressed by squad discipline as Usuthu draw level with Mamelodi Sundowns on the PSL log - 'They showed they can be responsible'",
+    "source": "Goal.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTVFHRThiajRwYkpkSG5sbUItLVhDVWlJajUwaFZtRExMc3AzRmFVd0VlcmhuanNCbUZwd0RnYjVMZ3hjSmcxSzR5MU9IWFpEWllmSGFKNTRQaTByQXlBUmFBQ3dNUXB3UVdkYXZsWEhBUlN5ODBnUDd1djJvVDgxY2M1a2NqMlZ2QjFxT1F3cjZ5eTd4b3RMVjRuYm82TTdDU2hzb2tINHdXNDMxVUVDTGxOZFlsRmJoMnpKeG1Kd2ZsTVpuZTc0NTJaY200bzhsREhOMERMOU9BRlhOcjdFNUhhT25lMU9XUHA5Y2xwcW5jOWtKNnMxYW5mOVo5UU8wZmtNSXhCellTS1NVMnZPXzZHUEpxa3B1LWx1bDRWQTRvUnRFaktSZDhSRQ?oc=5",
+    "date": "2026-12-22T10:20:00+00:00"
    },
    {
     "title": "Bafana Bafana's Mbekezeli Mbokazi wins three awards in Chicago Fire's end of season fan honours",
@@ -114,30 +114,30 @@
     "date": "2026-12-21T09:00:02+00:00"
    },
    {
+    "title": "Fenerbahce v 24 Erzincanspor (22/12/2026)",
+    "source": "Flashscore.co.za",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVRCVGJabk1ycUJWWURxdmNYelRGQmJNQ3IxMlpqb0NVdFJCSnRESEpHams2SGs3dmowVHZLTHFUSmp0S05nb2w3a2xxZy1ZZ211dUlwS0R6Q04yLUdOYkNNWnZRVTZIYkV4b1F0RUtXZWJRRmE0Z2hoVV9KeWJaU0JsamVnZEpDUjlEbFZmeFRvNWVTOUtneXlyMU9mZmluSWZpQWpR?oc=5",
+    "date": "2026-12-21T22:03:05+00:00"
+   },
+   {
     "title": "What PSG star Achraf Hakimi told Ronwen Williams and Sundowns players in Qatar",
     "source": "FARPost ZA",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb2FzcU9EMUdPV0lwODJWSFFIMWtrUFBfSktLYmpuaWxqdmp6d0xubE9xcTlkVGhoME9BWVlwRGNrMENIWEJRblI4U09UYVZ0X3NDZURuQm5TMzJkWGVDNTIzNGRwM1hSb29tNEF3YzV6TGdqSVQ3Vmo2UlhTOEd5bGp2bVEzc3BwRWYzN19Nbzk3ajRMOXlv?oc=5",
     "date": "2026-12-17T06:15:21+00:00"
-   },
-   {
-    "title": "DAY 4: Bavuma and Pretorius help South Africa hold on",
-    "source": "SuperSport",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXEzRWRtNjhCX3hHa0J4MGlMeGUtcWhjU0U1amZSNFBGaVAyc0JWU2ZTSmtiZ29HcVh2RmlacUprSEJWaUhtdkF5Y0lWMHFVVFhvWkprSzl0VUxoamROd1MwMElobTFqNkdEcUpXMWszd05TQ3VrSjRYZ01DMFJ4Y29BMHVlWEU4cmNtaXFlTWMtNTJ1UENrR29DNlhaU1hlMFZMRlUxelM1d3RZallleWFvdm9Ub3Jrc05iYjN5bGlkckk?oc=5",
-    "date": "2026-12-20T13:07:04+00:00"
    }
   ],
   "Rugby": [
+   {
+    "title": "Springboks for RWC 2027 will have a familiar look, but who are potential bolters?",
+    "source": "Daily Maverick",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWVZoX25hS0JZeTdSZkJCQ0IweGR0b0o1Qy16OHpfMkRvQVQ4NkU5U01WYjdVX2huWGFXZUdNQXZaR0dsbXRJck5TMC04enp1WTUxV05FdFRnb01IakdpLTRvN1lEb0lOOVp5VEFrZ09yWm9MbVk3eEY4WUF0d2FlRUpRazRCMDVpZFZpMDdsQi1mSTBPdy1WZlN3ZlBBQ1d1S21RX2tFanNNblliUEx5Zk16SzJDNF9IaC1rSTN1UUNqdXJ6MTlDcUxhYw?oc=5",
+    "date": "2026-12-22T19:01:17+00:00"
+   },
    {
     "title": "Eben Etzebeth takes aim at Antoine Dupont’s ‘childish’ celebration after Springboks defeat",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGZFY1UyY0FXeEFLVk92dHVPd3dnSVhiQmpRZXI3dThHU1dSeVkwRHZQWWl5U3pQcnlfMVcyaE5NSk8xNGRKT2VGMm84bF8xaDBwakFGOHVCTWhqSW5FNjMwN0VWZVJfWlQ3SkVncXZySWlocUcwaVY4aDZBNmJxN1FWWmZ0TThtd1N4Q2Utd0RSWVlPX1Q5NkdHSUpxRndzd3hlbjZWUm5TeTBFdU9sX1ViVlRDX2owcm4zc1pCX1JCTVAwTEJVQVY5TFM1dVBzckE1WFN0cw?oc=5",
     "date": "2026-12-22T11:37:49+00:00"
-   },
-   {
-    "title": "Springboks for RWC 2027 will have a familiar look, but who are potential bolters?",
-    "source": "Daily Maverick",
-    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNTG5aUXBqcXMzdmJnSFVtck9RMWFfTVVhYTF3NTRUeFltZVI2T01HSVV2WUZlWUo2clMyTDJReXB4YUJ5VG82Wnp4RmJZVFhkVElteGNydjBIUi1McXlMUkRmZ3NmaE16LVZtR1hyT05PNXB3SUFUOFZEMTg2TVdtbFdwY0dGeXR0NjV2dzRQdFdYT2s4V3Z1bTlYZDlqUjZ0YmxJWFF0VDlWYTVoVUFkZUtUXzVWX0J0a2o5andKSGlFTHNfMGVINkZ4V1NWU0szeE93RzgtbHdjMFEwOEdwSmJDZUk1VzVOcDQyY2dOdXZRNUVhSmppaV9ocTlrOTBzaTRDLXJ2MFRFbGZqckN3RGc2X2N6NVpLamtFaXYzNXlUVTYxNGFxSGhjNE5nUm5FN0JNelRn?oc=5",
-    "date": "2026-12-22T19:02:35+00:00"
    },
    {
     "title": "Who Is Your URC Team's Biggest Derby Villain?",
@@ -146,22 +146,22 @@
     "date": "2026-12-22T15:00:00+00:00"
    },
    {
-    "title": "Front-Row Overhaul and the Flyhalf Dilemma: Shaping the Springboks’ 2027 Rugby World Cup Squad",
-    "source": "Ruggas",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDd0MTlCV2lTeUhhOFYtZDNlUGk1S1NmbTdJWXNKMFQ4YVNNTUNRTVdmY1M4eElZdGdYUXVhUzY4RFNBXzRkRTRvX2hTU1hxNTBXd3U3bjJ5eV9KT1dUczNhOGJvUTVEVXktVXRKdFJtdFhTQm5WNldRNF9CcGxTU2NNNkVpbktNY1p1ZXFCSDh5TXIxVE5NZU5reG1ldE05ZHB0VFhhZTJZcFlld2xlQVJPUjQ?oc=5",
-    "date": "2026-12-22T12:22:25+00:00"
-   },
-   {
     "title": "URC, Round Eight - Referee Appointments",
     "source": "Rugby365",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDE4Z1E4eUlqZmt2SEJDQXNJSVhpSm45LWxzQ09BX09nN1dwNElxb0VIY2xQQ0p2SENwMk9ycE9EODBId2JsSWcwZF9EVmIwcW9SS09lMnFHZTNoVWFTMWUxdmdIWXpEanZ0Ry0xV2hPdTJaSEdQbHlmMkJjNTJwX3pzWmliZw?oc=5",
     "date": "2026-12-22T13:14:05+00:00"
    },
    {
-    "title": "Springboks: Rassie Erasmus to stick with the ‘tried and tested’ in predicted World Cup squad",
+    "title": "Front-Row Overhaul and the Flyhalf Dilemma: Shaping the Springboks’ 2027 Rugby World Cup Squad",
+    "source": "Ruggas",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeDd0MTlCV2lTeUhhOFYtZDNlUGk1S1NmbTdJWXNKMFQ4YVNNTUNRTVdmY1M4eElZdGdYUXVhUzY4RFNBXzRkRTRvX2hTU1hxNTBXd3U3bjJ5eV9KT1dUczNhOGJvUTVEVXktVXRKdFJtdFhTQm5WNldRNF9CcGxTU2NNNkVpbktNY1p1ZXFCSDh5TXIxVE5NZU5reG1ldE05ZHB0VFhhZTJZcFlld2xlQVJPUjQ?oc=5",
+    "date": "2026-12-22T12:22:25+00:00"
+   },
+   {
+    "title": "Is rugby impossible to referee? What 3,778 matches reveal about the game's biggest grievance",
     "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzNmTDYtUG9ZM1ZfbzdrRm9LaXJ3MHhHT0hzUXJCd1JnTmxVNExCcWE3MlM5aERsd2NPcjE5T043Z2gwWGRyTXQ1WExTdkRHdFFyeHNrdmZSN0lGeDhGS05SbEVFeXBwUGpuckxWZTNBeHR3R096RDJLRG4tQUNLQU9QYWxMZEZPTmlzMEtPekpET3pIZU1yeURJRXVMblJrcUVERzFtUURLTjlYYWc?oc=5",
-    "date": "2026-12-21T13:01:54+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVhua3o0SGowY2ZPYzBtZHctT1lDNkJZS3cxdEtOMVR3UVhQSUY3U3pURlZualJnQWRRclFneDNQT3BGNEk2UUZXWEJGdEFTcENiT2pKTlBmbWlFYmJYOUFJc2FBU2pfVkxVQWdXZm1Va3k1VkZUMFJqQ0lpaW14MkxB?oc=5",
+    "date": "2026-12-22T15:36:54+00:00"
    },
    {
     "title": "MOMENT OF THE WEEK: Siyaya lights up the URC",
@@ -232,30 +232,30 @@
     "date": "2026-12-22T09:58:44+00:00"
    },
    {
+    "title": "Kagiso Rabada: The Proteas' mentality monster",
+    "source": "IOL",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHlCM1oxamotTTBqclhCSHZnM3N3VlhMSFJDMi02QmdadDBtZEtzYXBnQnkyVWJ0Zlp2TFBQYVcyREo1OUpuRFloNk50UWFoQkczVDNXYnJJdC1aOFpoWlBvdWswQjlhZERoS3VmYWNGQjB3MzlMem9kN0dnWFdPN1g0M091VGg3VGxMc01YSXhrbmVaLXJ2NjczWQ?oc=5",
+    "date": "2026-12-22T09:14:46+00:00"
+   },
+   {
     "title": "Puttick’s Presser Perplexes as Proteas Plummet",
     "source": "Cricket Fanatics Magazine",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYlluODRjaE1BNWxRaUdnOTBNcnBjT1hjTFc0MU9ERmFOSnR0aklWd3habmlFRlpSTnk0UnEyU09mMndyTXZGeFBFc2x2RzM2MExfdEE0ZVRGQndnR2UtQnlTaG5IY3h3UFBHLTVvdzQ1VGlXY1RYTVdtcl9xWHprX1NYWQ?oc=5",
     "date": "2026-12-21T18:20:59+00:00"
    },
    {
-    "title": "Kagiso Rabada: The Proteas' mentality monster",
-    "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHlCM1oxamotTTBqclhCSHZnM3N3VlhMSFJDMi02QmdadDBtZEtzYXBnQnkyVWJ0Zlp2TFBQYVcyREo1OUpuRFloNk50UWFoQkczVDNXYnJJdC1aOFpoWlBvdWswQjlhZERoS3VmYWNGQjB3MzlMem9kN0dnWFdPN1g0M091VGg3VGxMc01YSXhrbmVaLXJ2NjczWQ?oc=5",
-    "date": "2026-12-22T08:45:00+00:00"
-   },
-   {
-    "title": "Proteas must confront failures honestly, says Bavuma",
-    "source": "Daily Dispatch",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTYwYlQ1aFBEdmh2cDNla2ltZ3BlaFFXbmFqV0lXb2J2Ri1FYWp2ODBOMDlVdnV0YnlCMkNQX0VidzRHeE1abnRiUENuWmdJOS14cGpkRF9jVzJOS3dieVMxWXZndUJtSHdOSktrandER3hyVzNlQ2toVTJzd0xIZ0RycVZUaGU5LWJHQ3VhM3NBSWk2N3h3a2NRSHZJR0lES0ZmajRLcmU?oc=5",
-    "date": "2026-12-21T16:37:12+00:00"
+    "title": "India women thrash Proteas by 154-runs in final ODI to sweep series",
+    "source": "The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX3RaczcyVGd1VHMtVlppMllILVEyZjFHRVoxVy13ejFwTG9OemJPUjJLN24wcTVkQXRTWUNXX0NpZlZlRG9WQVVQenBHVVRLN0hFSE5kQnpsYzBSNVprYTg3aVJ6WW83dUVUYnVHWGgwZ1BBUzNXU0JlTkFSNmExck80eUo?oc=5",
+    "date": "2026-12-22T19:50:23+00:00"
    }
   ],
   "Football": [
    {
-    "title": "Arthur Zwane: Did Kaizer Chiefs make a big blunder?",
+    "title": "Kaizer Chiefs advised to snap up Sundowns’ bench-warming duo – ‘Two perfect players’",
     "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1RXFycGJKNjcwQ0Y0VGFFR2pURDRsd3ZpR2lmT3ltejVJZmIwZlUzY0tVY0VmQjBoVnpfdFE1aUMyR2FPTGFrbGpDbVNxOFpnSnZqdFpGWk51cWtRYl94MWQ3TkZnNGZUd2Y0VGRzbmJ6cTk0RE42Ny0yZw?oc=5",
-    "date": "2026-12-22T17:52:07+00:00"
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GN1RxUlZFRTAtemlVdGlBYjZjNzVEd3QxZzd2UG1UcFJiNm5aRVg1X3lVcy1raHBvWXpUNXU2SEc0MWNES2s1ZDBWVlVqNkE2T3Z3bm53cGlWNzBnbGFvVGgyQzhxS1RPbXBfNnJQV0dNQ2ExdEExRjZvOA?oc=5",
+    "date": "2026-12-22T15:12:17+00:00"
    },
    {
     "title": "Troussier Defends Bafana’s 1998 World Cup Campaign",
@@ -285,7 +285,7 @@
     "title": "Chiefs Fall to Patriots, 23-20, on Monday Night Football",
     "source": "Kansas City Chiefs",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbG0yMkRTeGw3NDdqQUF6eERzMUh3STczV0VSLWdWdHNibXNsOXBtUk50bmJNb3BjREhUZ1FHd2c2NExRaDRhN05CV3dRNkJuS21Kd1FnWVNTMEJBQnJZbUFlY2MtaFBLbV9MeW1KQ0Z1djc4UVhHNGRJTDVUYjBBRzRmcTBnemJCSkE?oc=5",
-    "date": "2026-12-22T17:20:10+00:00"
+    "date": "2026-12-22T17:16:54+00:00"
    },
    {
     "title": "Stellenbosch FC vs Mamelodi Sundowns postponed due to medical incident",
@@ -300,10 +300,10 @@
     "date": "2026-12-20T15:35:54+00:00"
    },
    {
-    "title": "Kaizer Chiefs advised to snap up Sundowns’ bench-warming duo – ‘Two perfect players’",
+    "title": "Arthur Zwane: Did Kaizer Chiefs make a big blunder?",
     "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GN1RxUlZFRTAtemlVdGlBYjZjNzVEd3QxZzd2UG1UcFJiNm5aRVg1X3lVcy1raHBvWXpUNXU2SEc0MWNES2s1ZDBWVlVqNkE2T3Z3bm53cGlWNzBnbGFvVGgyQzhxS1RPbXBfNnJQV0dNQ2ExdEExRjZvOA?oc=5",
-    "date": "2026-12-22T15:12:17+00:00"
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1RXFycGJKNjcwQ0Y0VGFFR2pURDRsd3ZpR2lmT3ltejVJZmIwZlUzY0tVY0VmQjBoVnpfdFE1aUMyR2FPTGFrbGpDbVNxOFpnSnZqdFpGWk51cWtRYl94MWQ3TkZnNGZUd2Y0VGRzbmJ6cTk0RE42Ny0yZw?oc=5",
+    "date": "2026-12-22T17:52:07+00:00"
    },
    {
     "title": "Patrick Mahomes and Kansas City Chiefs have real concerns and are not NFL powerhouses, says Neil Reynolds",
