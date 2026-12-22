@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-22T03:07:15.078812+00:00",
+ "updated": "2026-12-22T03:59:43.606867+00:00",
  "region": "ZA",
  "news": [
+  {
+   "title": "Mabuyane reshuffles Eastern Cape cabinet as ANC acknowledges service delivery failures",
+   "source": "TimesLIVE",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTEs4WHFRNVlqV1dLZURINEZxZW5NVC1OLUdrZFc5cW1oc1dxVmRPVE91OWJBd3FXeE92Qk9JYzNfdWVsc1J1Qy1pNWdjZlRlNnUyalZrRlZLN0h6NFFhNFJxc1dCM3FKcmlQQ1JsbF9jb29CejdHNWpPMl9TaS1MN3duM1dYQW95NGV5Nnp1ZldhVGdrT3FHSFptUGc2emduLWljdTlGZ1Q2Xy03aV9DbW5LWk9Sb19fOTA1TWU4Ul9KOFVDZ19WdGJIWGdpNjI3?oc=5",
+   "date": "2026-12-21T18:30:15+00:00"
+  },
   {
    "title": "Monday’s weather: Storms expected in Gauteng, Limpopo, Mpumalanga and KwaZulu-Natal",
    "source": "News24",
@@ -55,12 +61,6 @@
    "source": "IOL",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPckFBZFF1ZVExaWNWdVF0a05xR3NEWnE4bEh6UEFiUTh5N0tWalJYV0dIM0QyclpuX3NCd3lqS0F6SE1aV2Q0QnpMQ21zYkxqX3hsd3VKOTVSVzNoYnhpQVgtVmFwZFZ0ejFXdlhGcUZQRFkxWldhNTk0OERaVUlCcmJfaFpLWmpKNXlyWExsYW1CUjRLVzhQdV9jR3hBWGk1WWxjZm5PWkY1OEIzaWlUOU81VDFzNFh4RGxrZW05U2VmUk0?oc=5",
    "date": "2026-12-21T14:00:22+00:00"
-  },
-  {
-   "title": "Nine family members killed in head-on crash on N2 near Pongola",
-   "source": "eNCA",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSkJja091Tkc1Z09GbG1ZNTQ3cDl3ZFVRcnRreUFzMGRvdWV1SUNsX0o5aEhQOUNremdRZ3NfaGQ1ZC1SSjVmeWlPX05QaHdfa1hSazMyRHZCS0hvR0hVaHpMUFg5bUFoUS0yamJiT21hczd0a2FuNW1qaEk5bVdyXzJqc2xDcDZPTWQ0S3J5NDludkZIbWc?oc=5",
-   "date": "2026-12-21T07:22:02+00:00"
   }
  ],
  "sport": {
@@ -84,12 +84,6 @@
     "date": "2026-12-21T09:24:06+00:00"
    },
    {
-    "title": "Fernando Da Cruz highlights Kaizer Chiefs January transfer window plans: 'We will need offensive players'",
-    "source": "Goal.com",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVHhzWmxkNDJ4MmQtSkw3MWdKbzRjeXpvRnZSejE2WWc2OHJycUFROGJrb0xrNm9hbVBWS3Yxck9vNHlTRXFXLTVZblN3MGZhVm41WWlfT01MVUZuM19ZNG85WkFpNXJBQmFUN0xBbm9WdFZJek9JTERVUDJMUFFmalg4djFyZEJGTmo3YVlsRVRoYkx1b0Vvd2VWU01DUXdfSWJpc3VTV3hxc3FHSkRBYWZUR2I5SGo4U2NHY2Qxa0hHejN3RzRvS2J0cFNjQWNaV2tfemNaN3JFMjQwS2Zqc2pWV1Voc0tWN3c?oc=5",
-    "date": "2026-12-21T12:30:00+00:00"
-   },
-   {
     "title": "Dominant England are deserved winners, but Proteas have been here before",
     "source": "Daily Maverick",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc3RsYnUwVURId3h6WFJyNHUzNTdubW9Tb2p2TG5ISDQtUXFpMjYwb1o3RDNIdlM4Z3JPYVVTdlUySHk2ODNLMmVSb2liVTI5WFpQVFE2WlFYS1N3RC1qeXg5dlhQVjVQVmpRUnpIZ3Y1QlAxQXk3cGVqekE1aV9rYzh4U01TSGw3ZUwzaHFsZ2cwTE5xVDJmNEM3M0tFM193VWVScUZlTW81bjFneElfTEViek00dFBPQkJvcVBsbGc?oc=5",
@@ -100,6 +94,12 @@
     "source": "SuperSport",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUZDbUtkdk8yMFNJMDN1blNaOGdxc0JxV1BOUmxSZFBjSkxJXzduYnVHVExJN1lIMDIwbU53b2VYSjdReEFya3JsSnpLQVRRZ0hESDMwNHVxaVNsUHlpZ2JseUc2NlJ5MHN3Y1gwakU2YTEyZmtQaVpfRmFCdEVpV2RLQmlrZGw2RWJyTFhKQkhWTGtZX2tVUlpEbmFOaE1GSjNUYzc2OEJXRVJuLWluS1ZmZnJ0d1FvRFllZ292RQ?oc=5",
     "date": "2026-12-20T20:41:10+00:00"
+   },
+   {
+    "title": "Fernando Da Cruz highlights Kaizer Chiefs January transfer window plans: 'We will need offensive players'",
+    "source": "Goal.com",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVHhzWmxkNDJ4MmQtSkw3MWdKbzRjeXpvRnZSejE2WWc2OHJycUFROGJrb0xrNm9hbVBWS3Yxck9vNHlTRXFXLTVZblN3MGZhVm41WWlfT01MVUZuM19ZNG85WkFpNXJBQmFUN0xBbm9WdFZJek9JTERVUDJMUFFmalg4djFyZEJGTmo3YVlsRVRoYkx1b0Vvd2VWU01DUXdfSWJpc3VTV3hxc3FHSkRBYWZUR2I5SGo4U2NHY2Qxa0hHejN3RzRvS2J0cFNjQWNaV2tfemNaN3JFMjQwS2Zqc2pWV1Voc0tWN3c?oc=5",
+    "date": "2026-12-21T12:30:00+00:00"
    },
    {
     "title": "Rulani Sends Message To Motsepe After Sundowns v PSG Match",
@@ -120,10 +120,10 @@
     "date": "2026-12-21T04:00:06+00:00"
    },
    {
-    "title": "Mandla Ncikazi explains Orlando Pirates' role in Golden Arrows' resurgence - ' I must thank my former team'",
-    "source": "Goal.com",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTzJVc2FxVmhxUVRhb09GcFZwNHNyUVhGejhqUUYzZW1zYVN5Q0JTREZuRE5sWmlMaVNUOFVGaHA3a0VCXzhFa3lzN3RMa3F1cGNadkstYTNvRXp0dEhESTQwaHlxaGI4dmFQYlJTNWlKbEs4QkMxZURnWkpNRDBsS0hfb2NSVHd0Wm84NF9nTWVUNG5NQ3BhREE0UFAwQmVDU1FLa3VBQ1M3dktBQm41U1dIelF3R0dPSmsyRGJTRjBMS2lQa1hNMGVpaXl2alA1SW80dGYyb21zTFAtQkU5cFdrUEh1eVk?oc=5",
-    "date": "2026-12-21T09:00:02+00:00"
+    "title": "Tickled pink: Rare rosy elephant calf spotted in Kruger on Reconciliation Day",
+    "source": "News24",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZVRvRXRXZkplVGJmNV91bE82MlVxenBQWDliWk16SUd3aXM1UEIyVWhnbVBGT1B3TFA4b2pSVXNfUS1QdGNERWJwMEFMSmFMWmo5QzJhVjI1bGN2TUpOamxfNEZDYUIwN3FlWS1kbHBueFVRWDV6aE5KcDJtczB2a2xsM2NFOERjbFFEckl6bzVsZUgycWZkMlJGa0NRc19RXzBLeG16bWxMYjFkaTRGcVhLSWtabXFtXzQ3ZHBQMmtuMDl4?oc=5",
+    "date": "2026-12-21T15:36:31+00:00"
    }
   ],
   "Rugby": [
@@ -132,6 +132,12 @@
     "source": "Planet Rugby",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzNmTDYtUG9ZM1ZfbzdrRm9LaXJ3MHhHT0hzUXJCd1JnTmxVNExCcWE3MlM5aERsd2NPcjE5T043Z2gwWGRyTXQ1WExTdkRHdFFyeHNrdmZSN0lGeDhGS05SbEVFeXBwUGpuckxWZTNBeHR3R096RDJLRG4tQUNLQU9QYWxMZEZPTmlzMEtPekpET3pIZU1yeURJRXVMblJrcUVERzFtUURLTjlYYWc?oc=5",
     "date": "2026-12-21T13:01:54+00:00"
+   },
+   {
+    "title": "MOMENT OF THE WEEK: Siyaya lights up the URC",
+    "source": "supersport.com",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRE4xYmVFT1IzLTNLcDRWUF8tNWV1NjNTdnMtSHZ0VFFyVnNMa0lmaWRBTG9VeDlRWFk1NEY0eFpsaHE5ZW03dl9WTC1rQ2ZxTENBZFhCbGtwakc0OXdLd1BGdWU3ZnVLNXRYUUZjQ3ZBSHlhUVhuRU5UT2FDYmVHRFd5TmhTc0gwTGFOdUhNdlJGTmNWXzY0WUMzZjUwcnNqODcyUVFWOURBQzF4SmJ3UlFieEktN0tCeEhVSDU0ZnN1bzF1MnU3MjhCQV85V1pvMWswSmxvVGhvb3lTUEhWYkVBbkRJWWNCZjBRMXpiZS1ORUNaOFVCVlNvcw?oc=5",
+    "date": "2026-12-21T07:54:52+00:00"
    },
    {
     "title": "Siya Kolisi makes major decision on Springboks future ahead of 2027 Rugby World Cup",
@@ -170,22 +176,16 @@
     "date": "2026-12-21T11:10:56+00:00"
    },
    {
-    "title": "Contrasting fortunes for Bulls and Lions heading Into URC festive break",
-    "source": "thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ18wZDhkQjE1R1JaVGQwSGM2MnBWUTRoNU5wUjZVMlZNeG1kMjZuR0g0WDFEVHA0ZkthMDh4MVFDaHJwdnNXNG5ELVMxSTh3ZGNUUHdZaXBYMU1UUVNjMDFDajFlWFFLZzVTLTBYVEFVZ1d2SWt5NG90emQ1MGIwZC15R2x5ZkVIRGN1WTVpTDUyQUtOWGZHOXpkTUF3YXZuaFdINXZEOHZQdHhPdDl2NEl1RDJuUQ?oc=5",
-    "date": "2026-12-21T06:00:41+00:00"
+    "title": "New fastest man in rugby scores 4 tries on URC debut",
+    "source": "Rugbypass.com",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHYtamtRbnRTcG9ZOGk5N3Y3NFZuZkUzdV9LVmU5ek9VMkJQdmVfN0pqeVM4TnFrTGJmS0lfaWNNek9BcDY0bTZmTG80WlRSdzFjbkp1UWdnblNyWnlheU1xMmdlNDdEeHgtTlNDeFFhUy1pWU9JS2RRc0JQRWdWd0VaVFBQUDE0bEtRaQ?oc=5",
+    "date": "2026-12-20T15:09:51+00:00"
    },
    {
     "title": "Brian Moore takes brutal swipe at Springboks fans",
     "source": "Ruck.co.uk",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnJpUXVHVDVnTUx6ZEZTazNleVkxZTFsRmY3VnRaVEdPRU02dGZjU2ZXaTJLMW1ZT0JPY1J3Y1lOdjV4RUJWT2Q3WWlmREtVZ0Y3T1FsQXBjSTI0Nk9JZmFDclBHX1BtdG5KWWk3a2tYTHFXdmdSRUNBLWEwX0d5RzFBalJNQQ?oc=5",
     "date": "2026-12-21T20:48:00+00:00"
-   },
-   {
-    "title": "Springboks legend: The possible South Africa star 'we keep missing' despite having 'another great game'",
-    "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM2ZHcEwxeUlzU0s0MlExeC1rWU1wTGxCaGZEM3U0X2Rvd201RGcxZVhxcjZGcEFkdXNwYzZLYV9xUlJvVTZmcFhfODRac0xGaUxHZGxjTVVqR09PSEZXVlJXS3pFWE8xYmJhQ2tyR3VMa2JfS3dqWkJRclZaUGRNRHBRMnBMck1FbG40cEl0clpEZDNfeEZMaHZnVXVXc3JVZE94QVNtaENCRXRkLTVUNFM4R09ZQm1GTVZFN29yVEtNVnJHWWw3MmRDYw?oc=5",
-    "date": "2026-12-21T15:20:57+00:00"
    }
   ],
   "Cricket": [
@@ -193,7 +193,7 @@
     "title": "Proteas Women Under 19 squad revealed as six 2025 finalists return for World Cup push",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTXVGTng2ZWJhaUxuZVpBVnN1LWFiSUozd3hqVXI5YlR2NFB0N25ydnd2c0syaTZPQVF3Tm1rQWZ4U0w0c3R5ZGREUHU3OVJLeTBUbW5hUDVia3B3YmItWWdaaWUyQnJrenMzNldBNWJkc1ltekdROXVTQlZBWnNYNGlBaW9WVTVsaGEwbGd4bHQ2M1NxZFd5Zll1bnF4MWpabjB1VjE5MWN4UzV3WkhxdDVqX18tcGdXSXRnbUk5SlBDUU1qSlUyUQ?oc=5",
-    "date": "2026-12-22T00:25:26+00:00"
+    "date": "2026-12-22T03:20:01+00:00"
    },
    {
     "title": "Puttick’s Presser Perplexes as Proteas Plummet",
@@ -244,10 +244,10 @@
     "date": "2026-12-21T09:45:40+00:00"
    },
    {
-    "title": "Pretorius to miss rest of England series and early SA20",
-    "source": "SA Cricket Mag",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLUU2ekZwRmdibklIZ0VFdFZsd0NHX3hxN3pDSGRjXzdfYmNwV3JfVHhKa25pUURnOUoxWDY3U1J4UGJnSDZXeXJWMHd4NGJReWlwQ2trZlhfZ3ZVcVN3d3I5QnNBSmR1c1drTzNYMHZuQlN5WUxLX0M1dlZESHhXWXNxVGtNN3dXTTg1RVB3?oc=5",
-    "date": "2026-12-21T09:40:05+00:00"
+    "title": "Proteas dealt another blow as Lhuan-dré Pretorius requires surgery on fractured thumb",
+    "source": "IOL",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0pyTlg0dW5jZTZ3TTA4YVl2OUxzQ0lXaGxBdVJCaXBiLWdXVTdvUUYzRW5sUkhyYWxKMEJjZVo0a0Y1azVBZGtONDRULVQxMjZKOEZlQVl6YnBfX09uQzJkejliX0ZzTUxSYmNHUTh3X3NNWFFKMTVwR1lnX0Y0MjVESHlUUmJMR0RIYkhRVE9WU3pTNUdZSkRSYzFFa0RkbC0xRHZLa1FBVGZ4b1ZkNFM4UlA1OGhXclNtZ3V1by1UVXpUdk4w?oc=5",
+    "date": "2026-12-21T07:37:17+00:00"
    }
   ],
   "Football": [
@@ -258,22 +258,10 @@
     "date": "2026-12-21T17:59:55+00:00"
    },
    {
-    "title": "Messages Pour In For Sundowns' Sales",
-    "source": "Soccer Laduma",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmxPYVhUaHRuQ2lzOXk2Rm5mZjlucXpCbVhTMWRSUWhqa1p5ektBRmpFMkNiczAteHFYN1A4cEVhVnBpT2o4WTVUV19hWUJLajNlUG90OV9lZWhTckEwZ2dfRTZnMnlXZWd5YnktdjFkVU5tNWtyMWNuZ2NvejFVMFdnSTUzSHBmOVVzTWNIeG9BMEYtTFFicU10R1N6UVREM003Zl9ISGdtYXlFUTlqQUs3UGVWWXR1SThRMnJNY2Q2Z0FlRUE?oc=5",
-    "date": "2026-12-21T12:28:00+00:00"
-   },
-   {
     "title": "How to watch Chiefs vs Patriots on Monday Night Football with Sling",
     "source": "USA Today",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2VPdnRLb2M1UHNwRTdockpCOHZOMGhSdmVVZUlJR3JhTEFnYkIwODR2TE9aWVMxcXZCTWVNWTNrQkZ6VEhkYV8zSl9zQUgyNFYtQWtBWDJmVjdNX2s4S0JuLVgxRjREaEgwZ3VNSmJ2Rm9wMzVISTlTWTVfUXdZQzBId2hpaDE4VGthTllSN3dZQVVZWjBwZXVDbmJiU0w4YXNEcFZ2R3RUM2pJc2xVSmtpZmlXQWJHYmNJc2RlejVDa016dDBZQmRmVDF6ZXVBY2JhZGJn?oc=5",
     "date": "2026-12-22T01:15:00+00:00"
-   },
-   {
-    "title": "Monday Night Football: Kenneth Walker has Chiefs leading 14-13 at halftime",
-    "source": "NBC Sports",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOG1tZjhTdm81eFh0TXUwQ0tyellFYzdKeWVtZy1BMHJLUU5kMmV0WTBOcjFRamdfdFlMeGdod1g1Y1pKWDRDRXVlZVA1TWJacFRUVUJySW83ZW9IOXpMOWdJWGdyR1pJbUI5cDlyYjRZWjFzUmFXb1Q1dGc1STBYTUpQcTVaNDJjRE1UQzJ5dGtHTzFiaDFkTkI1ZUdQVUNBSVhCTXVjSWQ0OEhvSUtuLUcyamFEZzQ3Vk5SZlp3RmxVTFpWS1NuOVJxenNvZkt5Q3lR?oc=5",
-    "date": "2026-12-22T02:50:24+00:00"
    },
    {
     "title": "Patriots vs. Chiefs live updates: Score, news, discussion for Monday Night Football",
@@ -282,10 +270,22 @@
     "date": "2026-12-22T01:51:00+00:00"
    },
    {
-    "title": "Stellenbosch FC vs Mamelodi Sundowns postponed due to medical incident",
-    "source": "Stellenbosch Football Club",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1FVQmtMcjUteko4NEhIQzBfcEtkVHFmUmRYa2N6bFA4UVNLc091OThJZ1hONjJCTVBha0JQRTZ6LTNLanBoazJTYzJZcW5LWkVmdHM5bGpsVDQ3MU12V1huc01kZlA4ajEzTTdvV2RWVGU0a2JZMktVSGJnUXpIdmtBbW82UF9iaDBQajVCeHJja3hUaDJfNHlWVG5jUWxLVnktWkFPRlc4ODFrMUV5a1JVbldfa2ZhejNOaVBoS1Nodw?oc=5",
-    "date": "2026-12-20T13:33:07+00:00"
+    "title": "Monday Night Football: Kenneth Walker has Chiefs leading 14-13 at halftime",
+    "source": "NBC Sports",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOG1tZjhTdm81eFh0TXUwQ0tyellFYzdKeWVtZy1BMHJLUU5kMmV0WTBOcjFRamdfdFlMeGdod1g1Y1pKWDRDRXVlZVA1TWJacFRUVUJySW83ZW9IOXpMOWdJWGdyR1pJbUI5cDlyYjRZWjFzUmFXb1Q1dGc1STBYTUpQcTVaNDJjRE1UQzJ5dGtHTzFiaDFkTkI1ZUdQVUNBSVhCTXVjSWQ0OEhvSUtuLUcyamFEZzQ3Vk5SZlp3RmxVTFpWS1NuOVJxenNvZkt5Q3lR?oc=5",
+    "date": "2026-12-22T02:50:24+00:00"
+   },
+   {
+    "title": "Messages Pour In For Sundowns' Sales",
+    "source": "Soccer Laduma",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmxPYVhUaHRuQ2lzOXk2Rm5mZjlucXpCbVhTMWRSUWhqa1p5ektBRmpFMkNiczAteHFYN1A4cEVhVnBpT2o4WTVUV19hWUJLajNlUG90OV9lZWhTckEwZ2dfRTZnMnlXZWd5YnktdjFkVU5tNWtyMWNuZ2NvejFVMFdnSTUzSHBmOVVzTWNIeG9BMEYtTFFicU10R1N6UVREM003Zl9ISGdtYXlFUTlqQUs3UGVWWXR1SThRMnJNY2Q2Z0FlRUE?oc=5",
+    "date": "2026-12-21T12:28:00+00:00"
+   },
+   {
+    "title": "Simba's Champions League hopes face stern test after Pirates victory",
+    "source": "The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc185RnY4TTB4MUlGdE9HRVZWd19zbVFYUHZUbHhqTTZwZnVjUVdmUXRuQklTd09ZTHU2NzNObWRpeFJYM0Utd1ladlhHR1Rmd1lYVVZKT3hPNWExeDFLUkh5LVNiU09jbjg1dHQ1ZzMtWlpiT2VkUUJleEk5WGVJVXhrazdmbnVxal85SjhTUVRBSDVfa01JUng4VGpoN19LbjhRUmxUSFpBNFVQOTZsOUEwdGpSaUFhdUhyckJvenB3Z3BDYWRlWENCTQ?oc=5",
+    "date": "2026-12-22T02:11:35+00:00"
    },
    {
     "title": "'Monday Night Football' prediction, odds, spread, time: Patriots vs. Chiefs picks from expert on 26-16 run",
@@ -294,16 +294,16 @@
     "date": "2026-12-21T23:58:55+00:00"
    },
    {
-    "title": "Simba's Champions League hopes face stern test after Pirates victory",
-    "source": "The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc185RnY4TTB4MUlGdE9HRVZWd19zbVFYUHZUbHhqTTZwZnVjUVdmUXRuQklTd09ZTHU2NzNObWRpeFJYM0Utd1ladlhHR1Rmd1lYVVZKT3hPNWExeDFLUkh5LVNiU09jbjg1dHQ1ZzMtWlpiT2VkUUJleEk5WGVJVXhrazdmbnVxal85SjhTUVRBSDVfa01JUng4VGpoN19LbjhRUmxUSFpBNFVQOTZsOUEwdGpSaUFhdUhyckJvenB3Z3BDYWRlWENCTQ?oc=5",
-    "date": "2026-12-22T00:41:35+00:00"
-   },
-   {
     "title": "Mamelodi Sundowns vs Orlando Pirates in numbers: nine wins in 12 league meetings for Downs",
     "source": "Afrik-Foot",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMFpUSnFybkZaLXJXMjYydDZEclNQNHlGN0h5Q2VMUlh4dmdlVm5KT0tNNURmUWtEZnpHYWk0U0dXbHVYbEIwVlR4TzJaQlZ1VnhoakxEeHdKaVdlS096bjBqZEVhUktoQ01IQm50UzJfWXVVS2dSeGV2STI1cnlpMkM3SjhiSmsxejJNcWFkQy0?oc=5",
     "date": "2026-12-21T18:30:00+00:00"
+   },
+   {
+    "title": "Monday Night Football: Patriots vs. Chiefs discussion",
+    "source": "Yahoo Sports",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTE51RmE2eVJkZUhKdGNOV3lvbTlYZ3RHamZxOG1uY2ZCOUg4S216UjlmaU1fdjJiN1Y4WkR5R2ZxaTNELXlQTHVVWWV3c0pvRHdZUmMzOGRISGgxdW9pcEVWX0FrR1RnbWo1X3NVN3A1Nm8xYVpBLWJ0amt5d2ZYcWhYeFFLem1Fdm1BcU5Ncw?oc=5",
+    "date": "2026-12-22T00:55:00+00:00"
    },
    {
     "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
