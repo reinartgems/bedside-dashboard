@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:04:21.176139+00:00",
+ "updated": "2026-12-23T19:55:02.239059+00:00",
  "region": "ZA",
  "news": [
   {
@@ -27,22 +27,10 @@
    "date": "2026-12-23T13:17:55+00:00"
   },
   {
-   "title": "Herman Mashaba: Johannesburg mayor cuts services to Nigerian consulate over unpaid South Africa bill",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SUXBJMVl1Ti12dXMxQklnYVBSeElaQXk4X0VlR1dWOUF0ZEU5NFRhWGVFNnJIZjlxTmVVUVVwcGRIVXV0VlF1OG5TMndCWHNmWGVNeVBEb0MwbTA?oc=5",
-   "date": "2026-12-22T18:05:19+00:00"
-  },
-  {
-   "title": "Two dead, five missing as NSRI warns of dangerous Christmas spring tides",
-   "source": "The Citizen",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXBvdVdnMG9icXk3SDVaYk1Oel9DZktfdlhGb2ZpZHY0UWVWMzJ2eENiQ2UyX1poTE9FT0VxdGpFMnllNmNzX0tKTTZORzlIWUV2TXpvV1dBUFI5Ykxjb2VSTy05akNVM1U5VnViVl8xbWwwYzh4eHh0N2pVVjJoZk9udDBYQWlf?oc=5",
-   "date": "2026-12-23T04:00:14+00:00"
-  },
-  {
-   "title": "Shebeshxt denied bail as Polokwane court refuses fifth application",
-   "source": "The Citizen",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE9iX3NVbHpLMkJpY3BkYnk5dnhRczZfVjBlazZORHplNjg0UHR4eGRPVUhnME5Ca002ckw4N0RFOTdBU2lmb3p4ZEpzalZNX2MwVEo0MHlXWHJHSi1QYzNUNC1kejZETy1jVVNhZnVLdU5STGN0c0FBeEVpZ0Q1bUxCLTNhLTdoWUZzS2VObnJiQWtGaDA2WXdRRVFSTzA2WFhEcy1mVU1SZEV6ckxZQ3VncnZDVEdSakZpNC13?oc=5",
-   "date": "2026-12-23T16:09:22+00:00"
+   "title": "Mashaba defends debt collection operation",
+   "source": "eNCA",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUmlfTjNLRDdiclR0SHFHcklPSG9naG9HcTJrdkgtTTVvMklaZHdmNVR3YTdNck82SDl6bTBncHBJY21kdlNMZ1VuTW1KYzF4WWRiNWlsWTF6M2NpVGxreFJIWm84MGRVOWJBZS16VFFlMG5UU1E?oc=5",
+   "date": "2026-12-23T14:27:27+00:00"
   },
   {
    "title": "Identikidz reunites 52 children with caregivers in first week",
@@ -51,16 +39,28 @@
    "date": "2026-12-22T07:00:15+00:00"
   },
   {
+   "title": "Shebeshxt denied bail as Polokwane court refuses fifth application",
+   "source": "The Citizen",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE9iX3NVbHpLMkJpY3BkYnk5dnhRczZfVjBlazZORHplNjg0UHR4eGRPVUhnME5Ca002ckw4N0RFOTdBU2lmb3p4ZEpzalZNX2MwVEo0MHlXWHJHSi1QYzNUNC1kejZETy1jVVNhZnVLdU5STGN0c0FBeEVpZ0Q1bUxCLTNhLTdoWUZzS2VObnJiQWtGaDA2WXdRRVFSTzA2WFhEcy1mVU1SZEV6ckxZQ3VncnZDVEdSakZpNC13?oc=5",
+   "date": "2026-12-23T16:09:22+00:00"
+  },
+  {
+   "title": "Supermoon and severe weather raise risks for KZN beachgoers",
+   "source": "ECR",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQnN2Mm1WSUFLNXdHTEVGNzlVcnNfUm95ZGgwWVV6M0ZHdlhGTGxxUDRUVklydXpqa1lJOXM4V0tpd2JZZFR0cnNmNWZrSXhObk9mTmVKOEdteTVTVVVaR3dJZTZEVkJSc294R0o2a1pnTllJTUdGUlJvN0doN2lyQ05Ia2R4Y2dRNU9ESWh6NEQ?oc=5",
+   "date": "2026-12-23T08:53:00+00:00"
+  },
+  {
+   "title": "Dirco warns travellers to Seychelles after contraband found in bags with their names",
+   "source": "TimesLIVE",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUk9sY29PX0d4Mm5TQUJvM3JKRmRFZ0RSUXYzYlMyQ3J5bUdabU1DVnNIRUlBUlU5NE5XVjA0NUcwcC11TGhVdjZBTW1jWkhxZTVfOTVvZVhNVWJDQjBFQk4zYTJYSkdpMWdEcFBETGFQblQ4NGlXTm8tbV9fRlBYYmdobjlNeklobVRnem1QT3p2bkwwNEVMSGg4c3ZwV0RSY2d2ZVJZLWxJVXc4aGxCZUdrbG5EbGFDVjI4Rlc4R3dDZk5RSkpmdUtxUml3cDVjQXBkVjBBdVdnQQ?oc=5",
+   "date": "2026-12-23T15:15:24+00:00"
+  },
+  {
    "title": "Gauteng Health raises alarm over vaping and hubbly-bubbly among children",
    "source": "eNCA",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlB5TU1RTjBHZEtoUUU3TlhiOExHLWZBWlNBVGh3T1ZPUHdKTEMyR2JfS05EZHBWMTVnWk5qNXhFMFB5SS1Obm5LWUIydVhjeG1MZUlpZjFPRkI1dy04cFBma2NScjIzaEkwdjY2OUZUVHgyWlhseUZjQjc3VzdHRTdKYXdDcElyVTI4WHhuLXV2VDM3STluTDZUemNjSHlUQTF6aEpaaEFFbUlqOGJR?oc=5",
    "date": "2026-12-23T08:32:26+00:00"
-  },
-  {
-   "title": "More than 3.5-million vehicles currently unlicensed on SA roads",
-   "source": "Sowetan",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN25uVmp6XzVpNDJic3hPSVhMTU03YWFjT2tLSUwtaFlQaFNtazZjczl5TGpqMHNkQW1BN3ZTRXF1TzdRQ1ZvWnM0aWtHZm1uZS05N05iYURzajc3VGlhRnFmUTR2Um5ReUlneFEyajVxbmtzdmhmMWJ0UUVacTV4NzFkenlEMU9ncXdrMGcxeXM5Y1lmaVBSX1lCYmJMVDU0NmwtR25fcnA?oc=5",
-   "date": "2026-12-22T09:08:15+00:00"
   }
  ],
  "sport": {
@@ -72,16 +72,16 @@
     "date": "2026-12-23T09:41:59+00:00"
    },
    {
-    "title": "Springboks for RWC 2027 will have a familiar look, but who are potential bolters",
-    "source": "Daily Maverick",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHF6QVNFb2NSZmFxTV83ZVJhMzdiM3VWTnY0c0lYX3lQQU5IS1VGdzZGeGh3MnJpOFlFYkxCMDV3ejViRThYVzRVZFVJU2ZycjE1c1QybUJqdnhoR1g2cDFnYlRPSnRmdU1YT21ueFlxMS1MUVZRWnd0RGV3UXB4WG9UNXJvWlhaVjM4SW15V0lNc3RBUk5FNHhiRXFvVmFuTEl2TFhqZmhzaTUxanlhNGduOUZ2YmhHU3V0OWY5TE9VWWZERWlIQ1cyMA?oc=5",
-    "date": "2026-12-23T08:15:56+00:00"
-   },
-   {
     "title": "Orlando Pirates leave Ouaddou with mixed feelings despite victory",
     "source": "The Citizen",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLThWQ1ZJSG1FTW1nRW5za0UwNm9uRXFsRkJDOVhtOXlDdVdFMHdOMTRmUGFLUnk5TlNVX2VFMHhJdldEc1RzSlNqY2lpcWY2RUwxTk81QXllYzBCNjllSnNoeXo4QWZWV1BBSC1va1RPbDctejFucU9CMmhwbktnM2dha25IWVFBaTNaci1LUUNfTEp0M2NfS1Ywam52SjFJUk9HTGFWV1E?oc=5",
     "date": "2026-12-22T06:20:05+00:00"
+   },
+   {
+    "title": "Springboks for RWC 2027 will have a familiar look, but who are potential bolters",
+    "source": "Daily Maverick",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHF6QVNFb2NSZmFxTV83ZVJhMzdiM3VWTnY0c0lYX3lQQU5IS1VGdzZGeGh3MnJpOFlFYkxCMDV3ejViRThYVzRVZFVJU2ZycjE1c1QybUJqdnhoR1g2cDFnYlRPSnRmdU1YT21ueFlxMS1MUVZRWnd0RGV3UXB4WG9UNXJvWlhaVjM4SW15V0lNc3RBUk5FNHhiRXFvVmFuTEl2TFhqZmhzaTUxanlhNGduOUZ2YmhHU3V0OWY5TE9VWWZERWlIQ1cyMA?oc=5",
+    "date": "2026-12-23T08:15:56+00:00"
    },
    {
     "title": "What PSG star Achraf Hakimi told Ronwen Williams and Sundowns players in Qatar",
@@ -128,10 +128,10 @@
   ],
   "Rugby": [
    {
-    "title": "No Irish starters as Antoine Dupont crowned world’s best after World Rugby snub",
+    "title": "Springboks: Rassie Erasmus opens up on his secret to motivating players",
     "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UWVJVHJ5d0hQVlZaNjc3OHZSVFc4cUh5XzNVU1FmYzVzZm1jaXJUaXBuVVByLTZWQXVCOXBPRnhOemQ0U3hQYWF1NkZVaEFzcnFoY25oQkFTX0xkMlV5UXBoWW4yYW1ZUHpYUFYtem1HQVd2cHc?oc=5",
-    "date": "2026-12-23T12:57:06+00:00"
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWlNbDlPcGVndm9xa18ydjZIUnFLM2dGMzJjQzd5ZlJqWE5KSHJIdnlyQnhZaE9VN1lJM0NBX0ZpTXVGM21kRTNhaVhIRFBZVUNDOU9aeUFmTFpwZFRiSjYyQ1EwTU9NSmpPWUMyWThYVUtXNHlXMWJBbE11N0REWWNlOXNKVUg4Qzg0WmZNTmN0N2VQelRJVkMtRkk0aGNtaFpsLWln?oc=5",
+    "date": "2026-12-23T10:08:19+00:00"
    },
    {
     "title": "Same tackle, different outcome? Springboks have reason to question Arendse red card",
@@ -164,12 +164,6 @@
     "date": "2026-12-22T19:01:17+00:00"
    },
    {
-    "title": "MOMENT OF THE WEEK: Siyaya lights up the URC",
-    "source": "supersport.com",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRE4xYmVFT1IzLTNLcDRWUF8tNWV1NjNTdnMtSHZ0VFFyVnNMa0lmaWRBTG9VeDlRWFk1NEY0eFpsaHE5ZW03dl9WTC1rQ2ZxTENBZFhCbGtwakc0OXdLd1BGdWU3ZnVLNXRYUUZjQ3ZBSHlhUVhuRU5UT2FDYmVHRFd5TmhTc0gwTGFOdUhNdlJGTmNWXzY0WUMzZjUwcnNqODcyUVFWOURBQzF4SmJ3UlFieEktN0tCeEhVSDU0ZnN1bzF1MnU3MjhCQV85V1pvMWswSmxvVGhvb3lTUEhWYkVBbkRJWWNCZjBRMXpiZS1ORUNaOFVCVlNvcw?oc=5",
-    "date": "2026-12-21T07:54:52+00:00"
-   },
-   {
     "title": "Curwin Bosch ignites Bulls' attack as flyhalf builds case for Springboks recall",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0JVV0lXNkZvWTlVSG1DYzBfcnFUYzhOcl9qdVkxS2pEMXh5SExwY2c3ZWx6bDlZdWFLdV9YVTFYTm9xRENmQnJjb1lhN1ZsMTFwbE9SQWxrQmRsek84VUFCZUZBc1lMMWJYVXhpR2J6aXY5dGNPS1hfRW5INVpHUlk5RFBsSURLWXB6T3RhU244Zm1rNHdMeGRwT19YQm1adm5CeDVPY3R6cEJfZnFaWmY4X2JFRjFteG5XSkZBUXRFUQ?oc=5",
@@ -186,6 +180,12 @@
     "source": "FloRugby",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVUhFTWZXWFQyaXRSRHFtVTFaUVNPQ0pXODBVN1E1T1dPZFBIYTQzOWpFVEFoZFRnTjAwWjM0R0ItbkVjRTdEa0tFR3RPQXJuSFBWSEtMZ0pWbGpVd0hmaTZWSi14eHZ0YmVlZmwzSnNZTmJJNkV3eVdkYTZKN1F5NVF0ODRtR0VjSWFfQ21DQQ?oc=5",
     "date": "2026-12-23T11:00:00+00:00"
+   },
+   {
+    "title": "No Irish starters as Antoine Dupont crowned world’s best after World Rugby snub",
+    "source": "Planet Rugby",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UWVJVHJ5d0hQVlZaNjc3OHZSVFc4cUh5XzNVU1FmYzVzZm1jaXJUaXBuVVByLTZWQXVCOXBPRnhOemQ0U3hQYWF1NkZVaEFzcnFoY25oQkFTX0xkMlV5UXBoWW4yYW1ZUHpYUFYtem1HQVd2cHc?oc=5",
+    "date": "2026-12-23T12:57:06+00:00"
    }
   ],
   "Cricket": [
@@ -226,6 +226,12 @@
     "date": "2026-12-23T10:42:28+00:00"
    },
    {
+    "title": "Marco and Markram must make a stand for Proteas on home ground",
+    "source": "TimesLIVE",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW4wb2pKblllY0pFRXBmRXN0UXBSaUhYMnJ3aVQ5RzVaWEE1bnBUZWtHazdtYXFmdG54SHhncW5WOE5VbzdIZU15UzNWcS14Mi1zYXFkTWVEc2ZNM2FTdVV2MEdGejJnOF9hUUtJbk5qQlF0blBCX0RjWWVzNDJ3Y3FCVHlYYmF4T2xXU25TZUUzdFpTWXYzREdNVG1lXzdFSDJFcm9OVi1uY3ByVURQWklzLVM1Znc?oc=5",
+    "date": "2026-12-23T14:45:27+00:00"
+   },
+   {
     "title": "WATCH | Markram failing, Marques flying and where Proteas really lost 1st England Test",
     "source": "News24",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbkpmQkY5RE9rTExXVERud2xYZzhyZXVrN1AySjFGT2h0YkRTakRaT2c1UG9JR29XVG9RME1vTEI2eUxvUXpoSW1tV3RhVkVnSG5DM2w4VjFzdy1LRG1PSlVZUk5iVE5XTGROdzJQNV82aE9ydUw3X1FFMjY4b2Jsd1ROa3VleDBUbklWOGk0VXBSQ3ZnTndURzg0Z0dwa2h1ekNBZXNaV0NUeVBvMW1DWVhhN1lURGFPemtRdlFMYmRJLWZiR0RRVzlWQUlCWldMdDlRUg?oc=5",
@@ -241,21 +247,15 @@
     "title": "‘We have to fight the demons within’ — Rickelton calls on wounded Proteas to bounce back",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDd2LVlFR0Jzdk5HZ19UWmxNcGNIXy1QTTR1aDlHZE5pZzN4b282ekgzR1BIaDF1cXJOOHBxTHlPWGZyS3RGcnBHQmhNWXJyc3FGaWRPT2tQY2cwdzlWVjBRdFVpWVBzSmF3aEgwTzdGV1VtTmZDaU5CYXk2dGNISUk1Zmd3TGhzNVY4RW5Ecm91RkpHZW50MjBDUTJHWjcwYjdhOVc4SHVaZXBJMWYyMjFkYzlFYkMyX0szNmMtU0hrc2xVT0VGNS1hY09JTDBwSGxVeXNmbHJfV3M?oc=5",
-    "date": "2026-12-23T15:52:49+00:00"
-   },
-   {
-    "title": "Cricket: Proteas collapse after Bavuma falls · SNA",
-    "source": "Sport News Africa",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0NHYThUZEVzZEVOMGhRdHdxRVZhNVBNUEVTRmNURHZ1VkREMXotSWw2bzYyTXVvQnB6RHQ2eVFXd1JWUjhPcUI2c2dxQjEwdXZfWkprMjlHMFZCOW45VTRSTjNRd1dhaVItRm11NGNPV3FUdUUyMU9xT2pBUzJqS21lMEF4djQ?oc=5",
-    "date": "2026-12-22T18:36:40+00:00"
+    "date": "2026-12-23T15:22:25+00:00"
    }
   ],
   "Football": [
    {
-    "title": "New deal announced at Pirates",
-    "source": "KickOff",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2tWMW5kd1ZGT0hhcUNOTWVlQnZmQUJYdkpTV3B1VklRbi1xaVdicnpKWF9Jc2xoS1N2OEhpTC0za2Z4emdtTUxDUWwyYTNpclkwOUltNHFJNWl3UG9fVVd0VHlocEhJTXRMR1JjZml6Ql93ZGpOQ2hDTDhVa2VONVRxM3dkVG5MYVVkejZTYUlZRnp6aFEw?oc=5",
-    "date": "2026-12-23T15:51:22+00:00"
+    "title": "Mamelodi Sundowns vs Orlando Pirates cup finals: six meetings, four trophies for Downs",
+    "source": "Afrik-Foot",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1WaFRKYndlS1NmdU1YRmFEcGZ3dm9oQjRXdWFpS1lFVHFzZ3RMU0hmNEJnYUVXTmZfY3VrdkctcFFrNF9fY1RtMXgzTDN6VDU1cHRrd0k5UFo1TTkwN1FXN3ZLVm9yckhQYmRZV2VoNF9jOERObXhoTW55aUdsa2NFUTVnYUVkelVsU1lR?oc=5",
+    "date": "2026-12-23T18:30:00+00:00"
    },
    {
     "title": "10 Memorable Moments Of SA Football In 2026",
@@ -270,10 +270,10 @@
     "date": "2026-12-23T11:11:30+00:00"
    },
    {
-    "title": "Orlando Pirates seal major deal",
-    "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iMmZfanY1M0NQWmROemszNElnU0VEQ1JhaFV2SmZGWS1BSWxsZXRlVGtEU0ZnSDladWNzMmhPb0NtQlp3Q1ZBaGtDLTJlUDRPQ3MtZUFFZ3l0V2dLQ1VUcmM0bUlMMktHOEZLeEEwR3dYQQ?oc=5",
-    "date": "2026-12-23T08:51:58+00:00"
+    "title": "New deal announced at Pirates",
+    "source": "KickOff",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2tWMW5kd1ZGT0hhcUNOTWVlQnZmQUJYdkpTV3B1VklRbi1xaVdicnpKWF9Jc2xoS1N2OEhpTC0za2Z4emdtTUxDUWwyYTNpclkwOUltNHFJNWl3UG9fVVd0VHlocEhJTXRMR1JjZml6Ql93ZGpOQ2hDTDhVa2VONVRxM3dkVG5MYVVkejZTYUlZRnp6aFEw?oc=5",
+    "date": "2026-12-23T09:43:01+00:00"
    },
    {
     "title": "Orlando Pirates and Kaizer Chiefs announce commercial partnership with global beverage giants Coca-Cola",
@@ -294,10 +294,10 @@
     "date": "2026-12-22T06:18:24+00:00"
    },
    {
-    "title": "Agent ‘tired’ over Shabalala situation as he urges Chiefs to clarify links",
+    "title": "Orlando Pirates seal major deal",
     "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90OHJ4dHQ1RG9LOVJKZmtlbVFLZkwzblQ2bnZqY2VjdWhKczVuSjV4TWJmcnNWUjFocWttRUE3Uk1oUEt5RERpNzY4ci1MVnZNdjNSTjZwelozTmQzNWh4YWlvZDlsWjEwUG56UUpOVWlqb25KS05pSg?oc=5",
-    "date": "2026-12-23T17:23:31+00:00"
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iMmZfanY1M0NQWmROemszNElnU0VEQ1JhaFV2SmZGWS1BSWxsZXRlVGtEU0ZnSDladWNzMmhPb0NtQlp3Q1ZBaGtDLTJlUDRPQ3MtZUFFZ3l0V2dLQ1VUcmM0bUlMMktHOEZLeEEwR3dYQQ?oc=5",
+    "date": "2026-12-23T08:51:58+00:00"
    },
    {
     "title": "Ex-PSL Coach Quits Club After 39 Days!",
@@ -306,10 +306,10 @@
     "date": "2026-12-23T06:38:00+00:00"
    },
    {
-    "title": "Percy Tau boost? Latest on injured Sundowns forward",
+    "title": "Agent ‘tired’ over Shabalala situation as he urges Chiefs to clarify links",
     "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXRkpkbDIwUHpOVnpDWnlkSDA0djBxRGE2Zmc1UUs0WWgtMWZKT0V4cVdSMUYwRHlmZGY5Y1k1RWJzM3NrMjJjbjVqVEZiQ21iZVVDa0xkUkttNUg1aEg1QlhVb2lIbXJVd3dGWEVuUW1Qd1hXRDBv?oc=5",
-    "date": "2026-12-23T16:32:32+00:00"
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90OHJ4dHQ1RG9LOVJKZmtlbVFLZkwzblQ2bnZqY2VjdWhKczVuSjV4TWJmcnNWUjFocWttRUE3Uk1oUEt5RERpNzY4ci1MVnZNdjNSTjZwelozTmQzNWh4YWlvZDlsWjEwUG56UUpOVWlqb25KS05pSg?oc=5",
+    "date": "2026-12-23T17:23:31+00:00"
    }
   ]
  }
