@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-23T19:55:02.239059+00:00",
+ "updated": "2026-12-23T20:53:29.606831+00:00",
  "region": "ZA",
  "news": [
+  {
+   "title": "Thursday’s weather: Damaging winds, rough seas for the coast, storms inland",
+   "source": "News24",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RXQ0Fsay0yUF9YMVUwTzl3OUdNQ1RqR2MtR3hjNTRLczA3dktiNkVrQV8yaTJXaGxtcHMtaWsyMl9Pc2hINzltT1lhQ2g1cnJHZjJwVFlNTzV0VDYzOXd1VDZZbmt0dWpmSU13SEc5QkNyWHFlMks3NFlOOFlGazRiRjQxclFlVnFZT1VFOTFTMVRyTW9wSk5aR3VZbzdTTW1Bbm9KZktZZnMyRjF6NGpQT0dVdEI4Z21oa3IxSS1Mdw?oc=5",
+   "date": "2026-12-23T16:29:45+00:00"
+  },
   {
    "title": "160,000 sign petition over Nsfas 2027 funding",
    "source": "TimesLIVE",
@@ -9,15 +15,9 @@
    "date": "2026-12-22T11:36:25+00:00"
   },
   {
-   "title": "Wednesday weather: Heavy rain, hail and strong winds expected in parts of SA",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2p1OWduRGppWTQ3SVVYdm5hWHlGVGxmZ05Fd1VwYjJpZFhPM2F0R0NHMHFKNy1CTlpVMnkzSlN4cHFqMzJBa3JTcGhEZlZWQ1JUYnhYNUkwa2xfQ3FQYWp4VTFJSkdGMGZMRTlIZ3l2SXFkQURYa0cxTUlkaXhyZ0Z1TjhKZ0lWYzdrNEdIQWFzM1lkYk1OUmxoeWR6eldC?oc=5",
-   "date": "2026-12-23T05:00:00+00:00"
-  },
-  {
    "title": "Police at scene of suspected mass shooting in Joburg's West Rand",
    "source": "EWN",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLTZBbWlWRmczQnBCdHRXcEFTNzAyeWNkOUxQdG9rUHdKNDZGT2s0bDEtSVRETFpiclNrU3ZNSWt4cWtKQVN0M1EyUXFCX0U2a2FsaUg2SUlCN3VSdGtyalU0LVlid1BnRmdlaTdQbDFqa2RwbENpcEFpcDdibWNkYWVEOHFPVXV5OGJjN1pXamU5dk5ZaVBZUGFlcWM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcEU4LXd5WnYtUDFkb1JCZXhHVXNyRWVFSkk0Q0JIbF8ycUoyZFNvRzVQZklpQ0pUVUFRVHBCWEJONzBRZVJ1ejVCZ2JwVDhsWks1VUtxVDNXM3JKSFpxQTgzdHB4aFRSLTk0TV94WHZuZ1g4ZUpUOHVTcWRWUVBSenJwREE0U1g2eUZ3dlZJdw?oc=5",
    "date": "2026-12-23T07:47:53+00:00"
   },
   {
@@ -45,6 +45,12 @@
    "date": "2026-12-23T16:09:22+00:00"
   },
   {
+   "title": "Just In: Six killed, 11 injured by lightning strike during soccer match in Limpopo village",
+   "source": "IOL",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZDIwZ0VRSkpReWYtRFVJZGpTWnVEcDRWdGhVVVBDWGhmZ1JMNkZLLWpRTzdpeDJETURSZzlGalhKLThSOHhwaVIyRkVaQXVNVkxXR3NKeGFWTnFtcU5BdkNSa0V6UURpLU9wOTR2RE0wUFk3dmh4UzQ5R0RKSkZCUC1jcTdiY1VWajllREh0MEV3Q29GaE4yX2tYdTRJR1BoX19kYzJqUzJOa0dzb0psdkZVR1NpSTM2RXRQUWpTMTQwMjlib1Z6aUZKNzVkMjhPbVE?oc=5",
+   "date": "2026-12-22T08:00:00+00:00"
+  },
+  {
    "title": "Supermoon and severe weather raise risks for KZN beachgoers",
    "source": "ECR",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQnN2Mm1WSUFLNXdHTEVGNzlVcnNfUm95ZGgwWVV6M0ZHdlhGTGxxUDRUVklydXpqa1lJOXM4V0tpd2JZZFR0cnNmNWZrSXhObk9mTmVKOEdteTVTVVVaR3dJZTZEVkJSc294R0o2a1pnTllJTUdGUlJvN0doN2lyQ05Ia2R4Y2dRNU9ESWh6NEQ?oc=5",
@@ -55,12 +61,6 @@
    "source": "TimesLIVE",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUk9sY29PX0d4Mm5TQUJvM3JKRmRFZ0RSUXYzYlMyQ3J5bUdabU1DVnNIRUlBUlU5NE5XVjA0NUcwcC11TGhVdjZBTW1jWkhxZTVfOTVvZVhNVWJDQjBFQk4zYTJYSkdpMWdEcFBETGFQblQ4NGlXTm8tbV9fRlBYYmdobjlNeklobVRnem1QT3p2bkwwNEVMSGg4c3ZwV0RSY2d2ZVJZLWxJVXc4aGxCZUdrbG5EbGFDVjI4Rlc4R3dDZk5RSkpmdUtxUml3cDVjQXBkVjBBdVdnQQ?oc=5",
    "date": "2026-12-23T15:15:24+00:00"
-  },
-  {
-   "title": "Gauteng Health raises alarm over vaping and hubbly-bubbly among children",
-   "source": "eNCA",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSlB5TU1RTjBHZEtoUUU3TlhiOExHLWZBWlNBVGh3T1ZPUHdKTEMyR2JfS05EZHBWMTVnWk5qNXhFMFB5SS1Obm5LWUIydVhjeG1MZUlpZjFPRkI1dy04cFBma2NScjIzaEkwdjY2OUZUVHgyWlhseUZjQjc3VzdHRTdKYXdDcElyVTI4WHhuLXV2VDM3STluTDZUemNjSHlUQTF6aEpaaEFFbUlqOGJR?oc=5",
-   "date": "2026-12-23T08:32:26+00:00"
   }
  ],
  "sport": {
@@ -72,10 +72,10 @@
     "date": "2026-12-23T09:41:59+00:00"
    },
    {
-    "title": "Orlando Pirates leave Ouaddou with mixed feelings despite victory",
-    "source": "The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLThWQ1ZJSG1FTW1nRW5za0UwNm9uRXFsRkJDOVhtOXlDdVdFMHdOMTRmUGFLUnk5TlNVX2VFMHhJdldEc1RzSlNqY2lpcWY2RUwxTk81QXllYzBCNjllSnNoeXo4QWZWV1BBSC1va1RPbDctejFucU9CMmhwbktnM2dha25IWVFBaTNaci1LUUNfTEp0M2NfS1Ywam52SjFJUk9HTGFWV1E?oc=5",
-    "date": "2026-12-22T06:20:05+00:00"
+    "title": "Colombe vs Orlando Pirates Live Scores - CAF Champions League: Group C",
+    "source": "LiveScore",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQXRscmRib3FTbzFVLUxjZlJLVjlaS2dSY0hBNEF1alVEbmRRbkN3X2ZrRTlEcmM4d25iS3Fva2VJaVk0ZEdyUm9SV2Q0b3lVLVVlOHZtaVItcmhpTVhzWTYtQVZObW0za2tIZ2tkYmdxVk5FaVpwVlljZnl0c3oyM280Vm0xNUk1cm95Rjh2eEFMN0pzN19XNGVSVm1QTmlvMTY4TkU5ejg?oc=5",
+    "date": "2026-12-20T16:36:00+00:00"
    },
    {
     "title": "Springboks for RWC 2027 will have a familiar look, but who are potential bolters",
@@ -96,12 +96,6 @@
     "date": "2026-12-22T09:08:05+00:00"
    },
    {
-    "title": "Benni McCarthy’s legacy under threat from Kaizer Chiefs legend",
-    "source": "Pulse Kenya",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMk1rdVc0ZUF2MXJUZ25FRFV0bHkzV245V1M2ZjhWbHF2V1I3Um81akR0UG8tbnpycmNmRUR4b2dRVkdkZmo0ZGsza0VvSF80YVluYVVIclczVWp4NTVhbjNmT1ZkZVRCb3NRakVKVGk3aEdwSUFTbV9PcFBWanZ2NXA4eUYyR2ZDOXk0RlFkb1cyYVM0X05KaWtaZi15ZGR2anluN25xQV9FR0xnTlBqNA?oc=5",
-    "date": "2026-12-22T07:21:44+00:00"
-   },
-   {
     "title": "Koos Bekker family sells R2.8bn of Naspers, Prosus shares as property expansion continues",
     "source": "News24",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNU1xTS14RzBxTDBEc2Z2b25tZS1uY0dvMmFzRzJtRFBHek5SSUN6bTMweTgyYzRiRVowaXQ3Q2xERWVZWWUxOWF6dzZsd0loY1ZEZXRRbFJiMUNZa0s1cWpLLWs0UFFoY281NFJreG84MDFoWm9WeXpRMEI1QzNReEFJTnJGTXhoa3hFaXVWZmw0UjhudUdYaWRlZ2JYcDNVY2FYMEY3M01aSnVQOGgwUVBFUFhLcTk2RGQ5WnhrYzdUa0Z4N0dsUlZKVVZKTk1OZmhITG1B?oc=5",
@@ -114,16 +108,22 @@
     "date": "2026-12-23T07:15:35+00:00"
    },
    {
+    "title": "Cristiano Ronaldo Reaches 992 Career Goals in Saudi Super Cup Final",
+    "source": "Morocco World News",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeGxGNS1lTGh6aDFnOVoyLVlfRldraUpCaHNsRjhoMTlTN19YUE0xQjYtVlZhMnhBV3MzYlpXc1lneUxOeXdZOWNkMnd6anFyb0hrZ18zUlJGT2Zyck5zdlhHVFdUaVhaLWZjRWM0a2V2SXB0Vm84d1JMbmEtOFJ2WVdNR0NsZnBXaE9DMHJyNlBtUm5XS1U5LURaTWRPWDhTSEdHcWQ3dVpoTjBwNU9SWE1LYVZYb2s?oc=5",
+    "date": "2026-12-23T17:56:15+00:00"
+   },
+   {
+    "title": "AmaZulu coach Arthur Zwane impressed by squad discipline as Usuthu draw level with Mamelodi Sundowns on the PSL log - 'They showed they can be responsible'",
+    "source": "Goal.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQTVFHRThiajRwYkpkSG5sbUItLVhDVWlJajUwaFZtRExMc3AzRmFVd0VlcmhuanNCbUZwd0RnYjVMZ3hjSmcxSzR5MU9IWFpEWllmSGFKNTRQaTByQXlBUmFBQ3dNUXB3UVdkYXZsWEhBUlN5ODBnUDd1djJvVDgxY2M1a2NqMlZ2QjFxT1F3cjZ5eTd4b3RMVjRuYm82TTdDU2hzb2tINHdXNDMxVUVDTGxOZFlsRmJoMnpKeG1Kd2ZsTVpuZTc0NTJaY200bzhsREhOMERMOU9BRlhOcjdFNUhhT25lMU9XUHA5Y2xwcW5jOWtKNnMxYW5mOVo5UU8wZmtNSXhCellTS1NVMnZPXzZHUEpxa3B1LWx1bDRWQTRvUnRFaktSZDhSRQ?oc=5",
+    "date": "2026-12-22T10:20:00+00:00"
+   },
+   {
     "title": "Scottland lift Africa’s richest cup",
     "source": "CAJ News Africa",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XTGtfcDZsVzlVOTI3NUxIRm81ZURBVHM1QVVTLTFseExzeTZHbVowYW4zR2I1WmdNeFI5d1ROM2ZlRUNIVzEwZDVQYmNqOTh2VzFBZmI5aDBKLUYtUE81dm9lOGlvdklUNHA0MlItMmtkQVF4aEp4aUY2Qmg?oc=5",
     "date": "2026-12-23T04:48:34+00:00"
-   },
-   {
-    "title": "Arthur Sales’ family fly from Brazil to be at his bedside",
-    "source": "The South African",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2gtQ2pvUlB3ZGZ0eHNoWnE0ZXNHVkY1MUtCbmRfVk5ZZlpTQ2N1N0FDck1OekVMTXd3SmFmVTZuWHk5QTIwYWJiRm1CV1BQQ1ZlQkY0SU1CMmtGU1JNRW92cl9fWlJYSzRacFhEWGJjYW9welZTd0lTb2ZaNUJvOXU5bGJnN0lPbkd1NzFWSkZXRjA2bzdjVHZUR2cyR1VGOUo4UTZnaHdXRFVjX0h6M1VnQ1NHbGM0Nllr?oc=5",
-    "date": "2026-12-22T12:25:43+00:00"
    }
   ],
   "Rugby": [
@@ -131,13 +131,13 @@
     "title": "Springboks: Rassie Erasmus opens up on his secret to motivating players",
     "source": "Planet Rugby",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWlNbDlPcGVndm9xa18ydjZIUnFLM2dGMzJjQzd5ZlJqWE5KSHJIdnlyQnhZaE9VN1lJM0NBX0ZpTXVGM21kRTNhaVhIRFBZVUNDOU9aeUFmTFpwZFRiSjYyQ1EwTU9NSmpPWUMyWThYVUtXNHlXMWJBbE11N0REWWNlOXNKVUg4Qzg0WmZNTmN0N2VQelRJVkMtRkk0aGNtaFpsLWln?oc=5",
-    "date": "2026-12-23T10:08:19+00:00"
+    "date": "2026-12-23T10:05:37+00:00"
    },
    {
-    "title": "Same tackle, different outcome? Springboks have reason to question Arendse red card",
+    "title": "Winners and losers: How the Nations Championship reshaped Rassie Erasmus' Springboks",
     "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkV5MjJOTGlhUzJtNVVRWXVhUU9QTTJ3WFZBeWcwOTFmTGlpUk5HS3VZNmQyVkZHdk1QU3BQSkxVT29FaEdidXR0T3I4Vy1EZms4T1BPTEtsb29qUnRnb1V4aG1zaTZYM3pWUG82TXcwNkdLeTYxQjEzalFmZkJQR25iN3JyVlZ3eF9xR1dPX0VfQ1RraGgxWXgtbzhDeFJVN0h5ZldwZkxGcWFWWFk2eWhxU2ZHdGRrb2hocS1LTjFxVE0?oc=5",
-    "date": "2026-12-23T10:13:46+00:00"
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWdocmZUaFloVFpOUVF0N2lsd3RNTUkyUjBkUGhRLXZEMmhqcFFOWkpSWkxrc1N5UG1tTjBBcm5FXzdrOTl1elRLQ0xuT0VqNzF0MEFmbTZGOWVqa2tFNzdiOGlOYXN2MEUxN19wZ3FJTnlTdjNDZkZ6ZnhQajRYeXVSV1dpaTRjams2VWZKV1NRQkhNbUxXSjJfVHNnMFkzMmZJQWwxcXpiR0dXZFR3WXg4Z1pCYVhQQ0hMYXNsb0hYRjFIUmJpMmlLUk5oLXdJ?oc=5",
+    "date": "2026-12-23T09:35:09+00:00"
    },
    {
     "title": "Rugby Power Rankings: Bulls Take Over, Sale Crashes Top 5",
@@ -164,10 +164,10 @@
     "date": "2026-12-22T19:01:17+00:00"
    },
    {
-    "title": "Curwin Bosch ignites Bulls' attack as flyhalf builds case for Springboks recall",
+    "title": "Same tackle, different outcome? Springboks have reason to question Arendse red card",
     "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0JVV0lXNkZvWTlVSG1DYzBfcnFUYzhOcl9qdVkxS2pEMXh5SExwY2c3ZWx6bDlZdWFLdV9YVTFYTm9xRENmQnJjb1lhN1ZsMTFwbE9SQWxrQmRsek84VUFCZUZBc1lMMWJYVXhpR2J6aXY5dGNPS1hfRW5INVpHUlk5RFBsSURLWXB6T3RhU244Zm1rNHdMeGRwT19YQm1adm5CeDVPY3R6cEJfZnFaWmY4X2JFRjFteG5XSkZBUXRFUQ?oc=5",
-    "date": "2026-12-23T10:13:45+00:00"
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkV5MjJOTGlhUzJtNVVRWXVhUU9QTTJ3WFZBeWcwOTFmTGlpUk5HS3VZNmQyVkZHdk1QU3BQSkxVT29FaEdidXR0T3I4Vy1EZms4T1BPTEtsb29qUnRnb1V4aG1zaTZYM3pWUG82TXcwNkdLeTYxQjEzalFmZkJQR25iN3JyVlZ3eF9xR1dPX0VfQ1RraGgxWXgtbzhDeFJVN0h5ZldwZkxGcWFWWFk2eWhxU2ZHdGRrb2hocS1LTjFxVE0?oc=5",
+    "date": "2026-12-23T10:13:46+00:00"
    },
    {
     "title": "URC, Round Eight: Predictions, teams, kick-off times, how to watch and referee appointments",
@@ -182,10 +182,10 @@
     "date": "2026-12-23T11:00:00+00:00"
    },
    {
-    "title": "No Irish starters as Antoine Dupont crowned world’s best after World Rugby snub",
-    "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UWVJVHJ5d0hQVlZaNjc3OHZSVFc4cUh5XzNVU1FmYzVzZm1jaXJUaXBuVVByLTZWQXVCOXBPRnhOemQ0U3hQYWF1NkZVaEFzcnFoY25oQkFTX0xkMlV5UXBoWW4yYW1ZUHpYUFYtem1HQVd2cHc?oc=5",
-    "date": "2026-12-23T12:57:06+00:00"
+    "title": "Curwin Bosch ignites Bulls' attack as flyhalf builds case for Springboks recall",
+    "source": "IOL",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0JVV0lXNkZvWTlVSG1DYzBfcnFUYzhOcl9qdVkxS2pEMXh5SExwY2c3ZWx6bDlZdWFLdV9YVTFYTm9xRENmQnJjb1lhN1ZsMTFwbE9SQWxrQmRsek84VUFCZUZBc1lMMWJYVXhpR2J6aXY5dGNPS1hfRW5INVpHUlk5RFBsSURLWXB6T3RhU244Zm1rNHdMeGRwT19YQm1adm5CeDVPY3R6cEJfZnFaWmY4X2JFRjFteG5XSkZBUXRFUQ?oc=5",
+    "date": "2026-12-23T10:13:45+00:00"
    }
   ],
   "Cricket": [
@@ -193,19 +193,19 @@
     "title": "Jansen and Mulder must fire as Proteas seek redemption against England",
     "source": "Daily Maverick",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRW56anQweEpDbUxDS01pbmN6ZXczb2NsRXhUazFLNjVuWTZBMWdCU0plUVdzczVKWlI3YklmZGx1X0Y5T1hzX25ZWHR0ZDJ3T0NNa3hFb1FDY0dldXpFTXo1VW9SYzN2WEFhWlJIV1UxQzJBQmUwZTM2aGk4LWdGZTJibTgyelBmUWk0bDhLLVF6N0VzVlRDWk5PR2x5VzIzTzNuN2tod0FzOHl0dGJOREdrR1hvSjZvVEloUk13d2N6eE5TV3ZPdA?oc=5",
-    "date": "2026-12-23T16:21:23+00:00"
-   },
-   {
-    "title": "'He's not Marco 2.0' — Dale Steyn backs new Proteas star Duan Jansen for breakout season",
-    "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1BwZGx2MXItVHJ5eGJHd3pWZktuSUx6cWljaVp6bVpycW9aY1lHYTYyOHZpU3p5emJJV0llRHdsOUVtajB4dHVGa005MUkyeTBJVERDT3JfQ3V6alhpXzlZVUNZMFZNQk9GTURLV0U2YTU3eHhueldXWGd5QTdPS0tFb19rUlpNY3FYTDdXWFotckFoZjQyTjBOVjRVZnFScXFpaTA5NWEta0lWQ1JYRVZIMmxrb1ZESE1KUzgwMndGQzRiaGdLTVlZMlR6Nkdw?oc=5",
-    "date": "2026-12-23T07:44:49+00:00"
+    "date": "2026-12-23T16:24:57+00:00"
    },
    {
     "title": "6 Lions Cricket players help Blind Proteas share England series",
     "source": "The Citizen",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU3V4T2cxZUhNcVFNSDZSQVlVMUZYelZXYUhLeEppMENOSFN2Tk4wOVh3R1BBaEhwM3dlMHVwTnZPWXlFWVZMUzZYVFVUR3FCell0Mk9kR1RjcHhxNEZFU2tlX0xhbnkteW43b29VR1pFOUx1d0VsaGJQdkwtRjFhc2dZZklaUGU1VHRaZGNFX1BIbjhmUFBFNjE0T25ka2x4Wm8wdXoyR3N3N29zc2VxRkdSLXFmd1lVWHBoWTRLdDRxQkxVZ1VPOURpNnN5N09sWjhBd0JYUm5hcHRFOUZrR1E4TTk1UDUtTVE?oc=5",
-    "date": "2026-12-23T14:02:52+00:00"
+    "date": "2026-12-23T14:39:44+00:00"
+   },
+   {
+    "title": "‘We have to fight the demons within’ — Rickelton calls on wounded Proteas to bounce back",
+    "source": "IOL",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDd2LVlFR0Jzdk5HZ19UWmxNcGNIXy1QTTR1aDlHZE5pZzN4b282ekgzR1BIaDF1cXJOOHBxTHlPWGZyS3RGcnBHQmhNWXJyc3FGaWRPT2tQY2cwdzlWVjBRdFVpWVBzSmF3aEgwTzdGV1VtTmZDaU5CYXk2dGNISUk1Zmd3TGhzNVY4RW5Ecm91RkpHZW50MjBDUTJHWjcwYjdhOVc4SHVaZXBJMWYyMjFkYzlFYkMyX0szNmMtU0hrc2xVT0VGNS1hY09JTDBwSGxVeXNmbHJfV3M?oc=5",
+    "date": "2026-12-23T15:47:41+00:00"
    },
    {
     "title": "The lessons that shaped Jordan Hermann's journey to the Proteas",
@@ -244,10 +244,10 @@
     "date": "2026-12-23T07:24:42+00:00"
    },
    {
-    "title": "‘We have to fight the demons within’ — Rickelton calls on wounded Proteas to bounce back",
+    "title": "'He's not Marco 2.0' — Dale Steyn backs new Proteas star Duan Jansen for breakout season",
     "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDd2LVlFR0Jzdk5HZ19UWmxNcGNIXy1QTTR1aDlHZE5pZzN4b282ekgzR1BIaDF1cXJOOHBxTHlPWGZyS3RGcnBHQmhNWXJyc3FGaWRPT2tQY2cwdzlWVjBRdFVpWVBzSmF3aEgwTzdGV1VtTmZDaU5CYXk2dGNISUk1Zmd3TGhzNVY4RW5Ecm91RkpHZW50MjBDUTJHWjcwYjdhOVc4SHVaZXBJMWYyMjFkYzlFYkMyX0szNmMtU0hrc2xVT0VGNS1hY09JTDBwSGxVeXNmbHJfV3M?oc=5",
-    "date": "2026-12-23T15:22:25+00:00"
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1BwZGx2MXItVHJ5eGJHd3pWZktuSUx6cWljaVp6bVpycW9aY1lHYTYyOHZpU3p5emJJV0llRHdsOUVtajB4dHVGa005MUkyeTBJVERDT3JfQ3V6alhpXzlZVUNZMFZNQk9GTURLV0U2YTU3eHhueldXWGd5QTdPS0tFb19rUlpNY3FYTDdXWFotckFoZjQyTjBOVjRVZnFScXFpaTA5NWEta0lWQ1JYRVZIMmxrb1ZESE1KUzgwMndGQzRiaGdLTVlZMlR6Nkdw?oc=5",
+    "date": "2026-12-23T07:44:49+00:00"
    }
   ],
   "Football": [
@@ -264,12 +264,6 @@
     "date": "2026-12-23T12:33:00+00:00"
    },
    {
-    "title": "Orlando Pirates and Kaizer Chiefs announce blockbuster Coca-Cola partnership",
-    "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMVdPVmkxc0tNZlBIbGNCMlpneWtRQXlGYzdFSjV4THg5X0JXYU96RDJTRjRRNTl2bU1wR0U5VUxmdkpzMVdnOFFTM1lkVGJrOXFLdXZCT01mb0ZOc29ySC1RXzBqT2VkRWNsdld6Wk9ObG94NUtKZVhHZngxWnhvazh5N2hEZUpkUXRaWGQxTnAzeXlXbjdJYW5iaWdNQUFjUGxKbFFiOUpjME9mWXBhaEwya05HTGVGeWoyWmZuaHI?oc=5",
-    "date": "2026-12-23T11:11:30+00:00"
-   },
-   {
     "title": "New deal announced at Pirates",
     "source": "KickOff",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2tWMW5kd1ZGT0hhcUNOTWVlQnZmQUJYdkpTV3B1VklRbi1xaVdicnpKWF9Jc2xoS1N2OEhpTC0za2Z4emdtTUxDUWwyYTNpclkwOUltNHFJNWl3UG9fVVd0VHlocEhJTXRMR1JjZml6Ql93ZGpOQ2hDTDhVa2VONVRxM3dkVG5MYVVkejZTYUlZRnp6aFEw?oc=5",
@@ -280,6 +274,12 @@
     "source": "Goal.com",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY2dQMl9WdkhQSTJlcWMyU0E5T1JRcjh6TnEteDd2cldiTUZqQTNvR2swLS1MXzZLS3U4VGw5OXU5eEgtVkVZeC0ybjRQSmxQRE5pZ1JNZkxrbVRYSGw5RjZTZ21JcVZPZmFmaGR0X3hqdlU3U3p4TDBZRFNZTEo0bHRyT3RyOUUteEFTeTlKTVFCUU1YcF9STnJSbkpsWHpXZkFvUWkzZ01fV2VxVVBrdTl2ZnQ4b05ScGJJajcyV3FwZ3hselJqRkdkTmczTEFaWEtxVjl5QlZNS0JBc3dnSnlVLWNoc3pyNElR?oc=5",
     "date": "2026-12-23T09:41:59+00:00"
+   },
+   {
+    "title": "Orlando Pirates and Kaizer Chiefs announce blockbuster Coca-Cola partnership",
+    "source": "Daily Voice",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXpNOTRMQWJsTC12UDRrY2NRU3pyWmRkdlRJZ0g5RVpKNW9mN2xvQm1HY0J4UFhsb3drVzd5eW1leDhUTXE2VXd1N0JIT0NnRjRrWUhsMnk1N19lT3NGT0FDdk9nVkdIcnE5cnFjSmg3Q0hvOXdtWjhNNjZ1aEFBSHVfempyelpadjlMTlpiSy16YlMtd0VjRWVVVWFUTWdyMi03Um9qYnpNMGpoNmpkLUxHUkRiY1FnekpB?oc=5",
+    "date": "2026-12-23T11:12:33+00:00"
    },
    {
     "title": "Orlando Pirates and Coca-Cola Announce New Partnership",
