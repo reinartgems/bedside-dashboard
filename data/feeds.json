@@ -1,24 +1,12 @@
 {
- "updated": "2026-12-24T04:01:23.870151+00:00",
+ "updated": "2026-12-24T05:03:25.333683+00:00",
  "region": "ZA",
  "news": [
-  {
-   "title": "Police at scene of suspected mass shooting in Joburg's West Rand",
-   "source": "EWN",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLTZBbWlWRmczQnBCdHRXcEFTNzAyeWNkOUxQdG9rUHdKNDZGT2s0bDEtSVRETFpiclNrU3ZNSWt4cWtKQVN0M1EyUXFCX0U2a2FsaUg2SUlCN3VSdGtyalU0LVlid1BnRmdlaTdQbDFqa2RwbENpcEFpcDdibWNkYWVEOHFPVXV5OGJjN1pXamU5dk5ZaVBZUGFlcWM?oc=5",
-   "date": "2026-12-23T07:47:53+00:00"
-  },
   {
    "title": "Thursday’s weather: Damaging winds, rough seas for the coast, storms inland",
    "source": "News24",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ3RXQ0Fsay0yUF9YMVUwTzl3OUdNQ1RqR2MtR3hjNTRLczA3dktiNkVrQV8yaTJXaGxtcHMtaWsyMl9Pc2hINzltT1lhQ2g1cnJHZjJwVFlNTzV0VDYzOXd1VDZZbmt0dWpmSU13SEc5QkNyWHFlMks3NFlOOFlGazRiRjQxclFlVnFZT1VFOTFTMVRyTW9wSk5aR3VZbzdTTW1Bbm9KZktZZnMyRjF6NGpQT0dVdEI4Z21oa3IxSS1Mdw?oc=5",
    "date": "2026-12-23T16:29:45+00:00"
-  },
-  {
-   "title": "Two dead, five missing as NSRI warns of dangerous Christmas spring tides",
-   "source": "The Citizen",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXBvdVdnMG9icXk3SDVaYk1Oel9DZktfdlhGb2ZpZHY0UWVWMzJ2eENiQ2UyX1poTE9FT0VxdGpFMnllNmNzX0tKTTZORzlIWUV2TXpvV1dBUFI5Ykxjb2VSTy05akNVM1U5VnViVl8xbWwwYzh4eHh0N2pVVjJoZk9udDBYQWlf?oc=5",
-   "date": "2026-12-23T20:14:18+00:00"
   },
   {
    "title": "160,000 sign petition over Nsfas 2027 funding",
@@ -27,28 +15,10 @@
    "date": "2026-12-22T11:36:25+00:00"
   },
   {
-   "title": "Hundreds of homes on fire as blaze rages through Langa’s Joe Slovo informal settlement",
-   "source": "News24",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeTYxdVpBTm03T0RfUUxLZFRENG13ajdLT21aeXdkV3pqdU1GLWVPMm9WdmNwUjZHbjdXTUp5TEF2djhGVlhmekNFbTMzV1phRC13dWhBTllyeGN2SWpHcF9lSXk2SjRxUXY0RERVSkNDQjZMQkN4R1FpMENMaDhOTlZaOEJSZm9CY0h6Ykd4WW93ZTRuSjVfQnEwVjZjUGV5MnpXWmRaWW93WG9rX195Umh3aElsNFU5eEtZUVBhQXhUNDMzR0Q2aTh2NGFHQ2FI?oc=5",
-   "date": "2026-12-23T20:11:00+00:00"
-  },
-  {
-   "title": "Identikidz reunites 52 children with caregivers in first week",
-   "source": "Smile 90.4FM",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUM5a2l6UXRzNTlOVU9nQllrT01jSGRNbnJHX2VBNVlWRmQ1aGFIcnVuRXZlMXhkM2RqckFoUW4yV1g3MlhNbXpMQTFlOWhCeFpFZHBTS1dIV0w3SXdLaURjTmt1dUZVTVdTYk9Xd3VnY05wVUQ4RE9MZ0gtLUhHNXdhYVFDS09nREcyOA?oc=5",
-   "date": "2026-12-22T07:00:15+00:00"
-  },
-  {
-   "title": "Six killed in South Africa by lightning strike during football match",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTFlcEdsS1JsMW5RczcxMnNicVlocnNQYXZJV1ZaaHBHNjVWdHRjTlZveVYwQTkyUXYtX0J5Q0VFa3k5N0pEY2o0MUVPcFUwQy1Wd1IyTldnWllGZ2gtTnVBbS00M002YUNxZWNaMEdMaVBqSWlCY19IYi1ZOGo0NzlUb1dNeWhQZ0JWZXFtYTN2ZlNVT2hQbkZBc0FjREFKdXZUdW43ZFVQQ1NKNjV5WGZ2RdIBuAFBVV95cUxOR084Zk1RTnVITUFJQWtydTZNWWwyT2EzWHRWdFpEZTZmNWFiLWVHdjlBU0JybGZraGJSZjd0YlJ4LWx3VXJYNEROSmx2bUFKNy1NQjhwQW5QRkJEY0daVElVSVZyOHRydW9WeWtJT251elUwZFp4QXpHRG9qMVNTZnlzdjFPa01NMkdsaTBfVHo4WHdsSHBWbXZONGVhdFVDRXNYVEtEdU5OYXA0b2w3X3ZjRWI3QVB6?oc=5",
-   "date": "2026-12-23T19:21:35+00:00"
-  },
-  {
-   "title": "Second Christmas in jail for Shebeshxt as court rejects fifth bail application",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYXhKVmRvZUJVTlBVZHRzeDFJX3l5THFZSnJ6c0NfWTR1Tk5FLUR5eDQydlJRRXpPOXBiU0ZSdFNSQlRoZkIwaDhCWkdSclVPWHNnUFBXUUpTazhNRUg2SjE2VzJKOUNrd1ZidnBqS2NqTjA0TGRZaEFYUFJObEFsV3RJcWl0RTZuZG9zTnpxQ001dWltbXZWWW80NjY5VmY3OFJXR2ltWVJIbjMzb3NXRGNua0dTS3ppRXBJcjlzSjVXdVRpRGgybFoxODlsUQ?oc=5",
-   "date": "2026-12-23T16:27:33+00:00"
+   "title": "Two dead, five missing as NSRI warns of dangerous Christmas spring tides",
+   "source": "The Citizen",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXBvdVdnMG9icXk3SDVaYk1Oel9DZktfdlhGb2ZpZHY0UWVWMzJ2eENiQ2UyX1poTE9FT0VxdGpFMnllNmNzX0tKTTZORzlIWUV2TXpvV1dBUFI5Ykxjb2VSTy05akNVM1U5VnViVl8xbWwwYzh4eHh0N2pVVjJoZk9udDBYQWlf?oc=5",
+   "date": "2026-12-23T20:14:18+00:00"
   },
   {
    "title": "RTMC cracks down on 3.5 million unlicensed vehicles as festive season fines mount",
@@ -57,10 +27,40 @@
    "date": "2026-12-23T12:18:29+00:00"
   },
   {
+   "title": "Second Christmas in jail for Shebeshxt as court rejects fifth bail application",
+   "source": "IOL",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYXhKVmRvZUJVTlBVZHRzeDFJX3l5THFZSnJ6c0NfWTR1Tk5FLUR5eDQydlJRRXpPOXBiU0ZSdFNSQlRoZkIwaDhCWkdSclVPWHNnUFBXUUpTazhNRUg2SjE2VzJKOUNrd1ZidnBqS2NqTjA0TGRZaEFYUFJObEFsV3RJcWl0RTZuZG9zTnpxQ001dWltbXZWWW80NjY5VmY3OFJXR2ltWVJIbjMzb3NXRGNua0dTS3ppRXBJcjlzSjVXdVRpRGgybFoxODlsUQ?oc=5",
+   "date": "2026-12-23T15:54:35+00:00"
+  },
+  {
+   "title": "Identikidz reunites 52 children with caregivers in first week",
+   "source": "Smile 90.4FM",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUM5a2l6UXRzNTlOVU9nQllrT01jSGRNbnJHX2VBNVlWRmQ1aGFIcnVuRXZlMXhkM2RqckFoUW4yV1g3MlhNbXpMQTFlOWhCeFpFZHBTS1dIV0w3SXdLaURjTmt1dUZVTVdTYk9Xd3VnY05wVUQ4RE9MZ0gtLUhHNXdhYVFDS09nREcyOA?oc=5",
+   "date": "2026-12-22T07:00:15+00:00"
+  },
+  {
+   "title": "More than 4,700 arrested as drunk driving drives deadly festive season road toll",
+   "source": "Daily Maverick",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1A2ZDZDSjB1cDVmc3FTcEV0Y3MzM2tpYjRqSE9iQVY5UndrYV9zQUVIM3pKa0xvQ1hrZXVJTDNCRzZFaTBOSUczWkhIQnJPQ0RsODBrc3FBaE5WVUUteUNuQUlQZW5TWVZOalZucnVhRVYteW1fMWFMVkpnNXRGSl9rVVVCYnVJZHBUTDRWLVZmRXUzX3VZRklkVXRkZnh1QjVmOEozZnhQX3piVGhaNnU1T1VhOTJ1LTVGWUI3ay1yYThVWUtjTVhLNA?oc=5",
+   "date": "2026-12-22T18:46:08+00:00"
+  },
+  {
    "title": "Nigerian High Commission distances itself from Joburg consulate over R8.1m municipal debt",
    "source": "TimesLIVE",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT1RLelA4dklPTjYwZ0lIWUFqNTRReWkxbi1rTjJzOUVLV20wTFFGbVFqbE5nbkhFZXZXOEFmVm9ickNLcHEzNTdqUGpaWnpnNldyd3VPc3NqMDU3cW1aV1RkVkltMGdVNkt6ajdwUU5kYmZvU1dzdlN3TmJTZXQzd2xjUzVPRlByeDdKZEp3RlZ5QnJ4Nno0RmJIOWM1QUZCRlBLUjhZdE5jN0tJZzI1RkpHWFQ1TnZKWXkxRlJNeVhCTHBNdjdZSnhXY1VpUVlDX1B3?oc=5",
    "date": "2026-12-23T07:38:56+00:00"
+  },
+  {
+   "title": "White Christmas still possible with light snow still indicated for the Eastern Cape and Lesotho",
+   "source": "Snow Report Southern Africa",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXAzYnpwV3BoN19kTTZ1Vi0zX0owVy1ySFFkblY3TFJLdVB0UWlieHprNkxxcWxlSktoeEtJcEJaamNOV1Zpc3VXR0h2UGZ6OHkzeXc2SVl4ZmdwaF8yVGFnYm1OeUJFQWVHNVZhVHk2MWhlQTRHX1YxbnlmWUJqem5lTVJybDRsT0o1X3BVaVRhdVh2R0JYOA?oc=5",
+   "date": "2026-12-17T22:03:00+00:00"
+  },
+  {
+   "title": "Orange Level 5 warning issued for KZN after fierce storm hits eThekwini",
+   "source": "Daily Maverick",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeXZBQ1pRSElTcFNUZnhJaHRGb19QdnRLdWhIc0JrOFJZQjJOYlF0MDI0NTVVbmsyU1RyOVdoR2dFeVgzRmtGbFFQcl90clFpam5hTFNWSkRmTjQ2UDc1YXNiRDBEcjNGQlNicV9BSXItcEQtVWhjYk44RlpkdTQ4TEppT0pESVpraWQ3ZU9MalZkMEx0dVN3cmdNb2UyZDdUbWZuQjk3N0ttaUQ2enRSRDN0QnJGNUdtVnM3QjhPYnQ?oc=5",
+   "date": "2026-12-20T18:29:26+00:00"
   }
  ],
  "sport": {
@@ -72,10 +72,10 @@
     "date": "2026-12-23T09:41:59+00:00"
    },
    {
-    "title": "Pirates Flop Thriving Abroad After Golden Boot Triumph",
-    "source": "iDiski Times",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObFU4NGh0ZnJJNHlOaE1vYjNEYld6YnJSN2ZOeUpfcWVLcVRzdGhfX1ZadUZyckZkWHAzNjZVTXUtQUZwTVBmZ0ZBd0hNRW1GZFJGeXJhczdJbHZvclRfUGNSeDNkZkYzb0lLNElVc1dBVUhWcHFwWXlUbFJfdmZZQi0tZ0JDclY3ZHhkOU1iN0tJWF9QckJKVTBBYU8?oc=5",
-    "date": "2026-12-23T15:36:24+00:00"
+    "title": "Scottland lift Africa’s richest cup",
+    "source": "CAJ News Africa",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XTGtfcDZsVzlVOTI3NUxIRm81ZURBVHM1QVVTLTFseExzeTZHbVowYW4zR2I1WmdNeFI5d1ROM2ZlRUNIVzEwZDVQYmNqOTh2VzFBZmI5aDBKLUYtUE81dm9lOGlvdklUNHA0MlItMmtkQVF4aEp4aUY2Qmg?oc=5",
+    "date": "2026-12-23T04:48:34+00:00"
    },
    {
     "title": "Colombe vs Orlando Pirates Live Scores - CAF Champions League: Group C",
@@ -102,12 +102,6 @@
     "date": "2026-12-22T09:08:05+00:00"
    },
    {
-    "title": "Scottland lift Africa’s richest cup",
-    "source": "CAJ News Africa",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XTGtfcDZsVzlVOTI3NUxIRm81ZURBVHM1QVVTLTFseExzeTZHbVowYW4zR2I1WmdNeFI5d1ROM2ZlRUNIVzEwZDVQYmNqOTh2VzFBZmI5aDBKLUYtUE81dm9lOGlvdklUNHA0MlItMmtkQVF4aEp4aUY2Qmg?oc=5",
-    "date": "2026-12-23T04:48:34+00:00"
-   },
-   {
     "title": "Hundreds of homes on fire as blaze rages through Langa’s Joe Slovo informal settlement",
     "source": "News24",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeTYxdVpBTm03T0RfUUxLZFRENG13ajdLT21aeXdkV3pqdU1GLWVPMm9WdmNwUjZHbjdXTUp5TEF2djhGVlhmekNFbTMzV1phRC13dWhBTllyeGN2SWpHcF9lSXk2SjRxUXY0RERVSkNDQjZMQkN4R1FpMENMaDhOTlZaOEJSZm9CY0h6Ykd4WW93ZTRuSjVfQnEwVjZjUGV5MnpXWmRaWW93WG9rX195Umh3aElsNFU5eEtZUVBhQXhUNDMzR0Q2aTh2NGFHQ2FI?oc=5",
@@ -124,6 +118,12 @@
     "source": "The South African",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2gtQ2pvUlB3ZGZ0eHNoWnE0ZXNHVkY1MUtCbmRfVk5ZZlpTQ2N1N0FDck1OekVMTXd3SmFmVTZuWHk5QTIwYWJiRm1CV1BQQ1ZlQkY0SU1CMmtGU1JNRW92cl9fWlJYSzRacFhEWGJjYW9welZTd0lTb2ZaNUJvOXU5bGJnN0lPbkd1NzFWSkZXRjA2bzdjVHZUR2cyR1VGOUo4UTZnaHdXRFVjX0h6M1VnQ1NHbGM0Nllr?oc=5",
     "date": "2026-12-22T12:25:43+00:00"
+   },
+   {
+    "title": "Springboks for RWC 2027 will have a familiar look, but who are potential bolters",
+    "source": "Daily Maverick",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHF6QVNFb2NSZmFxTV83ZVJhMzdiM3VWTnY0c0lYX3lQQU5IS1VGdzZGeGh3MnJpOFlFYkxCMDV3ejViRThYVzRVZFVJU2ZycjE1c1QybUJqdnhoR1g2cDFnYlRPSnRmdU1YT21ueFlxMS1MUVZRWnd0RGV3UXB4WG9UNXJvWlhaVjM4SW15V0lNc3RBUk5FNHhiRXFvVmFuTEl2TFhqZmhzaTUxanlhNGduOUZ2YmhHU3V0OWY5TE9VWWZERWlIQ1cyMA?oc=5",
+    "date": "2026-12-23T08:15:56+00:00"
    }
   ],
   "Rugby": [
@@ -131,7 +131,7 @@
     "title": "Springboks: Rassie Erasmus opens up on his secret to motivating players",
     "source": "Planet Rugby",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWlNbDlPcGVndm9xa18ydjZIUnFLM2dGMzJjQzd5ZlJqWE5KSHJIdnlyQnhZaE9VN1lJM0NBX0ZpTXVGM21kRTNhaVhIRFBZVUNDOU9aeUFmTFpwZFRiSjYyQ1EwTU9NSmpPWUMyWThYVUtXNHlXMWJBbE11N0REWWNlOXNKVUg4Qzg0WmZNTmN0N2VQelRJVkMtRkk0aGNtaFpsLWln?oc=5",
-    "date": "2026-12-23T10:14:08+00:00"
+    "date": "2026-12-23T12:56:22+00:00"
    },
    {
     "title": "Curwin Bosch ignites Bulls' attack as flyhalf builds case for Springboks recall",
@@ -146,16 +146,16 @@
     "date": "2026-12-22T19:01:17+00:00"
    },
    {
-    "title": "Rugby Power Rankings: Bulls Take Over, Sale Crashes Top 5",
-    "source": "FloRugby",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmhDYm51UjFqcHloZklLN0szVXhLeHBiOWg5RU5DNnJvdGRKZFFMVElXRlNnZkdfdkVsZFN2dXlHWHlacDV0QlZNOVZZaDdYeUZMWmZXblFaSlljcEdXVmE3Ym9WU20xWmtlTzBpZmtOUnBRQ3VWTnctWllFUFlPNjJJU0pmYXJPaVVPUDBTenp6MnBRbk5JTnBUanBnanM?oc=5",
-    "date": "2026-12-23T18:58:00+00:00"
-   },
-   {
     "title": "MOMENT OF THE WEEK: Siyaya lights up the URC",
     "source": "supersport.com",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRE4xYmVFT1IzLTNLcDRWUF8tNWV1NjNTdnMtSHZ0VFFyVnNMa0lmaWRBTG9VeDlRWFk1NEY0eFpsaHE5ZW03dl9WTC1rQ2ZxTENBZFhCbGtwakc0OXdLd1BGdWU3ZnVLNXRYUUZjQ3ZBSHlhUVhuRU5UT2FDYmVHRFd5TmhTc0gwTGFOdUhNdlJGTmNWXzY0WUMzZjUwcnNqODcyUVFWOURBQzF4SmJ3UlFieEktN0tCeEhVSDU0ZnN1bzF1MnU3MjhCQV85V1pvMWswSmxvVGhvb3lTUEhWYkVBbkRJWWNCZjBRMXpiZS1ORUNaOFVCVlNvcw?oc=5",
     "date": "2026-12-21T07:54:52+00:00"
+   },
+   {
+    "title": "Rugby Power Rankings: Bulls Take Over, Sale Crashes Top 5",
+    "source": "FloRugby",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmhDYm51UjFqcHloZklLN0szVXhLeHBiOWg5RU5DNnJvdGRKZFFMVElXRlNnZkdfdkVsZFN2dXlHWHlacDV0QlZNOVZZaDdYeUZMWmZXblFaSlljcEdXVmE3Ym9WU20xWmtlTzBpZmtOUnBRQ3VWTnctWllFUFlPNjJJU0pmYXJPaVVPUDBTenp6MnBRbk5JTnBUanBnanM?oc=5",
+    "date": "2026-12-23T18:58:00+00:00"
    },
    {
     "title": "BREAKING: Stormers prop cleared to face Bulls after red card is rescinded",
@@ -170,6 +170,12 @@
     "date": "2026-12-23T10:13:53+00:00"
    },
    {
+    "title": "URC, Round Eight - Referee Appointments",
+    "source": "Rugby365",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDE4Z1E4eUlqZmt2SEJDQXNJSVhpSm45LWxzQ09BX09nN1dwNElxb0VIY2xQQ0p2SENwMk9ycE9EODBId2JsSWcwZF9EVmIwcW9SS09lMnFHZTNoVWFTMWUxdmdIWXpEanZ0Ry0xV2hPdTJaSEdQbHlmMkJjNTJwX3pzWmliZw?oc=5",
+    "date": "2026-12-22T13:14:05+00:00"
+   },
+   {
     "title": "Sharks welcome back Mapimpi but rest Springboks for Scarlets showdown",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZC1ydHNpN3JSaVBHVGs0REVGTExWSDFPMW9rT2JYNS1kRmYzMDYwaDEzcjJDT002M01QUHVLbXRicGQyelB6b09SR0haUC0zMHNGSVhxS2VIa0VfV0pPdlNEcFhvcEVoQjJISVBsem9rX3ByZ1ZJQmd3bHlmMThZblhaQXRZaTRMTzM1OUlfSUFXcVF3ZjB6bG1OOUtpNkVMMkxzVHNnQTdQbWlObjFabFZaNFhaRkNfN2V3eW5iYzR3elk?oc=5",
@@ -180,15 +186,15 @@
     "source": "Planet Rugby",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzZIV0trLUhoU2ZtMTYwUl84ekhPckRtQjdNa3BFXzFFUUcyVWhBNUpTYTBKcXVhdXNyQ1ZNcFNsbnliWmE0NmFONWg2VW1OeldVTXFodHZIakF1ZG03WENsZlVVaHFlR0NFZ0ZyeHI4bGJGVGhISDliN1JOUWZ0Nm0zdDJJQ2RBMGFTWDNWcDFnbmpJS1o5Z2JJT1pmVURmUXhxTzZTT0MwU1NWUzN0Y2VrZlBkcGFiX09nenF3?oc=5",
     "date": "2026-12-23T15:32:16+00:00"
-   },
-   {
-    "title": "Who Is Your URC Team's Biggest Derby Villain?",
-    "source": "FloRugby",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSHhzWDdNMzBKQlV6aWwwTUhqc1JTem5JS3UyR2xHUnNqQ25lLTFWRTFWRHRyby13SXN1SHdRRVpJamFleGxOWjlMQXBIYUVGYm1QRlhSN0d0QXh6VlhNUUF5X2NxNGJUOTZyWUFoN3ExRXk5d01VamJhRElvQmVlT1pGZlFLSzA?oc=5",
-    "date": "2026-12-22T15:00:00+00:00"
    }
   ],
   "Cricket": [
+   {
+    "title": "Beyond the mace: How the Proteas turned a Lord’s triumph into a red-ball powerhouse",
+    "source": "HeraldLIVE",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbVF2SXFYX3YyeTRtNHgybWpzZkN6QXM2S0JjbnIyYjBteXd4V2QxRzhKa1ViZmd1OEZWQUhVWFBmNUVFSXpLeWwyT01LaUU1VnJRaXFFcDV3cF9Sal9TMDZhSVp4T0tEZUZQNTh1Vmd4NEZVRW9Da3dTVWZpUmwtV1pSQW04TnNhdHNZdkkxM3lhd1NBclJvNW9JUk1Wc25QNEJDM21VNWJ6LU1RWkp3S2V1LVd0NldxOXV6dGcyYVEtdjlGX2ZWNQ?oc=5",
+    "date": "2026-12-24T04:00:00+00:00"
+   },
    {
     "title": "Jansen and Mulder must fire as Proteas seek redemption against England",
     "source": "Daily Maverick",
@@ -202,16 +208,16 @@
     "date": "2026-12-23T14:08:33+00:00"
    },
    {
+    "title": "'We are No.1 for a reason': Proteas want to show top billing",
+    "source": "ICC",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnFrOEx5blJTWlNxazZQQ2p2bUJsZ3N1RzBDelVBbXhmcXVKTjlwTWEycXNIYUFWcEtWVzNsUzBFVC11dnhmNGotbnotM3Y4OGdOb1BMQzljNWhFR0RkOWpiWlRZbDRLN3VXYUZINDJieDJjeUtpTWt3YmhnaVhuOVRtYWtsRU5zSzB4NVRyTWNtMThTdEFnOG9iNEIyS0RobGhRM3lMWkZhZ3o1WjRmUWpBcW9CblN3M3hTLTF0SUhRMHpr?oc=5",
+    "date": "2026-12-24T03:13:19+00:00"
+   },
+   {
     "title": "‘We have to fight the demons within’ — Rickelton calls on wounded Proteas to bounce back",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDd2LVlFR0Jzdk5HZ19UWmxNcGNIXy1QTTR1aDlHZE5pZzN4b282ekgzR1BIaDF1cXJOOHBxTHlPWGZyS3RGcnBHQmhNWXJyc3FGaWRPT2tQY2cwdzlWVjBRdFVpWVBzSmF3aEgwTzdGV1VtTmZDaU5CYXk2dGNISUk1Zmd3TGhzNVY4RW5Ecm91RkpHZW50MjBDUTJHWjcwYjdhOVc4SHVaZXBJMWYyMjFkYzlFYkMyX0szNmMtU0hrc2xVT0VGNS1hY09JTDBwSGxVeXNmbHJfV3M?oc=5",
     "date": "2026-12-23T15:52:43+00:00"
-   },
-   {
-    "title": "BEHIND THE MIC: Trio back in SuperSport's star-studded SA20 Season 5 line-up ​",
-    "source": "SuperSport",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZXFpUnRpUXdFbF9VUjR4em5LLUR4UVhPMWZXM2ZFaldSNHozNWJpWFpZdjEtY3VwV0IxUDJYTHFCN2xpNDhBTEhxZWY3RWowNUlsY05CbDZBX2x0bGNQcGhhc0ViX2tYczl2cHI0cmRVNUk2eTZpWm9VOE01UWx1bGpRMDZROTFiOXp3dGh0VnE3ZTlSYUdiakliUHhPa2RjVDU2TXQ3dGVBM0UxSmJZMlFGMnZnMERzYzhBVXdiWEYwbFFRQmY5MFptdEtrVnEzamd3LVk4VldwU2NabHdHQkViOA?oc=5",
-    "date": "2026-12-22T16:48:21+00:00"
    },
    {
     "title": "‘We were just not good enough’: Mashimbyi on Proteas inconsistency after India ODI sweep",
@@ -220,10 +226,10 @@
     "date": "2026-12-23T18:05:00+00:00"
    },
    {
-    "title": "The lessons that shaped Jordan Hermann's journey to the Proteas",
-    "source": "HeraldLIVE",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOU9qUTVxd25RMF9rakx3VVlYNjdPUkstNnp4N0lWbWM0RzhLejcwaWVNV1duMU1uQ1AyZnRUYXNiajQ5VEt3aVllQktJaEJhZEFuY0FNd1BGY1RKQ0FfdFBzRUhWRkxpWjNNVXZmSkNiNmJLN1BsNFhpVHdwbVFmWFBJZzlYUGNFay0wRm1kbXdCdXgtQ0E4aGRkenEtUVFjTVhQU2JHQktwWTRnTFBNNXNRbzF6eDdudl9IYzZjSQ?oc=5",
-    "date": "2026-12-23T06:13:49+00:00"
+    "title": "BEHIND THE MIC: Trio back in SuperSport's star-studded SA20 Season 5 line-up ​",
+    "source": "SuperSport",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZXFpUnRpUXdFbF9VUjR4em5LLUR4UVhPMWZXM2ZFaldSNHozNWJpWFpZdjEtY3VwV0IxUDJYTHFCN2xpNDhBTEhxZWY3RWowNUlsY05CbDZBX2x0bGNQcGhhc0ViX2tYczl2cHI0cmRVNUk2eTZpWm9VOE01UWx1bGpRMDZROTFiOXp3dGh0VnE3ZTlSYUdiakliUHhPa2RjVDU2TXQ3dGVBM0UxSmJZMlFGMnZnMERzYzhBVXdiWEYwbFFRQmY5MFptdEtrVnEzamd3LVk4VldwU2NabHdHQkViOA?oc=5",
+    "date": "2026-12-22T16:48:21+00:00"
    },
    {
     "title": "Root, Robinson claim top spots after Proteas triumph",
@@ -238,12 +244,6 @@
     "date": "2026-12-23T14:45:27+00:00"
    },
    {
-    "title": "England batter returns to Test squad against Proteas | ICC World Test Championship",
-    "source": "ICC",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0lBcGMtVWF5UEZzaldnYnhiYncwM2FKdFZKVUhaa2luUEFQMzlJeXhES1lPN2pyUkdYcFhUNVpka2tNaWpYempGRTRXcUVWUVQyTlFVSU5KbG0zSkwzUVUzY1d2b3A2ekszbTVOWHJIZDhZMUtMbWx6M1c5VzA0ZEpTT3BMVi01UlpiSm40R1JMRHBpVENuamVvRm93LWkyRGxzSldmRFNhb0pzMjJGd3phX2EwdTRDM0RWd05n?oc=5",
-    "date": "2026-12-23T07:24:42+00:00"
-   },
-   {
     "title": "Cricket: Proteas collapse after Bavuma falls · SNA",
     "source": "Sport News Africa",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0NHYThUZEVzZEVOMGhRdHdxRVZhNVBNUEVTRmNURHZ1VkREMXotSWw2bzYyTXVvQnB6RHQ2eVFXd1JWUjhPcUI2c2dxQjEwdXZfWkprMjlHMFZCOW45VTRSTjNRd1dhaVItRm11NGNPV3FUdUUyMU9xT2pBUzJqS21lMEF4djQ?oc=5",
@@ -251,6 +251,18 @@
    }
   ],
   "Football": [
+   {
+    "title": "Soweto giants Olando Pirates and Kaizer Chiefs welcome Coca-Cola as official partner",
+    "source": "EWN",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNlFQeTlNWllEdDFDY3pKdDlEc3dsM2Ytemh4S09aU0pjcU1RSDdGQzlsbFBIaHNpcW12MFpiZ0NyX3NCU19iR1dUbzdHZWI3ampXa3JNeEtHZ05tYTlkN19BVzRTaDhsN1FDczN2R0ItU3RZRjJNbnozNlYyYUFrUG5GRHNZcGREYWxVRG9nN3N0UTZybkZKdXdNZVgtRnlMZnJoZ1RrTFA0U2I2Uk9Nd0xVdVpVVVRD?oc=5",
+    "date": "2026-12-24T04:29:06+00:00"
+   },
+   {
+    "title": "Deon Hotto in numbers: Orlando Pirates’ 36-year-old stand-in captain wins ten of 12 starts",
+    "source": "Afrik-Foot",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdFJCU01WWmhwZnBhc3d4dW5WZVZYN015UFZ1YjZwUnRXY2gtZlZ6Zkh3QTF5SExhOENTSjZKMkdCV3ZMbDVySWVJQ1BCOHNfOFhyYUpGaXNONEZmQmZlblJ3LWtiV0I4V2FCVlZsbkN1eVNiWHJDLU5yeGEyT1lWeg?oc=5",
+    "date": "2026-12-24T04:30:00+00:00"
+   },
    {
     "title": "10 Memorable Moments Of SA Football In 2026",
     "source": "Soccer Laduma",
@@ -262,12 +274,6 @@
     "source": "Daily Voice",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXpNOTRMQWJsTC12UDRrY2NRU3pyWmRkdlRJZ0g5RVpKNW9mN2xvQm1HY0J4UFhsb3drVzd5eW1leDhUTXE2VXd1N0JIT0NnRjRrWUhsMnk1N19lT3NGT0FDdk9nVkdIcnE5cnFjSmg3Q0hvOXdtWjhNNjZ1aEFBSHVfempyelpadjlMTlpiSy16YlMtd0VjRWVVVWFUTWdyMi03Um9qYnpNMGpoNmpkLUxHUkRiY1FnekpB?oc=5",
     "date": "2026-12-23T11:12:33+00:00"
-   },
-   {
-    "title": "Orlando Pirates seal major deal",
-    "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iMmZfanY1M0NQWmROemszNElnU0VEQ1JhaFV2SmZGWS1BSWxsZXRlVGtEU0ZnSDladWNzMmhPb0NtQlp3Q1ZBaGtDLTJlUDRPQ3MtZUFFZ3l0V2dLQ1VUcmM0bUlMMktHOEZLeEEwR3dYQQ?oc=5",
-    "date": "2026-12-23T08:51:58+00:00"
    },
    {
     "title": "Orlando Pirates and Kaizer Chiefs announce commercial partnership with global beverage giants Coca-Cola",
@@ -300,16 +306,10 @@
     "date": "2026-12-24T01:59:17+00:00"
    },
    {
-    "title": "Ouaddou praises Pirates' resilience after hard-fought CAF Champions League victory",
-    "source": "EWN",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWM3TzU1MkFDMEdLcnlCN3BWVGN6M3dQVTNObXZpWWpWdm1CclNVYU96Zmp6ZFp5dHh6MEJlTjV5WjYwcDR0Z0RUYzRyZUNhSTVqY3NnR1FyRW5meHRwZ0g3ZWhXckUycHppV2tQR0lBSzdsM1FCZ0c5OUFxTmRZRlYwUTZFcjJlbktPV3VreHM5UFFmWGhnUlhtaHVLa3BlN0hOZUp3Vko5NGVlOEdDeEp2ckw?oc=5",
-    "date": "2026-12-21T04:01:23+00:00"
-   },
-   {
-    "title": "Agent ‘tired’ over Shabalala situation as he urges Chiefs to clarify links",
+    "title": "Orlando Pirates seal major deal",
     "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90OHJ4dHQ1RG9LOVJKZmtlbVFLZkwzblQ2bnZqY2VjdWhKczVuSjV4TWJmcnNWUjFocWttRUE3Uk1oUEt5RERpNzY4ci1MVnZNdjNSTjZwelozTmQzNWh4YWlvZDlsWjEwUG56UUpOVWlqb25KS05pSg?oc=5",
-    "date": "2026-12-23T17:23:31+00:00"
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iMmZfanY1M0NQWmROemszNElnU0VEQ1JhaFV2SmZGWS1BSWxsZXRlVGtEU0ZnSDladWNzMmhPb0NtQlp3Q1ZBaGtDLTJlUDRPQ3MtZUFFZ3l0V2dLQ1VUcmM0bUlMMktHOEZLeEEwR3dYQQ?oc=5",
+    "date": "2026-12-23T08:51:58+00:00"
    }
   ]
  }
