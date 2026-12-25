@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:06:27.850729+00:00",
+ "updated": "2026-12-25T06:01:39.243637+00:00",
  "region": "ZA",
  "news": [
   {
@@ -13,6 +13,12 @@
    "source": "TimesLIVE",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZVlMdmhiOVg0NHlac05UMFpkX0xtSk4zU2hwcjJqV01zVVVLODAzeDB6OHlIR2gyQm9fV0V0S0FmemZ5Sks2N0tmQUdfNWhDaTZFM3AwUnlhckJ6VExnc1ZHSWF3dGFWQ002ZFZNSkhwWVJ3UXdhRUZLZ1gwbnhxNzJWSmM0Q09VOUtsYktZeWlNLTdZNmxiR2RKb0V6bl9EM29tdElaMkU2dWEyV2tmcDRwX3YyNGE3b1pVY2trYUFldUhFMk9sTUl1LWVVUjhWSWc?oc=5",
    "date": "2026-12-24T18:04:44+00:00"
+  },
+  {
+   "title": "Nearly 5 000 undocumented people intercepted amid Christmas rush [VIDEO]",
+   "source": "The Citizen",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlJiR2s3RHZSQVpnT0dlVkZucU5meWtPejZMNXREOHZfdUozVGtmaUZSNUJSTHRabjMzVXYxU2xGcXNWdEJFVEpHWDVtTmhYZzRfNm96eUhIVjJPNXYwNzFjbVNFa0RFRFFvelVtbFZXVTZOcUdUXzczT2FBaHNWNDdsSW4taGRHM2J5aXEzclRnVUVaeWVIMEoxN0VMWjdObFBv?oc=5",
+   "date": "2026-12-24T09:51:18+00:00"
   },
   {
    "title": "Christmas Day weather: Scorching heat in the Cape, showers and thundershowers inland",
@@ -33,10 +39,10 @@
    "date": "2026-12-24T04:00:00+00:00"
   },
   {
-   "title": "Nearly 5 000 undocumented people intercepted amid Christmas rush [VIDEO]",
-   "source": "The Citizen",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlJiR2s3RHZSQVpnT0dlVkZucU5meWtPejZMNXREOHZfdUozVGtmaUZSNUJSTHRabjMzVXYxU2xGcXNWdEJFVEpHWDVtTmhYZzRfNm96eUhIVjJPNXYwNzFjbVNFa0RFRFFvelVtbFZXVTZOcUdUXzczT2FBaHNWNDdsSW4taGRHM2J5aXEzclRnVUVaeWVIMEoxN0VMWjdObFBv?oc=5",
-   "date": "2026-12-24T09:51:18+00:00"
+   "title": "SA weather forecast: Severe thunderstorms and damaging winds expected on Christmas Eve",
+   "source": "IOL",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR3VYYzc1SWQ0WnNwajZNSnc0bENVOS1nQlpoZ0FyNFhWNHhIX3A0T1haeGxrMGRCTVJqQkoyYVc2MmxoZjl1dm43R3pQUjBEa3BfUzhPMDZVSmRmWjFiUDN0THBhQVpPM2ZQTXczSXZ6Mk55a21QcE4xeUY2cllRWjd6UXJNYkdMVkdwTW9pZXhBMjlNT2wzTFhVLVp1WUM0UEQtYUJBY1lNUDRHZzc2Z3F4QzBidW1iWFl5VE1XVU4wV241OEhn?oc=5",
+   "date": "2026-12-24T04:30:00+00:00"
   },
   {
    "title": "Supermoon and severe weather raise risks for KZN beachgoers",
@@ -45,16 +51,10 @@
    "date": "2026-12-23T08:53:00+00:00"
   },
   {
-   "title": "SA weather forecast: Severe thunderstorms and damaging winds expected on Christmas Eve",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR3VYYzc1SWQ0WnNwajZNSnc0bENVOS1nQlpoZ0FyNFhWNHhIX3A0T1haeGxrMGRCTVJqQkoyYVc2MmxoZjl1dm43R3pQUjBEa3BfUzhPMDZVSmRmWjFiUDN0THBhQVpPM2ZQTXczSXZ6Mk55a21QcE4xeUY2cllRWjd6UXJNYkdMVkdwTW9pZXhBMjlNT2wzTFhVLVp1WUM0UEQtYUJBY1lNUDRHZzc2Z3F4QzBidW1iWFl5VE1XVU4wV241OEhn?oc=5",
-   "date": "2026-12-24T04:30:00+00:00"
-  },
-  {
-   "title": "Lightning strike kills six, injures 11 in Limpopo village",
-   "source": "eNCA",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONkkxZzlUeTNfdlJFQ1FuSXE3QWktaThxZzE0OVQ1T3h0NzdUSV9yX0ZNeXRnYVJKdG16QUdzT2s5NjI2LWEtSG55cnVrTk43MUJlbG9WZDQtQTI3RU5yTm9TOUsxUkFTR3U4X2JMR2NEZk10QXVSVDJXT1hidE1EY3oxUk5xOEV5MG5qYkl2U3ZHSUlnZVE?oc=5",
-   "date": "2026-12-24T04:07:21+00:00"
+   "title": "Orange Level 5 warning issued for KZN after fierce storm hits eThekwini",
+   "source": "Daily Maverick",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeXZBQ1pRSElTcFNUZnhJaHRGb19QdnRLdWhIc0JrOFJZQjJOYlF0MDI0NTVVbmsyU1RyOVdoR2dFeVgzRmtGbFFQcl90clFpam5hTFNWSkRmTjQ2UDc1YXNiRDBEcjNGQlNicV9BSXItcEQtVWhjYk44RlpkdTQ4TEppT0pESVpraWQ3ZU9MalZkMEx0dVN3cmdNb2UyZDdUbWZuQjk3N0ttaUQ2enRSRDN0QnJGNUdtVnM3QjhPYnQ?oc=5",
+   "date": "2026-12-20T18:29:26+00:00"
   },
   {
    "title": "VP Chiwenga pays tribute to businessman Manzunzu",
@@ -72,12 +72,6 @@
     "date": "2026-12-24T14:03:51+00:00"
    },
    {
-    "title": "FIFA Introduces New Transfer Rules Ahead of January 2027 Rollout",
-    "source": "Morocco World News",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbENEQ3doUnotWVVhWWdNRzI3eTJJMXhRLVowOTYtQXN5emhCZGluTGRyb0kweW5XLVpPT1FSOFZsQ2VTWlFJS3R6M01oaFJHQ0tYRnFlaERNS1B1SHBuakxxQlVNYmthTGpCT0NqcXQ1MDBFeHRzcVBPd0l5d0RvX2tDMUx5SEk4OG44X2pRazZfOGhHc20tRmQ0UkFXUDNXWGlQeEg5b19menZOcVFTTGYwQQ?oc=5",
-    "date": "2026-12-24T18:59:07+00:00"
-   },
-   {
     "title": "Colombe vs Orlando Pirates Live Scores - CAF Champions League: Group C",
     "source": "LiveScore",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQXRscmRib3FTbzFVLUxjZlJLVjlaS2dSY0hBNEF1alVEbmRRbkN3X2ZrRTlEcmM4d25iS3Fva2VJaVk0ZEdyUm9SV2Q0b3lVLVVlOHZtaVItcmhpTVhzWTYtQVZObW0za2tIZ2tkYmdxVk5FaVpwVlljZnl0c3oyM280Vm0xNUk1cm95Rjh2eEFMN0pzN19XNGVSVm1QTmlvMTY4TkU5ejg?oc=5",
@@ -88,6 +82,12 @@
     "source": "ICC",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMHd2Z0tGZzdsZE5vVXNsbDFuNDJaNEsxaHFNaVhQNUhzV21BalZua19VaWt1aU9GV0R6VUoyNmZGaDduX2Y0M0hMWVF1RHhfZ0stUWt1aWhRVUxfSGZFZzU5YktpTl83ekpkYkRiTWhHWlZHVVRqTmFGUFdMUy1fRGtyTjZDT1RDbkZuQWRCTF9lUVpybkhWcWRjVlJoWi1kNmpkSklXWmVVVjEzcEUzQnNqNzdLUEcwX3JHZUQ0eTRqSnZDYkhZNg?oc=5",
     "date": "2026-12-24T08:37:30+00:00"
+   },
+   {
+    "title": "Springboks for RWC 2027 will have a familiar look, but who are potential bolters",
+    "source": "Daily Maverick",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHF6QVNFb2NSZmFxTV83ZVJhMzdiM3VWTnY0c0lYX3lQQU5IS1VGdzZGeGh3MnJpOFlFYkxCMDV3ejViRThYVzRVZFVJU2ZycjE1c1QybUJqdnhoR1g2cDFnYlRPSnRmdU1YT21ueFlxMS1MUVZRWnd0RGV3UXB4WG9UNXJvWlhaVjM4SW15V0lNc3RBUk5FNHhiRXFvVmFuTEl2TFhqZmhzaTUxanlhNGduOUZ2YmhHU3V0OWY5TE9VWWZERWlIQ1cyMA?oc=5",
+    "date": "2026-12-24T00:21:32+00:00"
    },
    {
     "title": "Trabzonspor - Sebat Spor Kulubu 4-1",
@@ -120,10 +120,10 @@
     "date": "2026-12-23T22:03:34+00:00"
    },
    {
-    "title": "Orlando Pirates and Kaizer Chiefs announce commercial partnership with global beverage giants Coca-Cola",
-    "source": "Goal.com",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY2dQMl9WdkhQSTJlcWMyU0E5T1JRcjh6TnEteDd2cldiTUZqQTNvR2swLS1MXzZLS3U4VGw5OXU5eEgtVkVZeC0ybjRQSmxQRE5pZ1JNZkxrbVRYSGw5RjZTZ21JcVZPZmFmaGR0X3hqdlU3U3p4TDBZRFNZTEo0bHRyT3RyOUUteEFTeTlKTVFCUU1YcF9STnJSbkpsWHpXZkFvUWkzZ01fV2VxVVBrdTl2ZnQ4b05ScGJJajcyV3FwZ3hselJqRkdkTmczTEFaWEtxVjl5QlZNS0JBc3dnSnlVLWNoc3pyNElR?oc=5",
-    "date": "2026-12-23T09:41:59+00:00"
+    "title": "Koos Bekker family sells R2.8bn of Naspers, Prosus shares as property expansion continues",
+    "source": "News24",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNU1xTS14RzBxTDBEc2Z2b25tZS1uY0dvMmFzRzJtRFBHek5SSUN6bTMweTgyYzRiRVowaXQ3Q2xERWVZWWUxOWF6dzZsd0loY1ZEZXRRbFJiMUNZa0s1cWpLLWs0UFFoY281NFJreG84MDFoWm9WeXpRMEI1QzNReEFJTnJGTXhoa3hFaXVWZmw0UjhudUdYaWRlZ2JYcDNVY2FYMEY3M01aSnVQOGgwUVBFUFhLcTk2RGQ5WnhrYzdUa0Z4N0dsUlZKVVZKTk1OZmhITG1B?oc=5",
+    "date": "2026-12-23T13:17:55+00:00"
    }
   ],
   "Rugby": [
@@ -252,16 +252,28 @@
   ],
   "Football": [
    {
+    "title": "Does football grant second chances? Looking back at Pitso Mosimane's Bafana Bafana return",
+    "source": "IOL",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONTZVX090VVhlR1ZLWms2X2dRNEdJYzUza2M3UUNpbVJJU29TUW5nSnctdTRaUmtMcWZrdHZpU2FJdTJKU052QndxckpZNFM5RWdKWk1wQnhlQ0xyRmdnelh2c0plYTJadGJ1YldFNUVUQnhOam1mYm1ZMldYWGxPVVRqNFA4S1BRcHJOcXY1czhJcXhEN0U5RVVVY3FEcHl1bzM5RWVLOW9GSzRfdVZBTDNFYnFOeHM4MmEzYTBoM3dUSG44U3ZqdjZaeFdRZ1dIUVZz?oc=5",
+    "date": "2026-12-24T12:00:00+00:00"
+   },
+   {
+    "title": "Monyane's Pirates Problem Follows Him To Chiefs",
+    "source": "Soccer Laduma",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWoya2ZqTHM1WGt6N2xPRFl3MktsamowRWtaUFVVQ1hjQVNGaFMtQThHZ2ROX01CUERxaVdHRDI5aW5HaHpqUlJaQXRLTWJ3WlB5aTRyTzlsUW5lMFl3VUZ5SzZMOEh2eHFPS0l1OTB3TlN3eXhmc0tOb3RpeG5sa3Nkc2I2UDByS1lvalNpWTB6ZGRERlI5WmVWdFRRZWp3cENzUWczU2xWYlN0NURhVnNCSU5pMkpRS0RSR0hpWTBSYW9aZTJmX2F6aFNDalk?oc=5",
+    "date": "2026-12-25T05:32:46+00:00"
+   },
+   {
     "title": "Soweto giants Olando Pirates and Kaizer Chiefs welcome Coca-Cola as official partner",
     "source": "EWN",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNlFQeTlNWllEdDFDY3pKdDlEc3dsM2Ytemh4S09aU0pjcU1RSDdGQzlsbFBIaHNpcW12MFpiZ0NyX3NCU19iR1dUbzdHZWI3ampXa3JNeEtHZ05tYTlkN19BVzRTaDhsN1FDczN2R0ItU3RZRjJNbnozNlYyYUFrUG5GRHNZcGREYWxVRG9nN3N0UTZybkZKdXdNZVgtRnlMZnJoZ1RrTFA0U2I2Uk9Nd0xVdVpVVVRD?oc=5",
     "date": "2026-12-24T04:33:36+00:00"
    },
    {
-    "title": "Does football grant second chances? Looking back at Pitso Mosimane's Bafana Bafana return",
-    "source": "IOL",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONTZVX090VVhlR1ZLWms2X2dRNEdJYzUza2M3UUNpbVJJU29TUW5nSnctdTRaUmtMcWZrdHZpU2FJdTJKU052QndxckpZNFM5RWdKWk1wQnhlQ0xyRmdnelh2c0plYTJadGJ1YldFNUVUQnhOam1mYm1ZMldYWGxPVVRqNFA4S1BRcHJOcXY1czhJcXhEN0U5RVVVY3FEcHl1bzM5RWVLOW9GSzRfdVZBTDNFYnFOeHM4MmEzYTBoM3dUSG44U3ZqdjZaeFdRZ1dIUVZz?oc=5",
-    "date": "2026-12-24T12:00:00+00:00"
+    "title": "Best goals in the Betway Premiership in 2026",
+    "source": "SuperSport",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd0k0Wm9KZFhJM3J1Tl9NMm1LWVdWY0J3eGxUMno1TXdmSVdON3MwcmNQWGlXa01KRlk2RUR3V1NYR0J0Z3Y2MzNFN2NjZTFTaXNsQTFKaGVzUTE4ajRyVUJOa1RkOFYzTE1FazVNUFk1blc3RTZod2pmeFZqWkVwZGJIU2dHMU1Mem41OGc5Z0lIM0x0VFVoS0pNWmRWRjVSdDFHLTNzZGJHd0ZDczlpSU9VUllnRTJLSXc?oc=5",
+    "date": "2026-12-24T07:07:04+00:00"
    },
    {
     "title": "Kaizer Chiefs to offload two new signings?",
@@ -276,40 +288,28 @@
     "date": "2026-12-24T13:29:28+00:00"
    },
    {
+    "title": "Mamelodi Sundowns youngster Malibongwe Khoza almost gave up football: 'No, boy, it's no use to quit'",
+    "source": "Goal.com",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHdxTzJXaDBEZW5xMTVQd2h0SG1QZkJSRmp5enl4M1cxbjNQWVgwS0dJZ1lvaUdFNVVlYWZLU3BLZHZmNmVhNDVCRlFzQkFQSmZUalFtbXNWQkZqWXVMRjJPNExrLUJxaHBmWm4zVHlHZVlGMUx4ZkNYaXRuWk9ibWMyYXlfRll4U041cTNWaEE5RjM2bmN1Y19iZU55eTdhTUdmT1Z2Q1lPekhsWnlpMUl4bFRxTkRzcWRmV0xYWUgtcnIyRjFMRjZaUkl6bm1VSkluZ3JRd0NPUFpGVnZaTA?oc=5",
+    "date": "2026-12-24T06:02:52+00:00"
+   },
+   {
+    "title": "From Broos to Mosimane: A year of transition and renewed hope for Bafana Bafana",
+    "source": "IOL",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUVUa01Kdkdwd05GUW95b3RxRnAzQlg2XzhEZXAzZU5aZnFzM081Nm14Vzl1Yk52cWxLMV9YU1ZNLUhqcFg5d2hfZVJoT0plU3JCMnB5YjRtdVVfTjBaYmtRaGNydkNVUGxaUkdXMXdPNWlnbWNUUm9MWmlDSDR4NjFFUUp6NkF0MC1fOHNNbFh5SVg3bVRnd3liX1ZUX3ZUZlVseFM3bUsxT2k5TU42a2pBNG5aTDhLNVd2dnFSSElKcEFTUjg4?oc=5",
+    "date": "2026-12-25T04:03:20+00:00"
+   },
+   {
     "title": "Troussier: 'When I Arrived To Coach Chiefs.…",
     "source": "Soccer Laduma",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeG84UEE3UXd5b1dnWXowSk5DVVMyVWtCczFnNWxlNnJGY05Db3FKMndxcjI3OGF1OVh2bTl5N0NHX1UzREVPejRHQnc2M0ljUmp0aUhVTE5iRE1yVkM0YmduLUZsemw3MVo2VG1aTjNzZlpuV2JPLVF1cUlidnhlVmdQbi1JV0pZV0RabTIzV0RUaEVSUmhsUnZ0b2ZNQWI3QzdXaDhuZw?oc=5",
     "date": "2026-12-24T09:37:00+00:00"
    },
    {
-    "title": "Milford coach Pupuma: Orlando Pirates draw showed we'd trouble teams",
-    "source": "懂球帝",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTjFDVk1TNTFPV0dXNlE0a2dkV0xDTVlIRGFUeG1Rd1hLNW1zSWI5QjUyN01QSzlERUFuRVJMYkJKaGt2cHl1al9oaGtMTHhneEE?oc=5",
-    "date": "2026-12-24T15:12:00+00:00"
-   },
-   {
-    "title": "30 years of PSL: Who are the trophy kings?",
-    "source": "The South African",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTmVjR2hFTl91SnZwSVdPVGxZdGI1Ry1jdVI1ejExWV9fQnBVMFNkX2pyaW1QZjFuNzFmQkl5cXd2Y2FQSmdrbUdmOUhwbDZLNlY0TFlLeGF3eTlRTUhKU2FVNkEtS2tjMFNMaTdyTEoxaGJRV0JjU3kySGsyZnd4cXdCOXdreXN3N2s5N1Z0M0NGTk15V3M3SW9YU0s0TklkWGloWVd3?oc=5",
-    "date": "2026-12-24T08:03:35+00:00"
-   },
-   {
-    "title": "Orlando Pirates and Kaizer Chiefs announce commercial partnership with global beverage giants Coca-Cola",
-    "source": "Goal.com",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOY2dQMl9WdkhQSTJlcWMyU0E5T1JRcjh6TnEteDd2cldiTUZqQTNvR2swLS1MXzZLS3U4VGw5OXU5eEgtVkVZeC0ybjRQSmxQRE5pZ1JNZkxrbVRYSGw5RjZTZ21JcVZPZmFmaGR0X3hqdlU3U3p4TDBZRFNZTEo0bHRyT3RyOUUteEFTeTlKTVFCUU1YcF9STnJSbkpsWHpXZkFvUWkzZ01fV2VxVVBrdTl2ZnQ4b05ScGJJajcyV3FwZ3hselJqRkdkTmczTEFaWEtxVjl5QlZNS0JBc3dnSnlVLWNoc3pyNElR?oc=5",
-    "date": "2026-12-23T09:41:59+00:00"
-   },
-   {
     "title": "Orlando Pirates vs Mamelodi Sundowns: Five key players to watch",
     "source": "SuperSportBet",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQUN3Q0RfVWE3TnVwd1NLSXl0b1BaRHVkVExZSk41OEpFdTd2SmN6WGI0VHF6dkhYMmhlNDQwWVVvN1FHZkR3Q3lFU1UxbUM5ZHpHY091VkpaY0pob3lSb01idlZUdDJVTkluUzBIcU0wSGRreW9mLUItdnpXWEk2b0ZRTXZMVGloZnltZlcySmZLOTg4NVJ3aFAtM0lSSFVtVVNmSGcwcHhxbU5YdHV6aDZEaER4YmY4RTdFS0hMWWNFRGxjY2VveQ?oc=5",
     "date": "2026-12-24T13:04:49+00:00"
-   },
-   {
-    "title": "Mamelodi Sundowns Ladies’ seventh straight title in numbers: 46 goals, none conceded",
-    "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY3g1Ynd0NHhxSkZQbHZ6Sk9BU3lTb1FKT3p4R2RWbHpHRzdKMldxbDQ4bDJFQklJd01WcjhCc1lwTUJKLTFqemRuU1QtU2ZmVTR0THJvRTRSNWJaZEE4UzR3Z0Q1VkUzdk5Hb2MtUWZxYlduSHljblg2bnNMU1lWYkU2YWRhQzhQY2c?oc=5",
-    "date": "2026-12-24T18:30:00+00:00"
    }
   ]
  }
