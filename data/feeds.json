@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:52:11.009133+00:00",
+ "updated": "2026-12-30T22:51:10.843462+00:00",
  "region": "ZA",
  "news": [
   {
@@ -39,16 +39,16 @@
    "date": "2026-12-30T05:00:00+00:00"
   },
   {
-   "title": "Zimbabwean lawyer who defrauded RAF of R5.2 million gives reasons in plea agreement",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFdXa0xUckdIT0haTXk5U1NwZHBlaU1uYWNVSEZDdHdKZWhwYTBNajVNSldZVTdta0RKR0pmMnJqVXROUXlPTTlUMGxmaU9zQ19LN2RnT3dua3ZVRFZzUEhseDFRT2hxeDVSSFNWdGEyU2l0cjdEeTJNRXBVX0ktSk1PUUhyNWloc2plRkVyYmN1MGF4ajI3U3VYRHNUOWQyZHR4Y3VOTzUyX2JRM2xfN1V3VHgxQzhNVHAyMXlQOHZVUFRyMmNPZFN3?oc=5",
-   "date": "2026-12-30T16:33:28+00:00"
-  },
-  {
    "title": "Minister blasts parents who buy booze for kids!",
    "source": "Daily Sun",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdTBONTZxUFJ5U1duZWVpS3NVWlh0YU9UeU5yNS1hOGV2M00wUTVCZ1pPV2dKNUNDZ3pxdjdVWnZrOU1IUFp1azNpcUx3OU80RlhDQjNjT19VMi13ZEpKUkZoMHRDd3hDVWNNdWZHRUFSUEhjclFfY1lZM2VoNjZPNktmV0RxT3NoMGlV?oc=5",
    "date": "2026-12-29T17:00:00+00:00"
+  },
+  {
+   "title": "Zimbabwean lawyer who defrauded RAF of R5.2 million gives reasons in plea agreement",
+   "source": "IOL",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFdXa0xUckdIT0haTXk5U1NwZHBlaU1uYWNVSEZDdHdKZWhwYTBNajVNSldZVTdta0RKR0pmMnJqVXROUXlPTTlUMGxmaU9zQ19LN2RnT3dua3ZVRFZzUEhseDFRT2hxeDVSSFNWdGEyU2l0cjdEeTJNRXBVX0ktSk1PUUhyNWloc2plRkVyYmN1MGF4ajI3U3VYRHNUOWQyZHR4Y3VOTzUyX2JRM2xfN1V3VHgxQzhNVHAyMXlQOHZVUFRyMmNPZFN3?oc=5",
+   "date": "2026-12-30T16:37:01+00:00"
   },
   {
    "title": "Phoenix among seven KZN police stations targeted in GBVF case backlog crackdown",
@@ -66,10 +66,10 @@
  "sport": {
   "All": [
    {
-    "title": "Sekhukhune and Luus fire in Potch as Proteas women end India tour with a T20I series win",
-    "source": "News24",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLXduSlM0b3ZfeHNKeDVkV1NzcDhnV0V3NzlFdUVwUDZueDk2LTB1bExXOGtTT2psZWV0TFAxRkNnSV9rRVZoOW9qbk1TZ3JXclVTT0hKMGVuNEl4RlZDdWp4dXptR1MzS0FTSW9iU0kyWC1sZlhzMmZucVUyUXh0R3gxTFNqckJGaExVR19oT2N4dGhk?oc=5",
-    "date": "2026-12-30T19:15:24+00:00"
+    "title": "Kapp, Tryon star as SA break their duck against India in second T20I",
+    "source": "SuperSport",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZ0JVX09odUdqTFpsbVdoTGsxazZMdzhzSk9zLVlSbUloYkJnV20zRHFoZ3RoLVNSWi1ZcHd6NW9qdmZQaFNEZG1aX3E5dGhCb3QwTi10cXladm5CQlRVQlFBMkI5TGZkWER6VkdXUlkway0zNHNHdm92ejlvenh2dzRxVXd2MUEtUVNwZjZIT2hzTHd6aGtJQUc3QUlVZkVvMHhKeWR1N05oY25Sam1KRlBBUHB5Q0Y2bEpnVlBZejA2NEVtaHoxU1gwV1JXVDl0bFo1bi1Wbw?oc=5",
+    "date": "2026-12-30T08:10:24+00:00"
    },
    {
     "title": "Stormers, Bulls chase 100th win",
@@ -78,10 +78,16 @@
     "date": "2026-12-30T06:12:04+00:00"
    },
    {
-    "title": "DAY 4: Rabada, Nortje complete runaway win for Proteas",
-    "source": "SuperSport",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWHhYRjVuOHJUaTVfYVcxV0FIVEozUlJFQ0NMcXJIbzNlOHNkWWEtQUVMNjhVYmhUM09lQjlWZC1sZGNBZVZvdXNWVDNST0IzdV80MlQzRDNuTkZwanAyZk1YMjJsYy1SWVhDZ0NJQTlaUG9sbndFSi1OS2pOZ1Vqb0hudzJkeTRUMS1JQ1JiZy1Id2lESG1jN0dKcjBITVJXVmVreHVySFRyNHpPVnV5QkN3VHdfM3hNVzBjTWUxZ0Z3Snpwai0ycmpGeEs5MUNYbVZkbw?oc=5",
-    "date": "2026-12-29T15:27:57+00:00"
+    "title": "England's batters crumble to second-Test defeat against South Africa as Kagiso Rabada rips through tourist's top order",
+    "source": "Sky Sports",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT3c1ZzduX0Y0LTlyNGtORHk5elU0M3RNWW4yU0pvNFZOZm5aTWZkSnFLdEpHLVQ2ZDFhbGllQ3k0SDBiRDdNTzhGQmczcDA3VW5LeGUzMFpxT1BZYW5na2YyNlJoZ0VlcndaNlNKY0FfWGhnR2FQTkZHZnpfak5QTTVrOG1SYWtLOGJGWnpwSFFsMUNhTVZTRU5RZDcxT1pDWWtCbWM5RC1JX3oySk12ZUx1R2xVdU1tZlNKTnlFMnVfMU5hc2F0Y2p1SGlGVkRUSmVqYTVPMnR2NVk2TmU3OTRWd2tMcjhCTEFFeG13blEyNHA4WW5r?oc=5",
+    "date": "2026-12-29T15:20:51+00:00"
+   },
+   {
+    "title": "Aston Villa vs Liverpool LIVE: Team news, Premier League score updates, how to watch and stream",
+    "source": "Liverpool.com",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYno2UXhHTVRrdzNxdmNIWjZHb00yU2Q3XzdFSnRZRHQ3V3VRdk50WUJPclVQTzBBS1ZSVTRBaUFkSjBMZU41TDFORGtTRVMxRURpTjNFMWszTGJaMlFMVldBZGUtNWpEdnptanVpLWQ5NlpHd1YzbXJvOUFQTUYwb3JjdTVtTWtFOVUxLWpuRUJqU0pJUkhIVm9kNEI?oc=5",
+    "date": "2026-12-30T22:33:22+00:00"
    },
    {
     "title": "Sharks tap into Springbok brawn for Lions showdown",
@@ -90,10 +96,22 @@
     "date": "2026-12-30T07:39:42+00:00"
    },
    {
+    "title": "South Africa are still a very good Test side, but their reputation is on the line",
+    "source": "Cricinfo",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2RJM0RqR3BTWEtsM2dldTBFNnBUaW9lVDV4TTRyWEhKYk5yY3h3ZFQ2NUFQekc5OUxnbXBHaFJ5SGRnQTRpYnM2QU0wUHdYdENwbFNfcU1RazNvNF9FZ0J5UlBIcWlzY2dvWGpTRDFUcmRoNmx3WDZZblhhSE8xRXJ3a0x4Z2lLX3hqTi1hRTlNelBSbld5WVJFNUJIVlRFWTZpVW5iWTRZVUlNcjc4cVBoa0U4cWFSZzRr0gHMAUFVX3lxTFA4R1NsYzI4bEZoa202STh2c0VmcHZHbTVPbTRCWHR4VVVFdWtabS1RSF9aVHNLYjRMRThWcm5nR0xUQzRTTkpYVVh6UDg1OTZaWGtkZFVvQVQ5bGRnTmRVa1Bvdk5OUlowTWlTZEcwYWpfY3dqM3F5cmZMZVVrenRGZHBjRjAwYWhNaHpKQmJ0Z1RHdEhCeW1kOGEyMG43dm1HSzZsQ21kM1RlbTJrZFRGOFV2SUhZZVI2VVhrUVBNZDN4MGR0VjA3NkxpNw?oc=5",
+    "date": "2026-12-24T13:26:00+00:00"
+   },
+   {
     "title": "Manchester United predicted line-up vs Sunderland as Mauricio Pochettino forced into change",
     "source": "Manchester Evening News",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR213QW40czFXUUJGWEh1NkhBY21PYUl0RXRwOWVLZkc5bGlNOFpXVEdzaHJNVTFhaG1EVmhxcTExN2szb0RiVEYxaGFZTGhhSzh6OEd6Nk5kVHZJY3h5RUtoczlBTXpBNmo2Nm1JUnFVTnJXZm1QSkZVR2dZQWF5SzlQc2ZVbkVKNzJPVGo5QXFIaUdvMG50eUNYbXVPcnNH0gGmAUFVX3lxTE1IS2FiV2c1dTVjTExQdE9FUTFHdThNRGotTXdkem5BQ3JCaXVSeXhWanhrLUxkOVIzdzJrRXNGWFJDT19BZnZGU1RmYXFBendhc0lqSDJuY0U3N3dwYXhBVmZrdlgxblRZQVFFSUptOEViNFJEb1c3Tnprc2puQ1ZKRlNSbHhTdjltamhrLUFBM1B6dzQxS0NNX0tjczRweGRkZkNYOVE?oc=5",
     "date": "2026-12-30T04:00:00+00:00"
+   },
+   {
+    "title": "Man City and Brighton held, Leeds thrash Hull to go fourth",
+    "source": "SuperSport",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUW5mSnQ4TEFkbnprNzViR2V6QlE1bnR5MldCdDlYelYxdl85S0FyU3h2QzlwQzh5VGRkbHdOWmktZkZSLS05TlFXeC0yLWJadkZsN1N6NmVNNWx1WGtPZ0NIWUVCOV9yUFhLS1pLRkFRVEdNcEhVYlYzRWxYSEFEaWNSZGFGTlZGUzFTZjljbEtwbVZmdnZDTzdMQ3g0N09HR0VlR1hwWHR1S082QXJLQ3JibkhxQzdKX0RzUVlIQlp5cVRJTFRNZkRFWnVBZWFEUmxleDY4NXI4OHNBeDJPSUhHVmc5N1Iwc0Z5NQ?oc=5",
+    "date": "2026-12-30T01:40:36+00:00"
    },
    {
     "title": "Transfer news: Sundowns officially announce first January signing",
@@ -102,42 +120,24 @@
     "date": "2026-12-30T06:13:00+00:00"
    },
    {
-    "title": "South Africa are still a very good Test side, but their reputation is on the line",
-    "source": "Cricinfo",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2RJM0RqR3BTWEtsM2dldTBFNnBUaW9lVDV4TTRyWEhKYk5yY3h3ZFQ2NUFQekc5OUxnbXBHaFJ5SGRnQTRpYnM2QU0wUHdYdENwbFNfcU1RazNvNF9FZ0J5UlBIcWlzY2dvWGpTRDFUcmRoNmx3WDZZblhhSE8xRXJ3a0x4Z2lLX3hqTi1hRTlNelBSbld5WVJFNUJIVlRFWTZpVW5iWTRZVUlNcjc4cVBoa0U4cWFSZzRr0gHMAUFVX3lxTFA4R1NsYzI4bEZoa202STh2c0VmcHZHbTVPbTRCWHR4VVVFdWtabS1RSF9aVHNLYjRMRThWcm5nR0xUQzRTTkpYVVh6UDg1OTZaWGtkZFVvQVQ5bGRnTmRVa1Bvdk5OUlowTWlTZEcwYWpfY3dqM3F5cmZMZVVrenRGZHBjRjAwYWhNaHpKQmJ0Z1RHdEhCeW1kOGEyMG43dm1HSzZsQ21kM1RlbTJrZFRGOFV2SUhZZVI2VVhrUVBNZDN4MGR0VjA3NkxpNw?oc=5",
-    "date": "2026-12-24T13:26:00+00:00"
-   },
-   {
     "title": "Fulham vs. Arsenal—Preview, Predictions: Impossible to Look Past Statement Away Win",
     "source": "Sports Illustrated",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQzhMZjNBQ0hyelJDcnpVUnducXpKUFZ2UXFQaExzVHR4Um5BZ0dzdVIxN05aeVdMTXJEdUdKUV9WTVFzWVRGVWNJNWVFTjVLUGJnYmFVNDk2NTd1OC1OVEVKaEVuWWVPa1NqWl8wcUVaOFNDQTZHelhUcDZ1ZE9WaWo1LTlybmo4ZWJSeFlycGE?oc=5",
     "date": "2026-12-30T01:30:00+00:00"
-   },
-   {
-    "title": "Santos goalkeeper Diogenes dies in boating accident aged 25",
-    "source": "TimesLIVE",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQekN3OWY5aUdYR1ZpX0E0Y1Y3TDFyTG9vY3E1Tkg0cGtlZ0pBcFNLSEFLUW54Q3lNbGZ3NHEtZU92cHpDNlFGdlZsVWZQbXZ3UXRXMUp1QzB2SXhaZGNkd19hZ2tSN0FLdzZ4VlQ3LV9ZeHN0Uk5aTGtzY3BJT2FEUFJuSlpWMVN3aUw1cU5wdUcyQUZVV0x5Wkk4SzNIcWQ5RUhqZnJjYk51NmNUbHVr?oc=5",
-    "date": "2026-12-30T13:53:06+00:00"
-   },
-   {
-    "title": "Man City and Brighton held, Leeds thrash Hull to go fourth",
-    "source": "SuperSport",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTl9lWVVoMnBYejEzYldzZ2h2Qk5PTXQ5RmV6VUw2Q3JqNVM4OUMtamdzcjRXUjZNdVVWXzlOTmdtSkdKcTNJYmRNaDJEcHpQc0dSWTB5eUw3OGRBVm13eUZQRjVYdk9JRUtrNnNDQWMzUXdYaTdpQllZM1czeXNNQjl0ZHBXVWJlUkFZV3I0Z0lkemZkOExyZ0tBX2EtOWFzUXBaWUlWRWI5eHBGcGRLbkRTbFRfZ3BTOU81S3J3NEdyVzVWRm9HVzVUVQ?oc=5",
-    "date": "2026-12-30T01:40:36+00:00"
    }
   ],
   "Rugby": [
-   {
-    "title": "Sharks team: Springboks duo named to start against Lions but Andre Esterhuizen suffers injury setback",
-    "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZEtBWWNEOTloT1pTa3dKUmNxOU1ZTVlWQ3dvbkFCcnJ0WndYeHozQnFpOFNhR05kOThvcC1sY3Q2YTFlVkdVZ0NVSGhPbERYanNfNFBNeXFpX1NSZnktUTFkbUVtejJPckpSeWVkRGxxSTdTNHNoTlhlZi16VHpXRTVITUNZekRJSHBSZFVCbEtCcHpVQ01kLTRIeDlMVTRQSGRsTTB1UXVLdHo1aDNjOTgxT18yR1FJYWVtNmpIR2U4ZExhUnl4WlB3M3JVQQ?oc=5",
-    "date": "2026-12-30T13:12:26+00:00"
-   },
    {
     "title": "Eben Etzebeth takes aim at Antoine Dupont’s ‘childish’ celebration after Springboks defeat",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGZFY1UyY0FXeEFLVk92dHVPd3dnSVhiQmpRZXI3dThHU1dSeVkwRHZQWWl5U3pQcnlfMVcyaE5NSk8xNGRKT2VGMm84bF8xaDBwakFGOHVCTWhqSW5FNjMwN0VWZVJfWlQ3SkVncXZySWlocUcwaVY4aDZBNmJxN1FWWmZ0TThtd1N4Q2Utd0RSWVlPX1Q5NkdHSUpxRndzd3hlbjZWUm5TeTBFdU9sX1ViVlRDX2owcm4zc1pCX1JCTVAwTEJVQVY5TFM1dVBzckE1WFN0cw?oc=5",
     "date": "2026-12-30T11:09:49+00:00"
+   },
+   {
+    "title": "Sharks team: Springboks duo named to start against Lions but Andre Esterhuizen suffers injury setback",
+    "source": "Planet Rugby",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZEtBWWNEOTloT1pTa3dKUmNxOU1ZTVlWQ3dvbkFCcnJ0WndYeHozQnFpOFNhR05kOThvcC1sY3Q2YTFlVkdVZ0NVSGhPbERYanNfNFBNeXFpX1NSZnktUTFkbUVtejJPckpSeWVkRGxxSTdTNHNoTlhlZi16VHpXRTVITUNZekRJSHBSZFVCbEtCcHpVQ01kLTRIeDlMVTRQSGRsTTB1UXVLdHo1aDNjOTgxT18yR1FJYWVtNmpIR2U4ZExhUnl4WlB3M3JVQQ?oc=5",
+    "date": "2026-12-30T13:12:26+00:00"
    },
    {
     "title": "Sharks go heavy up front for 2027 opener against Lions",
@@ -158,16 +158,16 @@
     "date": "2026-12-30T14:04:55+00:00"
    },
    {
-    "title": "Sharks suffer André Esterhuizen injury setback ahead of Lions URC derby",
-    "source": "Sunday Tribune",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeW14ZkZZc2lnaTJSejBVUGxXSm1sbDlUNGlWZ25TRmtyYVlER2FrOVZRRXJwT3lSTGRlX1R2X2ZZcnozX3U1MmtqekJPUi1sclc4MFR4aHlPMmdmQU9qTUFvN2d3NEtfb2paTkpKSElPblhHODVTS3ZWT1BYQ01WczhTUnFfSHh1WDNVYk03VVRhVWdqZkl6Tkw2aFNDYlJpbWwwTURlbk9aeWE3UjAwNXlqVEtOMlNCRVpXQnVtMmUtckFI?oc=5",
-    "date": "2026-12-30T09:59:20+00:00"
-   },
-   {
     "title": "Sharks look to bounce back against Lions in URC derby",
     "source": "The Citizen",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdTdvUkNpazBfejBZV1dkRWdNZ21kOUNadGdYSGk5V2Q5aS1TTGJHa3V4SDRnT1M5M3pFWC1RY1h5M0tRay1mSGtWR0tCNGVQTEhpTzlMaDFiREF1OHhIeXhjdGVIejdJalZKaUxobDFQY1FtY3JsS1JGUWFqWU5lVmkyeVkyZEl3YlE4Rzl4QllaUllpdWZsdUJuWjNFVXhfSzVJOEhiWHo4N3FRWkJqZlQ0OEFKbzdMdGc?oc=5",
     "date": "2026-12-30T11:15:48+00:00"
+   },
+   {
+    "title": "Sharks suffer André Esterhuizen injury setback ahead of Lions URC derby",
+    "source": "Sunday Tribune",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeW14ZkZZc2lnaTJSejBVUGxXSm1sbDlUNGlWZ25TRmtyYVlER2FrOVZRRXJwT3lSTGRlX1R2X2ZZcnozX3U1MmtqekJPUi1sclc4MFR4aHlPMmdmQU9qTUFvN2d3NEtfb2paTkpKSElPblhHODVTS3ZWT1BYQ01WczhTUnFfSHh1WDNVYk03VVRhVWdqZkl6Tkw2aFNDYlJpbWwwTURlbk9aeWE3UjAwNXlqVEtOMlNCRVpXQnVtMmUtckFI?oc=5",
+    "date": "2026-12-30T09:59:20+00:00"
    },
    {
     "title": "Stormers all-rounder no PSDT copycat",
@@ -196,16 +196,22 @@
     "date": "2026-12-30T20:16:18+00:00"
    },
    {
-    "title": "Luus and Wolvaardt drive Proteas to T20I series victory against India",
-    "source": "HeraldLIVE",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNkd5WGVSSjkyOGoxNktac0hfdkxRbl95SGtQaGp3Vm5ad1Y2SDVIa1o1SFJHTEZvSmtsUWFOSlJJT3locXNoRm1jMENYV2dzVmdJN016NVRqOHVJUGtESlhNQzlUeU5Vckx2dTVBd1lNNWhkZU9sMzdIZlZkNkpsY05hQ0xFb01IbU1jUWtyYWZjWEJIMHN1YU1MajNaSS1KTUZIMQ?oc=5",
-    "date": "2026-12-30T19:33:34+00:00"
-   },
-   {
     "title": "Proteas expose the enduring truths of Test cricket",
     "source": "SA Cricket Mag",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSTQ1MWM4dnlNT2RjVmJDMDdZYW9TSDZMTG9FSTVWWDA3VmNDNHJsOE9KdUxjU0lMOEJmRnhqWHptSEhlbFBBZVlfVEpEcUNwSy0tTzBWaFNBb184V29IZzlNTG5pa25yUXE1V0l6X2gxb2hPNWw0bjltRjdZcjJITkhtYmZNOTA?oc=5",
     "date": "2026-12-30T11:34:25+00:00"
+   },
+   {
+    "title": "Luus and Wolvaardt drive Proteas to T20I series victory against India",
+    "source": "Daily Dispatch",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMkJIQmM1TjY2cEExRmk3VldhNzBjUV8wdU9uNk9xNDdERy10UXJSb3BSVkdGaEdpSXR4SFRNQUpWZ3U1TEdkb2pmSk8yUURlVHIwVFVNeFJ2SnFpREpDNjBVUVItT0lMYXdBcFVMS2c4dndSSVJKRVlJYmdFWDdKbXRZcTEwU29fb0xxcUd5a3Q5NjVLc1hKb242NFhYN3lJWWJ0czdjallHdw?oc=5",
+    "date": "2026-12-30T19:33:34+00:00"
+   },
+   {
+    "title": "Proteas women complete India comeback with series-clinching T20I victory",
+    "source": "SABC Sport",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXNQRWZLR3h3Y0RJYzYzR1h3QXVxSm9IcWRkVGk1QWR5RzNTOTFkVDVvaVdJRkN2UU55UUY3QXBtZ0Q2TnQtcUl3bk5BWnhOZ0w5YXFaNW9fZGlSVmxPVjhwWTlwanYyN01UQWxidElKRWxzczRKTTVhWnRPa3ktVTluWUNEbmVjSXJnT2ZXZ2dzbE5XU2N2QnZhLXdzeWRVUWs2RXJNb1lkYzFoS25N?oc=5",
+    "date": "2026-12-30T22:18:55+00:00"
    },
    {
     "title": "Conrad relishes Newlands New Year showdown but warns against Proteas’ slow starts",
@@ -214,34 +220,28 @@
     "date": "2026-12-30T06:28:45+00:00"
    },
    {
-    "title": "Fast bowlers strike as Proteas coast to victory in second Test against England",
-    "source": "The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNF96TzdDZDg1YXkwLXctUGZPMGdjcWJ4TEtzSWtETDBJZGJLZkdzY21WcHowSk9WdHNjamlrLWgydk5mdDNmN0NpQlE0Y1RxejVxaWlTZEk4UXJtcWlYOXB3SXNjQ2U3TG1rNXoyQmlfS2Nma1dEakZYMjhRZVZoa2tjWmRvQzFFbkE?oc=5",
-    "date": "2026-12-30T06:38:13+00:00"
-   },
-   {
     "title": "Proteas and England exchange blows on second day of Boxing Day cricket Test",
     "source": "Daily Maverick",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaGxvVzVmWHA4Z3JWanhWX3NtR2dmNWk3VURnZ0V2MlU2c2k0LTNuS2JmUm9Ib0E1WS1EcDJvUXdEX0pVdnVaal9Vb0U3Sm9FVTA5VWNyckp6S080OV9LZHNmVTdQdXNNVzFjOHJEZXd0NENVdVpQYVRsOEJWUk9lVXRYcWM0eElXZHFYQTBzUlF6Qmg1LTFUY2wxYjVnWDhxNlJGNVphc1d6alFvdTdRTGFfVQ?oc=5",
     "date": "2026-12-28T06:29:56+00:00"
    },
    {
+    "title": "Fast bowlers strike as Proteas coast to victory in second Test against England",
+    "source": "The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNF96TzdDZDg1YXkwLXctUGZPMGdjcWJ4TEtzSWtETDBJZGJLZkdzY21WcHowSk9WdHNjamlrLWgydk5mdDNmN0NpQlE0Y1RxejVxaWlTZEk4UXJtcWlYOXB3SXNjQ2U3TG1rNXoyQmlfS2Nma1dEakZYMjhRZVZoa2tjWmRvQzFFbkE?oc=5",
+    "date": "2026-12-30T06:38:13+00:00"
+   },
+   {
+    "title": "Chloe Tryon says restored belief has Proteas primed for India decider",
+    "source": "HeraldLIVE",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR3Z5Ukdoc1M5ZHJKak95d2FJNi1hVmNZUVJaY05YYTM1d3NPM0l6dS1PTWg2M2RVQU1NUWhtMHV0VjI2SlB3aDdsYU8zY1czUnhYeVhfWXJQbWtxRlNlZVozVUxLNkJudlhyNmY2YTQ5VnVIaEUtbFJTV0ctUEtuRjZKOUVKenQ3ekR5TjA3YWlLUGZyRTZjR3dVcFFNZw?oc=5",
+    "date": "2026-12-30T10:32:22+00:00"
+   },
+   {
     "title": "‘He got the timing wrong’: Proteas cricketer Aiden Markram faces sanction after bat hits England fan",
     "source": "EWN",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlhkNU5RakVVYjVfd05wdE9YUjlaaDc5VFJCR1hJaFl0WnpFRW9XazRlT0puc2NVdmtsajZOazdkTExQaENQVWtQX3RzQjYtcHYxV0hoTzA0eE1ScHZSZG9lTFBtdHBaaG1QRE1teGxmMVREdnd0MW43TzJ6ZThaZ3dPN1pYWlQ2REE0eEd4ak1wNk9VYldfR3BYM2NqQ2l4WWQtTmpIZG9BY09MX0ZMOC1OUXVxelpaeTc0cWZ4Q3M2dXF3ZXJzZ2ZR?oc=5",
     "date": "2026-12-29T09:26:47+00:00"
-   },
-   {
-    "title": "Chloe Tryon says restored belief has Proteas primed for India decider",
-    "source": "Daily Dispatch",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzV0TTNCYjNlM282N3VGOWhibkxINWFuNDV1RkxGenNQOUtvZ2F1VWFIaUFSdE5wR2R1TVpQU0JGYnVpT2tSMHhBOXlybVYwQW05WWVPTXRpc3dzZG8tbVhzdzVvVHludXFVOUp1U3RlV0RMdEM1RExlRmRiRktsdWl3ZVRlVXpXaW1GeHVXNnp3MjBnZlRTT3RhcDdabjlJemR3?oc=5",
-    "date": "2026-12-30T10:32:22+00:00"
-   },
-   {
-    "title": "SA20 revitalised cricket in South Africa: Ryan Rickelton",
-    "source": "Sportstar",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRE40a2NTYmhZNXREZnpkLTlxa1ZkSzI0MS1RTFY5ZE9KZ3EwLV9fVERxVGhQX2xlUXIwdkt0ekJrdzF1QkZ4M3NadE5LYV95ZW01SEhBWFA3RVlnYXZraW9nUzVLOGxudzFHMmlQaWFac1R5OG12TjRuNHNyVnViNENkQUhuWXpCcDk4dnRXZnB5UDN3RmNyUUZhV3A3TktxVEhVWnNRcEJQdmp0NEJ4RkxlUkh4VUl6MThNTlpWdnBubWxoMWpaX9IBzwFBVV95cUxPZzFFanhJeXdmQy1Xc0tKTDJGTkRjRU04RG1JWlBhZ0E1aDJLeUYwSFlGaGJyUGxfWm56SDFtVldzdVEtY0pPRnBUNnpGTm0zcl80Zml6TnJLOGJsVEtoYXB4cmh1amNQWVh6Y2I1bm5BN29KYTA2T0h4QjFpdXRnRnBLRnVDdnBjYVlVdHZaVnBtRlZpQWFIbFZWaTVjZkFzNGlfOVpUZFh2WVRYTnNNYnpwMHdVdTVkeW5rUW1Ld0M3TlV5NnNzdGRybE5rUW8?oc=5",
-    "date": "2026-12-30T13:47:11+00:00"
    },
    {
     "title": "Yasmeen Khan's unique journey to the Proteas Women",
@@ -282,6 +282,12 @@
     "date": "2026-12-30T19:49:00+00:00"
    },
    {
+    "title": "Border Pirates rule social soccer",
+    "source": "Herald.co.zw",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15cnFpby1NZ2dXbUJrRzJBelNYTUxTa2tEcXJzamRyRFppeW1MQnpMRlJrbmdpYUlHeVMyNzF1YV9zWm53enlrdVdUOEpNRHFjMlBlTWxQRDN1WTVZWFNhQ3JnV1JldXRoaXpRRVU5bWFteHc?oc=5",
+    "date": "2026-12-30T22:02:23+00:00"
+   },
+   {
     "title": "The most valuable football clubs in South Africa",
     "source": "Daily Investor",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGFQdVZNMEZWdkp1LWRqU3lPam1uVVp3M2tuZmJIMDM3SHR6clVQR2tpQjdOZ1gtNUxpZnR3cjk2QmRsUTh4dy0tQWI0aFBnUm9JbWNfSVlFX1J6OHhuaUNZWmlPei05SEJ6ZmV0cUxucVNQMkQyNUZianlmNnAzTUNyalJBdG51NGU0MThxZTRBUQ?oc=5",
@@ -304,12 +310,6 @@
     "source": "Afrik-Foot",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wV3YyTFk2MF9QNThKc0F5T2E2ZTJLdU1BUWhsNWRHT2o1ZVh6bks0ZVZJczBUbU5tWmlDSDVrMHVDdTduMmlfRC1SbkFKTDZpWnpqWWVBeVAxS2NtSmhQaW9FbllpT1oycng5RUpvczBjdnFVdURnNkR5OUQ?oc=5",
     "date": "2026-12-30T14:30:00+00:00"
-   },
-   {
-    "title": "Kaizer Chiefs Transfers: 5 players who could leave in January",
-    "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zWVNLU2FvdjBNTEdqVnZfcG1QQUtrS2VralZpZGtaRkJ4YVVRbm5ROVVFREQ3eVVlUmdoTm42RWV2Y3JwMGF2djB3Yk9GaUZOcnE3dURfM1pucUdjVmtoWk1IeHJkUEY4TUNMSnNyWnNvdmwtT1d1bHZhLUQyZWs?oc=5",
-    "date": "2026-12-30T14:40:00+00:00"
    }
   ]
  }
