@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:46:11.052973+00:00",
+ "updated": "2027-01-02T11:43:33.655854+00:00",
  "region": "ZA",
  "news": [
   {
@@ -7,12 +7,6 @@
    "source": "BBC",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yUExXSUV1am5kT0owcFY0ZTRSMFhFaXp3My1CZnBOT1BKY2FVTUFuMDNNai1HbmhhdFJtMi1WOEVGakZGc2JmcFlJZjM4Y3NPTUZTV0RJUFZLMVNoN0HSAWNBVV95cUxNLU1DSndjNEgzVGpVY3RQSG0waEd2U3NPSHpWMGZCamMxTTlYWExjRTZzMU1JdzhjcFJNYnlxc3JQSE1HYXFUbVBZQTNka1JCQWt5ZUdFeU56WXEtdlFCS2lXYU0?oc=5",
    "date": "2027-01-01T15:38:32+00:00"
-  },
-  {
-   "title": "US, Israel launch new attack on Iran",
-   "source": "eNCA",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KanNwYmFWTDBTVllXaWVBUFg2VG1pemNjaHM1T0VmSl8zVklaMG5WdzhVOVJXQXBTMWVMbEk1YURrSXp4dWliMkRXNkt3X2IzZDZXUUprRHhrWmo0eHd3Smt3UC1PbTV3Ti1xMTRTZEJmTXMxTzRCRVhR?oc=5",
-   "date": "2027-01-02T04:15:32+00:00"
   },
   {
    "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
@@ -33,6 +27,12 @@
    "date": "2027-01-01T05:03:05+00:00"
   },
   {
+   "title": "US, Israel launch new attack on Iran",
+   "source": "eNCA",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KanNwYmFWTDBTVllXaWVBUFg2VG1pemNjaHM1T0VmSl8zVklaMG5WdzhVOVJXQXBTMWVMbEk1YURrSXp4dWliMkRXNkt3X2IzZDZXUUprRHhrWmo0eHd3Smt3UC1PbTV3Ti1xMTRTZEJmTXMxTzRCRVhR?oc=5",
+   "date": "2027-01-02T04:15:32+00:00"
+  },
+  {
    "title": "Emirates cancels flights to South Africa",
    "source": "BusinessTech",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQby1qTnJsdzAzdkc2dUd2U1d2WGlxTTdQSm1wcE1pUmZRdHdVQUtVc2dRR1dkYXAwYjFzZkdXMFpPREJBbk5YLWc1bGxwX3ZaLVVsTW5mbFZGWUN6ZkNXVnQyTnlWRW91VzBPd2h4Y1VQZ2RqUGtvOE9IeElzdHZqc09BZmhmQnN2RnJzVnJvYWlrVnhz?oc=5",
@@ -45,16 +45,16 @@
    "date": "2026-12-31T11:46:09+00:00"
   },
   {
-   "title": "Madlanga Commission: The arrests, resignations, revelations and what's next",
-   "source": "eNCA",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3owVDkwWUN3ZnBodkZHXzBZWTF6WW12YVhKTEduSVNPWEZDLUNQV2g5c0dPRUEzNTRPNVZra3AwNm90bTRta0pTS2dTQ0sxY1JYZlR1RmpIUGVOZ0d0WlJjYzRKVjdYbVJkZC03aXI5V2NNc2lmTDdxREJtbzlzUG8xaUdDMl91TF9XYnYtRDZQaWdHbnRtcHJ6dFo1cWVUMDBMMFlvVFoxYVVlNFBrdkpB?oc=5",
-   "date": "2027-01-02T06:00:34+00:00"
-  },
-  {
    "title": "Girl (14) gives birth on New Year’s Day in KZN!",
    "source": "Daily Sun",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHdXZ2tjb1BBdlR6dVlfMDVqd0NmbmtkVDF2bTBRckp4Z2JYbnNnZm9MZk1HY1p3RVRlRlFhUGxmdGdrNFUxQktOY05xckJtQjVVRTVNYk55QzF1VndNRTN1Q0ppcVc0U2VyYU5DVWZ2VW1KMEtmdGdJbF9CRkwwWGlGQ3F2ZEE?oc=5",
    "date": "2027-01-01T14:59:53+00:00"
+  },
+  {
+   "title": "Madlanga Commission: The arrests, resignations, revelations and what's next",
+   "source": "eNCA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ3owVDkwWUN3ZnBodkZHXzBZWTF6WW12YVhKTEduSVNPWEZDLUNQV2g5c0dPRUEzNTRPNVZra3AwNm90bTRta0pTS2dTQ0sxY1JYZlR1RmpIUGVOZ0d0WlJjYzRKVjdYbVJkZC03aXI5V2NNc2lmTDdxREJtbzlzUG8xaUdDMl91TF9XYnYtRDZQaWdHbnRtcHJ6dFo1cWVUMDBMMFlvVFoxYVVlNFBrdkpB?oc=5",
+   "date": "2027-01-02T06:00:34+00:00"
   },
   {
    "title": "Woman found dead at Table Mountain’s Platteklip Gorge after New Year’s Eve fall",
@@ -90,16 +90,16 @@
     "date": "2027-01-01T10:11:55+00:00"
    },
    {
-    "title": "City's major transfer call in brutal summer is starting to look strange",
-    "source": "Manchester Evening News",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3U5OE5MMFUwS3NISFJzaFJlTDNCRUllalBQZ2QyN3hVU3RaS3RHOHBkV2ZDNnJnS3A0UHR5NTJ1LVJFN204UE9Ia003d2drbUtPOUR1d0VJRF9tNXhxZ0g5SVhiX0o1Z2hFU2xWZjNuRFg2RjRkMVQ2SEVYcVhrMTBjWEllRFdTRUVqOHpsaTk3QTBrbGJfRDZ4RkdoUnRTa2xEWEZiazBWT0otaF9R?oc=5",
-    "date": "2027-01-02T05:00:00+00:00"
-   },
-   {
     "title": "Does Harry Brook lack faith in his defence, or does he know only to attack?",
     "source": "Cricinfo",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcmRKNHotWERyYXpEYlJJWmRCci1kVkRsM2VqNDFHbzdVbExwaWN6WGViZTUyMzhRTkJ1R0xCS2pUbF9nUGt5bVYyTGVCWUNNVC1xSlFUbXc3TjRkRDlrUTlZeHF0ME91SGJsY05CVTY5VUNXelc3ODhOMThtNUdjVGQ5YzJIVER5djFjU2pUZnJMei04VzRFVXljUm1wZU9RN1hlSUdhZFpPbGVBVnZIbEhmM0U2MFVRQnVr0gHMAUFVX3lxTE5RdXNaeVMyMEludTllbmotMXZka0RxUmM5YXFoWDVxX1BHUHVZcWEtcmpHS3FFTkU5M3M4bFY4cEpHT0RsdlBhN000eC11SVJLTktQV1duQjU2UWdPYV9HazgzTVVxb0l3MUxRTjgtSGhKd0czUGZISTd1N001S2NZTVpJMXdpOFpuQVY4ZmxSSzVxanczZ1VUWGxUcTQwZFlpYkZMU3JzRmFaaVdzUTRCZWdUaU44UnhmWVR6WFgzX2hpNGJ6c3FoWjNoNg?oc=5",
     "date": "2027-01-02T02:24:09+00:00"
+   },
+   {
+    "title": "City's major transfer call in brutal summer is starting to look strange",
+    "source": "Manchester Evening News",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT3U5OE5MMFUwS3NISFJzaFJlTDNCRUllalBQZ2QyN3hVU3RaS3RHOHBkV2ZDNnJnS3A0UHR5NTJ1LVJFN204UE9Ia003d2drbUtPOUR1d0VJRF9tNXhxZ0g5SVhiX0o1Z2hFU2xWZjNuRFg2RjRkMVQ2SEVYcVhrMTBjWEllRFdTRUVqOHpsaTk3QTBrbGJfRDZ4RkdoUnRTa2xEWEZiazBWT0otaF9R?oc=5",
+    "date": "2027-01-02T05:00:00+00:00"
    },
    {
     "title": "Calvert-Lewin relishes goal against in Leeds win over Everton after death threats",
@@ -120,10 +120,10 @@
     "date": "2026-12-31T12:22:26+00:00"
    },
    {
-    "title": "DAY 1: England dominate first day despite Bavuma’s defiance",
-    "source": "SuperSport",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmpsUE16aW9aN3BmRTZyNDQzdzBlMmZTOW5abjN3NmFiU0NTR1lueEIycnRCbVBGcDFPYS1RQjNWcVNLbUVPREhMakg4eTJnVU9MWk9Kcnk0bm5iQWZnQXJVOFY3RG43QUxwdjN1NkZOTGNaMExhRkN1S3BoSUhqVjI3V3JRd2E3NFNRWDh0UU5fc2tmNzFwLXFxMmxEcVBhWkFOV3doYm5oRUxLQUprVkJaMkY1OGxhWExLaG5KTldmOEI1azRBR3JNdw?oc=5",
-    "date": "2026-12-26T16:39:46+00:00"
+    "title": "Brighton vs. Man Utd Predicted Lineups: Pochettino Navigates Suspension and Makes Cunha Call",
+    "source": "LiveScore",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNS2cxRXhOSEhGZThSMmdia0lNVUk4a3p1ZEZSa0Z6QXV5MjVRWFUwNGxPOElvaS1SV0tfMHNKemkzVkQydTFhSC1zNWUtTkxRQ2JuZEpUSU1FVDZwZWxIVXB5QUJ4c3pDV045Q3VJblpWd3Y3d1phQ3hJU1BkMDlpeWhyaDNZWVhrNzJYX2pKcTY4RGZXaHZzdXhpV3lWdUt3TjVSV0w0TUdvYmZfTlkwcWd3Yk9Ia0l6SVB0STZFTVBEVGc1Mzk0em5YbElPek9IakhOTG9PVzRzZEg0X21ZTjR0MnpqYU0?oc=5",
+    "date": "2027-01-01T12:17:48+00:00"
    }
   ],
   "Rugby": [
@@ -134,16 +134,16 @@
     "date": "2027-01-01T20:45:39+00:00"
    },
    {
+    "title": "‘High level of risk’ – Springboks captain Siya Kolisi to take extended break from rugby",
+    "source": "Ruck.co.uk",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOUk5akZMZ3dZNHc3R1dzTTdXdV9ZRGdKbkt6eFdNQ3VxaDY5S3I4eDJzb1NUWEhWdzA3NDJQTUlSaFFlcW8xdGdCckNhbmlFZEFPLS1Qa2hKUmlTZUtPaUNLdnQ1WERCc2NEQWpuV05reVF6NGE0YjdjbTVlTm5wek1YTQ?oc=5",
+    "date": "2027-01-02T10:30:00+00:00"
+   },
+   {
     "title": "Springboks must let the rugby do the talking in a World Cup year after Rassie, Stick bans",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZHRCTlhHX2h6SHFJUjktZTkxbm9QcU5MbnY0Q2tzQl85T25fRlpqX3lkV2JvN292cHpia3VZVzdScDBsUUd3Q1VZMkp5NjBBc2Zla0M3bkwxUE0wQzlfVXJVMjU0aGdoRjZMSFAzT2owZ0kzUmpmUmd2eUVNM2pMUUN0VEdCcFJvNko2S2RJYXpwX0NYMkRFTFF2SXRBZWw2LTVXN2NKZ01YcEVTM2pwQWlKU2puSXRWQlJmVktXdXJHVVF0VmZiZE45RnJtOGo5SzBST3FidDM?oc=5",
     "date": "2027-01-01T07:40:15+00:00"
-   },
-   {
-    "title": "All Blacks equal Springboks tally in French publication's team of the year as Jordie Barrett accolade disputed",
-    "source": "Planet Rugby",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWt6LWpzOEZnaHZ1ajlEVFAta0N2VENkNTdvTEZPMjhzUWlvTUo0V0Z3NWZmNGprZ3I4NDdCeTBRbWlEQ0hXTnpLNF94WFJURUhBc0k0WFc1c2xPdllBRGVjTjZJYWY1S1pHTjBJWHZJcEVNTllqa3B0bEtnZ2QtODR4ZXhRdGtvZkh6QVVuMHdPUEo1cktWZS1QQ25odUxmR0Nr?oc=5",
-    "date": "2027-01-01T20:57:42+00:00"
    },
    {
     "title": "URC, Round Nine - Teams and Predictions",
@@ -152,16 +152,16 @@
     "date": "2027-01-01T05:29:45+00:00"
    },
    {
+    "title": "All Blacks equal Springboks tally in French publication's team of the year as Jordie Barrett accolade disputed",
+    "source": "Planet Rugby",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWt6LWpzOEZnaHZ1ajlEVFAta0N2VENkNTdvTEZPMjhzUWlvTUo0V0Z3NWZmNGprZ3I4NDdCeTBRbWlEQ0hXTnpLNF94WFJURUhBc0k0WFc1c2xPdllBRGVjTjZJYWY1S1pHTjBJWHZJcEVNTllqa3B0bEtnZ2QtODR4ZXhRdGtvZkh6QVVuMHdPUEo1cktWZS1QQ25odUxmR0Nr?oc=5",
+    "date": "2027-01-01T20:57:42+00:00"
+   },
+   {
     "title": "Front-row face-offs and kicking duels – this URC derby weekend will have it all",
     "source": "The Citizen",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2E4ZGxaT25tQWs2dGRHX2syZlNGeVdybktlYWRsWDFlYVRNVHczbFFkNWpIOHZRUXBpOFZUNnZHbUlhalYzakxxczJFWXRyTXhTanJqVnN0eDBCcU9vbUZfWFA5UzJ3dmpPNUttY1U5cGxoZXpWcXFlQTlQMjA5X0ZWWUNLYjlLUHFyOU5B?oc=5",
     "date": "2027-01-02T05:18:21+00:00"
-   },
-   {
-    "title": "‘High level of risk’ – Springboks captain Siya Kolisi to take extended break from rugby",
-    "source": "Ruck.co.uk",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOUk5akZMZ3dZNHc3R1dzTTdXdV9ZRGdKbkt6eFdNQ3VxaDY5S3I4eDJzb1NUWEhWdzA3NDJQTUlSaFFlcW8xdGdCckNhbmlFZEFPLS1Qa2hKUmlTZUtPaUNLdnQ1WERCc2NEQWpuV05reVF6NGE0YjdjbTVlTm5wek1YTQ?oc=5",
-    "date": "2027-01-02T10:30:00+00:00"
    },
    {
     "title": "Three Boks front top XV for 2026",
@@ -182,10 +182,10 @@
     "date": "2027-01-02T04:46:30+00:00"
    },
    {
-    "title": "Young gun vs old head: 'It's a threat to us' – Dobbo on Bulls' flyhalf call",
-    "source": "KickOff",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWW1lTDYxLUt5WFFiaUpFRV9kekVuNFRQXzVfNUotRDRza2ozM1U4ZFVoZDVMUFNuci1oYzhoVlNnV0V3dzJURUxMNEE1QXptcGxQU3JPMG4zTUtQekZXcURyODlqYkZxcjhzWU5JajBIX1pySHE4N1c5UjF6dmZWSmhoZ0w0MlFNSW85aQ?oc=5",
-    "date": "2027-01-02T05:34:10+00:00"
+    "title": "Sharks vs Lions URC preview: Lineups and predictions",
+    "source": "Read Rugby Union",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmwtUE0ydXQ1bU10UkxJVl95TG9XTjN2Skx0Yi1jOGlHOW5uTnd5YWtpVWZYMnJyV0R3ZUlTdndhSkJEb1QtT1ZXZU5xMGd2MHRtUmdPaElEcGFRbXBmSFRXdkZ6Z0p4cEpLRTd5N1UzSlI2T0hRZVR5cEF3NWhCeVNUVXZKS2wyb2xxZ2FVWEVTRXps?oc=5",
+    "date": "2027-01-02T06:58:22+00:00"
    }
   ],
   "Cricket": [
@@ -232,16 +232,16 @@
     "date": "2026-12-31T06:00:00+00:00"
    },
    {
-    "title": "Proteas arrive with belief ahead of Newlands examination",
-    "source": "Daily Dispatch",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNelBzdS1IQkRQMjUxa0xfSlg2Q2ZtRE1BbVZZLUhfM2xIZU9ENVVtbUV3amd2LWQ5ZFhVQXRUYmxlTURUaTZCRmVybXgwbW93NFdleUw2amJtZUN6elVjUXc2U1pReVkyNWVIRE53UWdSZWJaWGdPUzA2RWpEWTdtNlhOLXdjM0xLTkd2dHBJYlNKZWNreDlaSXl5eWRVQW85Ylc2Y3lLSDRVN094R293?oc=5",
-    "date": "2027-01-01T14:44:57+00:00"
-   },
-   {
     "title": "How much spin is enough for the Proteas?",
     "source": "TimesLIVE",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbTlLT2tDQy1hU0x6SHlGb2tNUHliSGNXRUpIa1FGQnMtNEhBSUtJT2Q1dFV3a0VsREI4SFRYZWcxOTgxQk5TQ2hBVzR4Q0tWY1ZuQUNFNjdrcUUyblpGaVNfRUVwX2prelVOa0ltTGZVM2VCZDU0TjRuSUN5MGMzZElZZFdxVlE3YUhvcDBGNUVaS0VnOEFXdQ?oc=5",
     "date": "2027-01-01T14:59:11+00:00"
+   },
+   {
+    "title": "Proteas arrive with belief ahead of Newlands examination",
+    "source": "Daily Dispatch",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNelBzdS1IQkRQMjUxa0xfSlg2Q2ZtRE1BbVZZLUhfM2xIZU9ENVVtbUV3amd2LWQ5ZFhVQXRUYmxlTURUaTZCRmVybXgwbW93NFdleUw2amJtZUN6elVjUXc2U1pReVkyNWVIRE53UWdSZWJaWGdPUzA2RWpEWTdtNlhOLXdjM0xLTkd2dHBJYlNKZWNreDlaSXl5eWRVQW85Ylc2Y3lLSDRVN094R293?oc=5",
+    "date": "2027-01-01T14:44:57+00:00"
    },
    {
     "title": "Conrad to critics: Markram stays put",
@@ -252,10 +252,16 @@
   ],
   "Football": [
    {
+    "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+    "source": "Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjVSVWYxMWc0NjBzMjUwaTR2bGdLX0JibGpIQlJ4N0xnMnlGUHFuQWxUQkxUc0hmWmZLVlZodVVsbUZXS0JzRkNxamJkZUh2QWNNdEs4b2dQQk5LMFZoX1huRWxyN0hzOENQWHozTV9Dc21yMGg1b1NqWVEzLTlKRUVHeURTRnB2T251VjBxMC1UUER1R2hTT2l5NU03bU5xN1ZrWmpsUnhWWWPSAbABQVVfeXFMTnFYelJjRHFJRW1hSkRKZjlnNElxX19BampGZEhCa3N1bTBSc0E4WkNpUlRmX2tqNUpfbVJETWpYdDJWd1dyXzNoTVZFQWszeFc2Nk9DeGZPdmdfNkRYWFZDRjdHU3l5a0x0c2Z1bHd1ZWxxQnd0V2EyTG1DRHBYbklqRUx2dV9mRUlCVFhCZEMzQkJ3bGF4LThlamN6d3RnS3BQYV9yb3BGWmVLY1hwcS0?oc=5",
+    "date": "2027-01-02T06:22:03+00:00"
+   },
+   {
     "title": "Ouaddou’s Bafana battle exposed a problem South African football cannot ignore",
     "source": "IOL",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVVyU0hwdGtvNmMxZnBFTGdhZjFxUEJkNE1hNWFCTUdRZ0d2Z080M21Tb1RuTThMQUVFaWhSMDg1LVRkdkV0ME5mMS1OYlFqR0pYbTViYl9QblJoNnB2bXpuSE5vRDBrNXp6UUJYQ1pnTzhBclJYVXgxREJTUTF1ZXVpUkthcnFFcnc4WEVfaVhkbmg4ZnlHajBpWjRoNThiQXhFT0M3MWR1U3VtaVIwU2xmWXZUaGdxUXBYdA?oc=5",
-    "date": "2027-01-02T06:23:06+00:00"
+    "date": "2027-01-02T06:00:00+00:00"
    },
    {
     "title": "Pirates, Sundowns, Chiefs and Pitso Mosimane: What to watch in SA football in 2027",
@@ -264,16 +270,28 @@
     "date": "2027-01-02T07:30:00+00:00"
    },
    {
-    "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-    "source": "Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjVSVWYxMWc0NjBzMjUwaTR2bGdLX0JibGpIQlJ4N0xnMnlGUHFuQWxUQkxUc0hmWmZLVlZodVVsbUZXS0JzRkNxamJkZUh2QWNNdEs4b2dQQk5LMFZoX1huRWxyN0hzOENQWHozTV9Dc21yMGg1b1NqWVEzLTlKRUVHeURTRnB2T251VjBxMC1UUER1R2hTT2l5NU03bU5xN1ZrWmpsUnhWWWPSAbABQVVfeXFMTnFYelJjRHFJRW1hSkRKZjlnNElxX19BampGZEhCa3N1bTBSc0E4WkNpUlRmX2tqNUpfbVJETWpYdDJWd1dyXzNoTVZFQWszeFc2Nk9DeGZPdmdfNkRYWFZDRjdHU3l5a0x0c2Z1bHd1ZWxxQnd0V2EyTG1DRHBYbklqRUx2dV9mRUlCVFhCZEMzQkJ3bGF4LThlamN6d3RnS3BQYV9yb3BGWmVLY1hwcS0?oc=5",
-    "date": "2027-01-02T06:22:03+00:00"
+    "title": "Football world pays tribute to fallen Sundowns star!",
+    "source": "Daily Sun",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFg1VHR2UEtHcWo2WkVMR0hwTEhQMzRJak5mcXVyVkdHZE04bHN5aS1lVExZMGlXVmRuaHdmVVlMRXptWGZYWWVNdmhPZDIwdjJDdzM2TU9iR25Hbk1mUzhaLTEtbzE2Z0RuWjRWZkVTQUNpaHVnLU8wNGlsbkZNajZpNzJCdzBFU3dwdnJwVlNWMGph?oc=5",
+    "date": "2027-01-02T11:00:00+00:00"
+   },
+   {
+    "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
+    "source": "ESPN",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOWYzR1k1aWFka2lyb3N4VVBJNGlwQW84QmtUNmxkME84SjhMQWJHaEYxMEZ2SXBkckdsaGZyWlFPU2tyT184SXhveXlSb3h5RlZlb2paN0VHR05wY3d1ZUN3Q2J4WEhOeFhFdG9nOWhac3NZbHA2a1BvbXM2dlQxbDR1V3NwRmNqWi1r?oc=5",
+    "date": "2027-01-02T09:43:38+00:00"
    },
    {
     "title": "Sundowns vs Pirates match postponed after Arthur Sales’ death",
     "source": "TimesLIVE",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGRYQ2c0eTYyNDRpWm1fdU1oMzZmb3FBbENIbWQ0d2hDYkZiX3BjTUFUWGpHdE9ORTNYem9MVEdjVjBGeEYyQWZIY1RlMUJvUkpaMTh2Qno2UXhWdlZOZWUtMDVvbTMydDJoSkdhTVVIZVFhSXg1a3FIdTNtLVlYUVBMQ2ZjZ3FWdktlYTZ0c2tWRGljT0JYck5MbjJ4emh3bUNaVnE3UHlRdw?oc=5",
     "date": "2027-01-02T08:53:25+00:00"
+   },
+   {
+    "title": "Sales tragedy forces postponement of Sundowns-Pirates blockbuster",
+    "source": "OFM News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmpiWUZBRGJmMWpnNlM2eF91cDg3dzZNMnlSWlg3ZXZCUktNQTQzenJoM2JHM3FiRUxFLTg4X0tLQ1B6Y2xRMndTcElvVlppcHVqelVNMkdkN05fSEdIcThJZTh5SFlfT2MzX0ozaUgyYnRQUFprY0FVQjZ1RW9wZnpMZWM2dVRaTnphaG9pUHJMM01kN0theTZib3pBSEZYbWNGTFdxXzRSOTVZNkE?oc=5",
+    "date": "2027-01-02T11:08:00+00:00"
    },
    {
     "title": "CAF expresses its condolences following the passing of Mamelodi Sundowns player Arthur Sales",
@@ -292,24 +310,6 @@
     "source": "FARPost ZA",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRzdURTZSdlEyMjFhN3F0dUp2NWJwNnJod2F4Rkh0ekc3M0lfblUwNTVVeWZQZ2xub09CYzg4ZVg2ZWpkLTlIYk51eW9Ta0MzYkJVYUFGRDZIRmRZTjNYN05xclU5Z3FGakFZaVNZOFFHaXkxTTd0QTFQTkNENHZEQ1pXT0N6X01UcmJPWHp6ZU9qd1RKQjdEaA?oc=5",
     "date": "2027-01-02T08:26:23+00:00"
-   },
-   {
-    "title": "PSL Players who have died: Remembering those we lost",
-    "source": "Afrik-Foot",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ZVpzLXRxUE1PRUdIM0pERF9IZHNabllZcTJFQnF4RHVYTkdwOUhiY1BBeDU2NVptSHJJQ0x1dzNoM1VsbFctMEhJU3IyNU5lVDVZUlg1bFNISlJENGU0NS1PckVSaHpzSnc?oc=5",
-    "date": "2027-01-02T05:00:00+00:00"
-   },
-   {
-    "title": "Teko's powerful message to football fans",
-    "source": "KickOff",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNXdyOWtZclRzZmNDdERUUVpwbXAxbGVvT3ZLUGdLYWpjb1JGd1dodGlCNVhFVUpsUjJrZ1BBMFpUNGF4SkN0eFhLOUVQSFFpd2ZreTQ0aUpGMDhnSF9CSjZWOElna2xyU0JVVmRHUHVOSEJVa0wzZVpsUng1QmFpcjhLSy11Y0FvVnJKcldCc3QtS2JSbzZhNHZxclFiOVk?oc=5",
-    "date": "2027-01-02T08:49:15+00:00"
-   },
-   {
-    "title": "Mamelodi Sundowns star Arthur Sales dies aged 24",
-    "source": "OFM News",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjNsWmRNdGVYbFdZT0Vua2hHVlhZR2xuX3dKY1ZOQ3VTR0s3dDJ4TU1HVnVrM2RTVlRuMGNsOGljbmx1VGowQ0pJX0hBOU1CWWxBVUtObGV3RVRmVHh1NEo3QnUzSHROTVliaGxyTGFKZHlRc0VNZFpXb3BPM3VxSlNOMExlN0xsTjhIOTl3T1J4UC1tNzk0?oc=5",
-    "date": "2027-01-01T16:45:00+00:00"
    }
   ]
  }
